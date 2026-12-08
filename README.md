@@ -2,7 +2,7 @@
 
 Daily wholesale crop prices from Indian mandis, saved as plain CSV files (no database) and shown in a dashboard that anyone can use.
 
-- **Collect:** a GitHub Action fetches the day's prices every night and commits them to this repo. History builds up forever, free.
+- **Collect:** a scheduled task on your Windows PC fetches the day's prices every night and pushes them to this repo. History builds up forever, free.
 - **Explore:** a Streamlit dashboard with a plain-language summary, price history, cheapest and costliest places, crop comparison, and Excel/CSV download.
 - **Own your data:** every price is a readable CSV in `data/prices/`.
 
@@ -57,16 +57,28 @@ Keep it bounded. All crops since 2001 would be hundreds of millions of rows, far
    git remote add origin https://github.com/<your-username>/agri-pulse.git
    git push -u origin main
    ```
-3. On GitHub: **Settings > Secrets and variables > Actions > New repository secret**. Name `DATA_GOV_API_KEY`, value your key.
-4. **Actions tab > Daily mandi price sync > Run workflow.** After a minute a new commit with `data/prices/...` appears.
-5. Go to [share.streamlit.io](https://share.streamlit.io), sign in with GitHub, **Create app**, choose the repo, branch `main`, main file `app.py`, and deploy. You get a public link to share.
+3. Go to [share.streamlit.io](https://share.streamlit.io), sign in with GitHub, **Create app**, choose the repo, branch `main`, main file `app.py`, and deploy. You get a public link to share.
 
-After that it runs by itself: every night at 9:30 PM IST new prices are committed, and the dashboard picks them up within the hour.
+## Keep it updating every night
+
+data.gov.in does not answer connections from GitHub's servers (they are outside India), so the nightly fetch runs **on your own PC** and pushes the new files to GitHub. Streamlit then shows them within the hour.
+
+1. Check the fetch works from your PC once: `python -m agripulse fetch`, then open `data\prices` to see the new CSV.
+2. Try the whole job by hand (fetch, commit, push):
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\scripts\daily_sync.ps1
+   ```
+3. Schedule it for 9:30 PM every day:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\scripts\install_task.ps1
+   ```
+   If the PC is off at that time, it runs as soon as the PC is on again. Logs are in `logs\`. To stop it: `Unregister-ScheduledTask -TaskName "AgriPulse daily sync" -Confirm:$false`.
+
+Your PC needs to be on and online at some point each day, and `git push` must already work from it (sign in to GitHub once through Git Credential Manager). A day with no run is simply a missing file, never a broken archive, and the next run fetches the then-current prices. The live feed only holds recent prices, so a missed day may stay missing unless a bulk import (see above) covers it.
 
 Notes:
 - Do not commit `.env`. It is already in `.gitignore`.
-- GitHub's scheduled runs can start a few minutes late. That is normal.
-- If the nightly job turns red, open it in the Actions tab. The message says whether the key, the network or the feed's layout is the problem. It never prints your key.
+- The `Tests` workflow in `.github/workflows/ci.yml` still runs on GitHub on every push. It needs no key.
 
 ## How it fits together
 
@@ -84,9 +96,10 @@ agripulse/
   filters.py                crop / place / period selection
   demo.py                   synthetic sample data
   cli.py                    python -m agripulse check | fetch | import | stats | demo
+scripts/                    daily_sync.ps1 (fetch + commit + push) and install_task.ps1 (Windows scheduler)
   ui/                       wording, units, charts, styling, tabs, exports
 tests/                      unit tests plus end-to-end runs of the real app
-.github/workflows/          nightly sync, and tests on every push
+.github/workflows/          tests on every push
 ```
 
 Design choices worth knowing:

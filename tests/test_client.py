@@ -93,6 +93,7 @@ def test_network_errors_never_leak_the_key():
         list(c.fetch())
     assert KEY not in str(err.value)
     assert err.value.__cause__ is None
+    assert "outside India" in str(err.value)
 
 
 def test_probe_reports_fields():

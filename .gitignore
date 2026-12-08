@@ -20,3 +20,6 @@ Thumbs.db
 
 # half-written files from an interrupted sync
 *.tmp
+
+# local sync logs
+logs/

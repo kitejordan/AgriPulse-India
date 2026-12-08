@@ -92,7 +92,13 @@ class AgmarknetClient:
             )
         except requests.RequestException as exc:
             # Do not chain: the original message embeds the full URL, key included.
-            raise ApiError(f"Could not reach the API ({type(exc).__name__}).") from None
+            hint = ""
+            if isinstance(exc, (requests.ConnectionError, requests.Timeout)):
+                hint = (
+                    " data.gov.in is often unreachable from servers outside India "
+                    "(for example GitHub Actions). Run the fetch from a computer on an Indian connection."
+                )
+            raise ApiError(f"Could not reach the API ({type(exc).__name__}).{hint}") from None
 
         if response.status_code in (401, 403):
             raise ApiError(f"The API rejected the key (HTTP {response.status_code}). Check DATA_GOV_API_KEY.")

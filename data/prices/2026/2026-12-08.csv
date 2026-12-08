@@ -89,8 +89,8 @@ Andhra Pradesh,Srikakulam,Palasa APMC,Cashewnuts,320 Counts,Local,2026-12-08,140
 Andhra Pradesh,Anakapally,Payakaraopeta APMC,Cashewnuts,Local(Raw),FAQ,2026-12-08,12000.0,12000.0,12000.0
 Andhra Pradesh,Kakinada,Tuni APMC,Cashewnuts,Local(Raw),FAQ,2026-12-08,13000.0,13000.0,13000.0
 Andhra Pradesh,Chittor,Palamaner APMC,Cauliflower,Cauliflower,FAQ,2026-12-08,600.0,1000.0,800.0
-Andhra Pradesh,Palnadu,Gurazala APMC,Chili Red,Red,Grade Range-1,2026-12-08,18000.0,28000.0,23200.0
 Andhra Pradesh,Palnadu,Gurazala APMC,Chili Red,Red,Local,2026-12-08,16000.0,22000.0,20500.0
+Andhra Pradesh,Palnadu,Gurazala APMC,Chili Red,Red,Grade Range-1,2026-12-08,18000.0,28000.0,23200.0
 Andhra Pradesh,Bapatla,Parchur APMC,Chili Red,Dry,Local,2026-12-08,18000.0,20000.0,19000.0
 Andhra Pradesh,Chittor,Palamaner APMC,Cluster beans,Cluster Beans,FAQ,2026-12-08,2000.0,2500.0,2300.0
 Andhra Pradesh,Dr.B.R.A.Konaseema,Nagaram APMC,Coconut,Medium,FAQ,2026-12-08,15000.0,16000.0,15500.0
@@ -142,9 +142,9 @@ Andhra Pradesh,Ananthapuramu,Singanamala APMC,Groundnut,Local,Grade Range-1,2026
 Andhra Pradesh,Tirupathi,Srikalahasti APMC,Groundnut,Local,Local,2026-12-08,6600.0,6900.0,6750.0
 Andhra Pradesh,Ananthapuramu,Urvakonda APMC,Groundnut,Local,Local,2026-12-08,7500.0,8300.0,8000.0
 Andhra Pradesh,Tirupathi,Venkatagiri APMC,Groundnut,Balli/Habbu,FAQ,2026-12-08,6000.0,7400.0,7000.0
-Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-1,2026-12-08,4600.0,5380.0,4990.0
-Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-2,2026-12-08,4500.0,4910.0,4705.0
 Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-3,2026-12-08,4000.0,4640.0,4320.0
+Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-2,2026-12-08,4500.0,4910.0,4705.0
+Andhra Pradesh,Anakapally,Anakapally APMC,Gur(Jaggery),Anakapalli,Grade Range-1,2026-12-08,4600.0,5380.0,4990.0
 Andhra Pradesh,Tirupathi,Chandragiri APMC,Gur(Jaggery),Black,Grade Range-2,2026-12-08,2850.0,3150.0,3000.0
 Andhra Pradesh,Chittor,Chittoor APMC,Gur(Jaggery),NO 2,Local,2026-12-08,3200.0,4000.0,3500.0
 Andhra Pradesh,Tirupathi,Pakala APMC,Gur(Jaggery),NO 3,Local,2026-12-08,2600.0,2600.0,2600.0
@@ -570,8 +570,8 @@ Bihar,Nalanda,Harnaut APMC,Tomato,Hybrid,Local,2026-12-08,4000.0,4000.0,4000.0
 Bihar,Madhubani,Madhubani APMC,Tomato,Tomato,FAQ,2026-12-08,2400.0,2600.0,2500.0
 Bihar,Kaimur/Bhabhua,Mohana APMC,Tomato,Hybrid,Grade A,2026-12-08,2800.0,2800.0,2800.0
 Bihar,Munghair,Munghair APMC,Tomato,Deshi,Grade A,2026-12-08,3000.0,3000.0,3000.0
-Bihar,Bhojpur,Piro APMC,Tomato,Deshi,Grade B,2026-12-08,1520.0,1520.0,1520.0
 Bihar,Bhojpur,Piro APMC,Tomato,Deshi,Grade A,2026-12-08,2080.0,2080.0,2080.0
+Bihar,Bhojpur,Piro APMC,Tomato,Deshi,Grade B,2026-12-08,1520.0,1520.0,1520.0
 Bihar,Supaul,Supaul APMC,Tomato,Hybrid,Grade A,2026-12-08,3200.0,3400.0,3300.0
 Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,Apple,Apple,Medium,2026-12-08,5000.0,12000.0,9000.0
 Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,3000.0,3500.0,3300.0
@@ -834,6 +834,7 @@ Gujarat,Kheda,Kapadvanj APMC,Bhindi(Ladies Finger),Bhindi,Medium,2026-12-08,2500
 Gujarat,Gandhinagar,Mansa(Manas Veg Yard) APMC,Bhindi(Ladies Finger),Other,Local,2026-12-08,2500.0,2500.0,2500.0
 Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Bhindi(Ladies Finger),Bhindi,Local,2026-12-08,3000.0,4200.0,3500.0
 Gujarat,Morbi,Morbi APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,2500.0,4000.0,3250.0
+Gujarat,Kheda,Nadiyad(Piplag) APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,2000.0,2400.0,2200.0
 Gujarat,Navsari,Navsari APMC,Bhindi(Ladies Finger),Bhindi,Local,2026-12-08,3500.0,4000.0,3750.0
 Gujarat,Vadodara(Baroda),Padra APMC,Bhindi(Ladies Finger),Other,FAQ,2026-12-08,3000.0,4000.0,3500.0
 Gujarat,Surat,Songadh APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,3500.0,5500.0,4500.0
@@ -1006,6 +1007,7 @@ Gujarat,Bharuch,Ankleshwar APMC,Coriander(Leaves),Coriander,Grade A,2026-12-08,2
 Gujarat,Dahod,Dahod(Veg. Market) APMC,Coriander(Leaves),Coriander,Local,2026-12-08,1000.0,5000.0,4000.0
 Gujarat,Banaskanth,Deesa(Deesa Veg Yard) APMC,Coriander(Leaves),Other,FAQ,2026-12-08,2500.0,3000.0,2750.0
 Gujarat,Kheda,Nadiyad(Chaklasi) APMC,Coriander(Leaves),Coriander,FAQ,2026-12-08,1500.0,1800.0,1600.0
+Gujarat,Kheda,Nadiyad(Piplag) APMC,Coriander(Leaves),Coriander,FAQ,2026-12-08,1500.0,2000.0,1750.0
 Gujarat,Navsari,Navsari APMC,Coriander(Leaves),Coriander,Local,2026-12-08,3000.0,4000.0,3500.0
 Gujarat,Vadodara(Baroda),Padra APMC,Coriander(Leaves),Other,FAQ,2026-12-08,3500.0,4000.0,3750.0
 Gujarat,Surendranagar,Vadhvan APMC,Coriander(Leaves),Coriander,Medium,2026-12-08,2500.0,4000.0,3250.0
@@ -1251,6 +1253,7 @@ Gujarat,Patan,Harij APMC,Guar,Other,Local,2026-12-08,6870.0,7780.0,7325.0
 Gujarat,Sabarkantha,Himatnagar(Veg.Market Himatnagar) APMC,Guar,Gwar,Local,2026-12-08,4500.0,5000.0,4800.0
 Gujarat,Gandhinagar,Mansa(Manas Veg Yard) APMC,Guar,Gwar,Local,2026-12-08,5000.0,5000.0,5000.0
 Gujarat,Morbi,Morbi APMC,Guar,Gwar,FAQ,2026-12-08,3000.0,4500.0,3750.0
+Gujarat,Kheda,Nadiyad(Piplag) APMC,Guar,Gwar,FAQ,2026-12-08,1500.0,2000.0,1800.0
 Gujarat,Navsari,Navsari APMC,Guar,Guaar,Local,2026-12-08,5000.0,5500.0,5250.0
 Gujarat,Surat,Songadh APMC,Guar,Gwar,FAQ,2026-12-08,7500.0,7500.0,7500.0
 Gujarat,Surat,Songadh(Badarpada) APMC,Guar,Other,FAQ,2026-12-08,7500.0,7500.0,7500.0
@@ -1440,6 +1443,7 @@ Gujarat,Vadodara(Baroda),Padra APMC,Pea Pod/Pea Cod/हरी मटर,Other,FA
 Gujarat,Surat,Surat APMC,Pea Pod/Pea Cod/हरी मटर,Other,FAQ,2026-12-08,2000.0,4000.0,3000.0
 Gujarat,Surendranagar,Vadhvan APMC,Peas Wet,Peas Wet,Medium,2026-12-08,4000.0,5000.0,4500.0
 Gujarat,Dahod,Dahod(Veg. Market) APMC,Pegeon Pea(Arhar Fali),Pigeon Pea (Arhar Fali),Local,2026-12-08,2500.0,4000.0,3500.0
+Gujarat,Kheda,Nadiyad(Piplag) APMC,Pegeon Pea(Arhar Fali),Pigeon Pea (Arhar Fali),FAQ,2026-12-08,3000.0,4000.0,3500.0
 Gujarat,Navsari,Navsari APMC,Pegeon Pea(Arhar Fali),Pigeon Pea (Arhar Fali),Local,2026-12-08,5000.0,5500.0,5250.0
 Gujarat,Vadodara(Baroda),Padra APMC,Pegeon Pea(Arhar Fali),Other,FAQ,2026-12-08,4000.0,5000.0,4500.0
 Gujarat,Surat,Surat APMC,Pegeon Pea(Arhar Fali),Other,FAQ,2026-12-08,3000.0,8000.0,5500.0
@@ -1609,6 +1613,7 @@ Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Tomato,Tomato,Local,2026-12-08,600.0,1
 Gujarat,Morbi,Morbi APMC,Tomato,Tomato,FAQ,2026-12-08,800.0,2200.0,1500.0
 Gujarat,Kheda,Nadiad APMC,Tomato,Tomato,FAQ,2026-12-08,1500.0,1800.0,1750.0
 Gujarat,Kheda,Nadiyad(Chaklasi) APMC,Tomato,Tomato,FAQ,2026-12-08,1500.0,1700.0,1600.0
+Gujarat,Kheda,Nadiyad(Piplag) APMC,Tomato,Tomato,FAQ,2026-12-08,1200.0,1700.0,1500.0
 Gujarat,Navsari,Navsari APMC,Tomato,Tomato,Local,2026-12-08,1000.0,1800.0,1400.0
 Gujarat,Vadodara(Baroda),Padra APMC,Tomato,Other,FAQ,2026-12-08,800.0,1300.0,1050.0
 Gujarat,Bhavnagar,Palitana APMC,Tomato,Hybrid,Medium,2026-12-08,1250.0,2250.0,1750.0
@@ -1693,6 +1698,7 @@ Haryana,Hissar,Hansi APMC,Apple,Other,Grade B,2026-12-08,8000.0,18000.0,14000.0
 Haryana,Karnal,Indri APMC,Apple,Apple,Medium,2026-12-08,6000.0,12000.0,10000.0
 Haryana,Yamuna Nagar,Jagadhri APMC,Apple,Apple,Medium,2026-12-08,4000.0,9000.0,6000.0
 Haryana,Jhajar,Jhajjar APMC,Apple,Other,Medium,2026-12-08,5000.0,5000.0,5000.0
+Haryana,Sonipat,Kharkhoda APMC,Apple,Kasmir/Shimla - II,Grade A,2026-12-08,10000.0,12000.0,10300.0
 Haryana,Kurukshetra,Ladwa APMC,Apple,Simla,Medium,2026-12-08,22000.0,25000.0,24000.0
 Haryana,Ambala,Naraingarh APMC,Apple,Apple,Medium,2026-12-08,4000.0,8000.0,6500.0
 Haryana,Panipat,Panipat APMC,Apple,Other,Local,2026-12-08,3000.0,13000.0,8000.0
@@ -1738,6 +1744,7 @@ Haryana,Kurukshetra,Shahabad APMC,Bhindi(Ladies Finger),Bhindi,Medium,2026-12-08
 Haryana,Sonipat,Gohana APMC,Bitter gourd,Other,Medium,2026-12-08,2000.0,4000.0,3000.0
 Haryana,Gurgaon,Gurgaon APMC,Bitter gourd,Other,Grade B,2026-12-08,3000.0,5000.0,4000.0
 Haryana,Hissar,Hansi APMC,Bitter gourd,Other,FAQ,2026-12-08,3000.0,3500.0,3250.0
+Haryana,Jhajar,Bahadurgarh APMC,Bottle gourd,Other,Medium,2026-12-08,1200.0,1600.0,1400.0
 Haryana,Faridabad,Ballabhgarh APMC,Bottle gourd,Other,FAQ,2026-12-08,1000.0,1400.0,1200.0
 Haryana,Hissar,Barwala(Hisar) APMC,Bottle gourd,Bottle Gourd,Local,2026-12-08,1500.0,1500.0,1500.0
 Haryana,Yamuna Nagar,Chhachrauli APMC,Bottle gourd,Bottle Gourd,Local,2026-12-08,3500.0,3500.0,3500.0
@@ -1755,6 +1762,7 @@ Haryana,Sonipat,Sonepat APMC,Bottle gourd,Other,FAQ,2026-12-08,2500.0,3000.0,290
 Haryana,Kurukshetra,Thanesar APMC,Bottle gourd,Bottle Gourd,Local,2026-12-08,1500.0,2000.0,1750.0
 Haryana,Jhajar,Bahadurgarh APMC,Brinjal,Other,Medium,2026-12-08,1000.0,1500.0,1200.0
 Haryana,Faridabad,Ballabhgarh APMC,Brinjal,Other,FAQ,2026-12-08,1000.0,1400.0,1200.0
+Haryana,Panchkula,Barwala APMC,Brinjal,Brinjal,FAQ,2026-12-08,1000.0,1000.0,1000.0
 Haryana,Hissar,Barwala(Hisar) APMC,Brinjal,Brinjal,Local,2026-12-08,800.0,1000.0,850.0
 Haryana,Faridabad,Faridabad APMC,Brinjal,Brinjal,Local,2026-12-08,1250.0,1500.0,1375.0
 Haryana,Mewat,FerozpurZirkha(Nagina) APMC,Brinjal,Other,Local,2026-12-08,800.0,1200.0,1000.0
@@ -1770,6 +1778,7 @@ Haryana,Ambala,Naraingarh APMC,Brinjal,Brinjal,Medium,2026-12-08,1000.0,1000.0,1
 Haryana,Mahendragarh-Narnaul,Narnaul APMC,Brinjal,Brinjal,Medium,2026-12-08,1000.0,2000.0,1500.0
 Haryana,Panipat,Panipat APMC,Brinjal,Other,Local,2026-12-08,600.0,1000.0,800.0
 Haryana,Kaithal,Pundri APMC,Brinjal,Other,FAQ,2026-12-08,1300.0,1400.0,1350.0
+Haryana,Panchkula,Raipur Rani APMC,Brinjal,Other,Local,2026-12-08,1500.0,1700.0,1500.0
 Haryana,Fatehabad,Ratia APMC,Brinjal,Other,Grade A,2026-12-08,1000.0,1200.0,1100.0
 Haryana,Yamuna Nagar,Sadhaura APMC,Brinjal,Brinjal,Local,2026-12-08,1100.0,1300.0,1200.0
 Haryana,Kurukshetra,Shahabad APMC,Brinjal,Brinjal,Medium,2026-12-08,800.0,1500.0,900.0
@@ -1809,6 +1818,7 @@ Haryana,Sonipat,Sonepat APMC,Capsicum,Other,FAQ,2026-12-08,3500.0,4500.0,4000.0
 Haryana,Kurukshetra,Thanesar APMC,Capsicum,Capsicum,Local,2026-12-08,1500.0,2000.0,1750.0
 Haryana,Jhajar,Bahadurgarh APMC,Carrot,Other,Medium,2026-12-08,1000.0,1400.0,1200.0
 Haryana,Faridabad,Ballabhgarh APMC,Carrot,Carrot,FAQ,2026-12-08,1500.0,1800.0,1600.0
+Haryana,Panchkula,Barwala APMC,Carrot,Carrot,FAQ,2026-12-08,1000.0,2000.0,1500.0
 Haryana,Hissar,Barwala(Hisar) APMC,Carrot,Carrot,Local,2026-12-08,1000.0,1800.0,1500.0
 Haryana,Yamuna Nagar,Chhachrauli APMC,Carrot,Carrot,Local,2026-12-08,1100.0,1100.0,1100.0
 Haryana,Faridabad,Faridabad APMC,Carrot,Other,Local,2026-12-08,1800.0,1800.0,1800.0
@@ -1832,6 +1842,7 @@ Haryana,Sonipat,Sonepat APMC,Carrot,Other,FAQ,2026-12-08,1500.0,2500.0,2000.0
 Haryana,Mewat,Tauru APMC,Carrot,Carrot,FAQ,2026-12-08,1000.0,1200.0,1100.0
 Haryana,Kurukshetra,Thanesar APMC,Carrot,Carrot,Medium,2026-12-08,1500.0,2500.0,2000.0
 Haryana,Jhajar,Bahadurgarh APMC,Cauliflower,Other,Medium,2026-12-08,800.0,1000.0,900.0
+Haryana,Panchkula,Barwala APMC,Cauliflower,Local,FAQ,2026-12-08,800.0,1000.0,900.0
 Haryana,Hissar,Barwala(Hisar) APMC,Cauliflower,Cauliflower,Local,2026-12-08,1000.0,1200.0,1100.0
 Haryana,Yamuna Nagar,Chhachrauli APMC,Cauliflower,Cauliflower,Local,2026-12-08,700.0,1600.0,800.0
 Haryana,Faridabad,Faridabad APMC,Cauliflower,Cauliflower,Local,2026-12-08,1250.0,1250.0,1250.0
@@ -2189,6 +2200,7 @@ Haryana,Hissar,Hansi APMC,Pumpkin,Other,FAQ,2026-12-08,1500.0,2000.0,1750.0
 Haryana,Yamuna Nagar,Jagadhri APMC,Pumpkin,Pumpkin,Medium,2026-12-08,1000.0,1100.0,1050.0
 Haryana,Kurukshetra,Ladwa APMC,Pumpkin,Pumpkin,Medium,2026-12-08,2000.0,2500.0,2500.0
 Haryana,Ambala,Naraingarh APMC,Pumpkin,Pumpkin,Medium,2026-12-08,1000.0,1200.0,1100.0
+Haryana,Panchkula,Raipur Rani APMC,Pumpkin,Pumpkin,Local,2026-12-08,1400.0,1600.0,1400.0
 Haryana,Kurukshetra,Thanesar APMC,Pumpkin,Pumpkin,Local,2026-12-08,1000.0,2000.0,1500.0
 Haryana,Jhajar,Bahadurgarh APMC,Raddish,Other,Medium,2026-12-08,800.0,1000.0,900.0
 Haryana,Faridabad,Ballabhgarh APMC,Raddish,Other,FAQ,2026-12-08,700.0,900.0,800.0
@@ -2225,6 +2237,7 @@ Haryana,Hissar,Hansi APMC,Spinach,Other,FAQ,2026-12-08,1000.0,1500.0,1250.0
 Haryana,Kurukshetra,Ladwa APMC,Spinach,Other,Medium,2026-12-08,1500.0,2500.0,2500.0
 Haryana,Ambala,Naraingarh APMC,Spinach,Spinach,Medium,2026-12-08,600.0,1000.0,850.0
 Haryana,Kaithal,Pundri APMC,Spinach,Other,FAQ,2026-12-08,700.0,800.0,750.0
+Haryana,Panchkula,Raipur Rani APMC,Spinach,Spinach,Local,2026-12-08,1400.0,1600.0,1400.0
 Haryana,Kurukshetra,Shahabad APMC,Spinach,Spinach,Medium,2026-12-08,600.0,1200.0,1000.0
 Haryana,Gurgaon,Sohna APMC,Spinach,Spinach,Local,2026-12-08,1000.0,1800.0,1500.0
 Haryana,Sonipat,Sonepat APMC,Spinach,Other,FAQ,2026-12-08,1600.0,2000.0,2000.0
@@ -2269,6 +2282,7 @@ Haryana,Ambala,Naraingarh APMC,Tomato,Tomato,Medium,2026-12-08,800.0,2000.0,1500
 Haryana,Mahendragarh-Narnaul,Narnaul APMC,Tomato,Tomato,Medium,2026-12-08,800.0,1500.0,1200.0
 Haryana,Faridabad,"New Grain Market , Faridabad APMC",Tomato,Tomato,Local,2026-12-08,1000.0,1500.0,1250.0
 Haryana,Panipat,Panipat APMC,Tomato,Other,Local,2026-12-08,1200.0,1700.0,1500.0
+Haryana,Panchkula,Raipur Rani APMC,Tomato,Tomato,Local,2026-12-08,2400.0,2600.0,2400.0
 Haryana,Fatehabad,Ratia APMC,Tomato,Other,Grade A,2026-12-08,1500.0,2000.0,1800.0
 Haryana,Rewari,Rewari APMC,Tomato,Other,Medium,2026-12-08,1000.0,3500.0,2500.0
 Haryana,Rohtak,Rohtak APMC,Tomato,Other,Medium,2026-12-08,1000.0,2000.0,1500.0
@@ -2731,8 +2745,8 @@ Jammu and Kashmir,Udhampur,Fruit and Vegetable Market Udhampur,Apple,Delicious,G
 Jammu and Kashmir,Kupwara,Handwara Kupwara (F&V),Apple,Delicious,Medium,2026-12-08,3750.0,5312.5,3937.5
 Jammu and Kashmir,Kulgam,Kulgam (F&V),Apple,Delicious,Grade A,2026-12-08,5000.0,5312.5,5168.75
 Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Apple,Apple,Medium,2026-12-08,6000.0,15000.0,10500.0
-Jammu and Kashmir,Pulwama,Pachar Pulwama (F&V),Apple,Delicious,Grade B,2026-12-08,4200.0,4200.0,4200.0
 Jammu and Kashmir,Pulwama,Pachar Pulwama (F&V),Apple,Delicious,Grade A,2026-12-08,5700.0,5700.0,5700.0
+Jammu and Kashmir,Pulwama,Pachar Pulwama (F&V),Apple,Delicious,Grade B,2026-12-08,4200.0,4200.0,4200.0
 Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Apple,Delicious,Grade A,2026-12-08,5312.5,6875.0,5937.5
 Jammu and Kashmir,Pulwama,Prichoo Pulwama (F&V),Apple,Delicious,Grade A,2026-12-08,5700.0,5700.0,5700.0
 Jammu and Kashmir,Pulwama,Prichoo Pulwama (F&V),Apple,Delicious,Grade B,2026-12-08,4100.0,4100.0,4100.0
@@ -2820,6 +2834,7 @@ Karnataka,Bengaluru,Bengaluru APMC,Alasande Gram,Alasande Gram,Medium,2026-12-08
 Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Alsandikai,Alsandikai,Local,2026-12-08,2500.0,2700.0,2600.0
 Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Apple,Apple,Large,2026-12-08,11000.0,18000.0,14000.0
 Karnataka,Shivamogga,APMC THIRTHAHALLI,Arecanut(Betelnut/Supari),Churu,Local,2026-12-08,23700.0,23900.0,23900.0
+Karnataka,Shivamogga,APMC THIRTHAHALLI,Arecanut(Betelnut/Supari),Gorabalu,Local,2026-12-08,28000.0,29000.0,29000.0
 Karnataka,Shivamogga,APMC THIRTHAHALLI,Arecanut(Betelnut/Supari),Rashi,Local,2026-12-08,44400.0,44400.0,44400.0
 Karnataka,Dakshina Kannada,Bantwala APMC,Arecanut(Betelnut/Supari),Cqca,Local,2026-12-08,18000.0,30000.0,29300.0
 Karnataka,Dakshina Kannada,Bantwala APMC,Arecanut(Betelnut/Supari),New Variety,Local,2026-12-08,30000.0,35500.0,32000.0
@@ -3311,6 +3326,7 @@ Keralam,Wayanad,Mananthavady Market,Ashgourd,Ashgourd,FAQ,2026-12-08,1000.0,1200
 Keralam,Malappuram,Manjeri Market,Ashgourd,Other,Local,2026-12-08,2750.0,2850.0,2800.0
 Keralam,Kasargod,Manjeswaram Market,Ashgourd,Ashgourd,FAQ,2026-12-08,4000.0,5000.0,4500.0
 Keralam,Kozhikode(Calicut),Mukkom Market,Ashgourd,Other,FAQ,2026-12-08,2200.0,2600.0,2400.0
+Keralam,Idukki,Munnar Market,Ashgourd,Other,Medium,2026-12-08,5000.0,5000.0,5000.0
 Keralam,Ernakulam,North Paravur Market,Ashgourd,Ashgourd,Medium,2026-12-08,2500.0,3000.0,2800.0
 Keralam,Pathanamthitta,Omalloor Market,Ashgourd,Ashgourd,FAQ,2026-12-08,5.0,7.0,6.0
 Keralam,Palakad,Palakkad Market,Ashgourd,Ashgourd,Large,2026-12-08,1500.0,2000.0,1800.0
@@ -3378,6 +3394,7 @@ Keralam,Kollam,Kollam Market,Banana,Poovan,Medium,2026-12-08,4100.0,4500.0,4300.
 Keralam,Kollam,Kollam Market,Banana,Rasakathai,Medium,2026-12-08,8000.0,8500.0,8200.0
 Keralam,Kollam,Kollam Market,Banana,Robusta,Medium,2026-12-08,2700.0,3000.0,2800.0
 Keralam,Thiruvananthapuram,Kollayil VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,4500.0,4900.0,4700.0
+Keralam,Kozhikode(Calicut),Koodaranji VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,4100.0,4300.0,4200.0
 Keralam,Kottayam,Kottayam Market,Banana,Nendra Bale,Medium,2026-12-08,5200.0,5600.0,5400.0
 Keralam,Kottayam,Kottayam Market,Banana,Palayamthodan,Medium,2026-12-08,2200.0,2600.0,2400.0
 Keralam,Kottayam,Kottayam Market,Banana,Poovan,Medium,2026-12-08,4700.0,5100.0,4900.0
@@ -3436,16 +3453,17 @@ Keralam,Kollam,Puthur VFPCK Market,Banana,Poovan,Local,2026-12-08,3500.0,5200.0,
 Keralam,Kottayam,Ramapuram VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,4600.0,4800.0,4700.0
 Keralam,Kollam,Sooranad VFPCK Market,Banana,Nendra Bale,Local,2026-12-08,4000.0,7000.0,6500.0
 Keralam,Kollam,Sooranad VFPCK Market,Banana,Palayamthodan,Local,2026-12-08,1500.0,2200.0,1700.0
-Keralam,Kannur,Taliparamba Market,Banana,Other,Small,2026-12-08,8900.0,9100.0,9000.0
 Keralam,Kannur,Taliparamba Market,Banana,Other,Large,2026-12-08,5400.0,5600.0,5500.0
+Keralam,Kannur,Taliparamba Market,Banana,Other,Small,2026-12-08,8900.0,9100.0,9000.0
 Keralam,Malappuram,Thalappara VFPCK Market,Banana,Nendra Bale,Local,2026-12-08,4100.0,4300.0,4200.0
-Keralam,Kannur,Thalasserry Market,Banana,Other,Large,2026-12-08,5400.0,6300.0,5800.0
 Keralam,Kannur,Thalasserry Market,Banana,Other,Small,2026-12-08,7400.0,8200.0,7800.0
+Keralam,Kannur,Thalasserry Market,Banana,Other,Large,2026-12-08,5400.0,6300.0,5800.0
 Keralam,Kollam,Thalavoor VFPCK Market,Banana,Banana - Ripe,Grade A,2026-12-08,5500.0,5500.0,5500.0
 Keralam,Malappuram,Thiruvali VFPCK Market,Banana,Nendra Bale,Local,2026-12-08,4300.0,4500.0,4400.0
 Keralam,Ernakulam,Thiruvaniyoor VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,4300.0,6000.0,5200.0
 Keralam,Ernakulam,Thiruvaniyoor VFPCK Market,Banana,Palayamthodan,Grade A,2026-12-08,1100.0,3300.0,2100.0
 Keralam,Ernakulam,Thuravoor VFPCK Market,Banana,Nendra Bale,Grade Range-1,2026-12-08,5000.0,5000.0,5000.0
+Keralam,Ernakulam,Thuravoor VFPCK Market,Banana,Palayamthodan,Grade Range-1,2026-12-08,1900.0,1900.0,1900.0
 Keralam,Ernakulam,Thuravoor VFPCK Market,Banana,Poovan,Grade Range-1,2026-12-08,6000.0,6000.0,6000.0
 Keralam,Thirssur,Varandarappilly VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,2000.0,5200.0,4700.0
 Keralam,Kottayam,Vayala VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,5200.0,5200.0,5200.0
@@ -3453,6 +3471,7 @@ Keralam,Kollam,Veliyam VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,6500.0
 Keralam,Thiruvananthapuram,Vellanad VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,5000.0,5500.0,5200.0
 Keralam,Kottayam,Vempally VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,4300.0,4500.0,4400.0
 Keralam,Thiruvananthapuram,Vengannore VFPCK Market,Banana,Nendra Bale,Grade A,2026-12-08,5000.0,5500.0,5200.0
+Keralam,Ernakulam,Angamaly Market,Banana - Green,Banana - Green,FAQ,2026-12-08,4600.0,5400.0,5000.0
 Keralam,Thiruvananthapuram,Aralamoodu Market,Banana - Green,Banana - Green,FAQ,2026-12-08,5500.0,6000.0,6000.0
 Keralam,Kottayam,Athirampuzha Market,Banana - Green,Banana - Green,FAQ,2026-12-08,4600.0,4800.0,4700.0
 Keralam,Thiruvananthapuram,Attingal Market,Banana - Green,Other,Local,2026-12-08,3700.0,4200.0,4000.0
@@ -3479,6 +3498,7 @@ Keralam,Malappuram,Manjeri Market,Banana - Green,Other,Local,2026-12-08,4750.0,4
 Keralam,Kasargod,Manjeswaram Market,Banana - Green,Other,FAQ,2026-12-08,4500.0,6000.0,5250.0
 Keralam,Kozhikode(Calicut),Mukkom Market,Banana - Green,Banana - Green,FAQ,2026-12-08,4400.0,4600.0,4500.0
 Keralam,Idukki,Munnar Market,Banana - Green,Banana - Green,Medium,2026-12-08,9000.0,9000.0,9000.0
+Keralam,Idukki,Nedumkandam Market,Banana - Green,Other,FAQ,2026-12-08,5500.0,6000.0,5500.0
 Keralam,Thiruvananthapuram,Neyyatinkara Market,Banana - Green,Banana - Green,FAQ,2026-12-08,6000.0,6500.0,6200.0
 Keralam,Ernakulam,North Paravur Market,Banana - Green,Banana - Green,Medium,2026-12-08,3700.0,4500.0,4000.0
 Keralam,Palakad,Palakkad Market,Banana - Green,Banana - Green,FAQ,2026-12-08,4300.0,5300.0,4900.0
@@ -3511,6 +3531,7 @@ Keralam,Kottayam,Kottayam Market,Beetroot,Beetroot,FAQ,2026-12-08,4200.0,4600.0,
 Keralam,Malappuram,Manjeri Market,Beetroot,Other,Local,2026-12-08,3750.0,3850.0,3800.0
 Keralam,Kasargod,Manjeswaram Market,Beetroot,Beetroot,FAQ,2026-12-08,5000.0,6000.0,5500.0
 Keralam,Kozhikode(Calicut),Mukkom Market,Beetroot,Beetroot,FAQ,2026-12-08,3400.0,3600.0,3500.0
+Keralam,Idukki,Munnar Market,Beetroot,Other,Medium,2026-12-08,6800.0,6800.0,6800.0
 Keralam,Thiruvananthapuram,Neyyatinkara Market,Beetroot,Beetroot,FAQ,2026-12-08,5400.0,6000.0,5600.0
 Keralam,Ernakulam,North Paravur Market,Beetroot,Beetroot,FAQ,2026-12-08,4700.0,5500.0,5000.0
 Keralam,Palakad,Palakkad Market,Beetroot,Beetroot,FAQ,2026-12-08,3500.0,4000.0,3800.0
@@ -3529,6 +3550,7 @@ Keralam,Kottayam,Kottayam Market,Bengal Gram(Gram)(Whole),Bengal Gram (Split),FA
 Keralam,Palakad,Palakkad Market,Bengal Gram(Gram)(Whole),Average (Whole),FAQ,2026-12-08,9500.0,11500.0,10600.0
 Keralam,Ernakulam,Angamaly Market,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,3000.0,5000.0,4000.0
 Keralam,Thiruvananthapuram,Aralamoodu Market,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,4000.0,4000.0,4000.0
+Keralam,Alappuzha,Aroor Market,Bhindi(Ladies Finger),Other,Grade A,2026-12-08,4500.0,4700.0,4600.0
 Keralam,Kottayam,Athirampuzha Market,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,3500.0,3700.0,3600.0
 Keralam,Thiruvananthapuram,Attingal Market,Bhindi(Ladies Finger),Other,Local,2026-12-08,3800.0,4200.0,4000.0
 Keralam,Thiruvananthapuram,Chala Market,Bhindi(Ladies Finger),Other,FAQ,2026-12-08,2100.0,2700.0,2500.0
@@ -3542,6 +3564,7 @@ Keralam,Kozhikode(Calicut),Kallachi Market,Bhindi(Ladies Finger),Other,FAQ,2026-
 Keralam,Wayanad,Kalpetta Market,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,2800.0,3000.0,2900.0
 Keralam,Kannur,Kannur Market,Bhindi(Ladies Finger),Bhindi,Grade A,2026-12-08,3800.0,4200.0,4000.0
 Keralam,Kasargod,Kasargod Market,Bhindi(Ladies Finger),Bhindi,Local,2026-12-08,8000.0,8500.0,8200.0
+Keralam,Alappuzha,Kayamkulam Market,Bhindi(Ladies Finger),Other,FAQ,2026-12-08,3300.0,3500.0,3400.0
 Keralam,Kollam,Kollam Market,Bhindi(Ladies Finger),Bhindi,Local,2026-12-08,3100.0,3500.0,3300.0
 Keralam,Kottayam,Kottayam Market,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,3200.0,3600.0,3400.0
 Keralam,Malappuram,Manjeri Market,Bhindi(Ladies Finger),Other,Local,2026-12-08,3750.0,3850.0,3800.0
@@ -3567,6 +3590,7 @@ Keralam,Idukki,Vandiperiyar Market,Bhindi(Ladies Finger),Other,Grade Range-1,202
 Keralam,Kozhikode(Calicut),Vengeri(Kozhikode) Market,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,2500.0,2800.0,2800.0
 Keralam,Ernakulam,Angamaly Market,Bitter gourd,Bitter Gourd,FAQ,2026-12-08,5000.0,8000.0,6500.0
 Keralam,Thiruvananthapuram,Aralamoodu Market,Bitter gourd,Bitter Gourd,FAQ,2026-12-08,7000.0,7500.0,7500.0
+Keralam,Alappuzha,Aroor Market,Bitter gourd,Other,FAQ,2026-12-08,6000.0,6200.0,6100.0
 Keralam,Kottayam,Athirampuzha Market,Bitter gourd,Bitter Gourd,FAQ,2026-12-08,6000.0,6200.0,6100.0
 Keralam,Thiruvananthapuram,Attingal Market,Bitter gourd,Other,Local,2026-12-08,5500.0,6500.0,6000.0
 Keralam,Thiruvananthapuram,Chala Market,Bitter gourd,Other,FAQ,2026-12-08,5800.0,6500.0,6000.0
@@ -3575,12 +3599,14 @@ Keralam,Thirssur,Chelakkara Market,Bitter gourd,Bitter Gourd,FAQ,2026-12-08,4000
 Keralam,Alappuzha,Chengannur Market,Bitter gourd,Other,FAQ,2026-12-08,5700.0,6200.0,6000.0
 Keralam,Alappuzha,Chennithala VFPCK Market,Bitter gourd,Bitter Gourd,Grade A,2026-12-08,8000.0,8000.0,8000.0
 Keralam,Alappuzha,Cherthala Market,Bitter gourd,Other,FAQ,2026-12-08,6000.0,6500.0,6200.0
+Keralam,Alappuzha,Edathwa VFPCK Market,Bitter gourd,Bitter Gourd,Grade A,2026-12-08,7000.0,7000.0,7000.0
 Keralam,Palakad,Elevancheri VFPCK Market,Bitter gourd,Bitter Gourd,Local,2026-12-08,3400.0,4200.0,3900.0
 Keralam,Kottayam,Ettumanoor Market,Bitter gourd,Bitter Gourd,FAQ,2026-12-08,6200.0,6600.0,6400.0
 Keralam,Alappuzha,Harippad Market,Bitter gourd,Other,FAQ,2026-12-08,6000.0,6500.0,6000.0
 Keralam,Kozhikode(Calicut),Kallachi Market,Bitter gourd,Bitter Gourd,FAQ,2026-12-08,5300.0,5700.0,5500.0
 Keralam,Wayanad,Kalpetta Market,Bitter gourd,Other,FAQ,2026-12-08,3100.0,3300.0,3200.0
 Keralam,Kannur,Kannur Market,Bitter gourd,Bitter Gourd,Grade A,2026-12-08,5400.0,5800.0,5600.0
+Keralam,Ernakulam,Karumaloor VFPCK Market,Bitter gourd,Bitter Gourd,Grade A,2026-12-08,7000.0,7400.0,7200.0
 Keralam,Thiruvananthapuram,Kattakada Market,Bitter gourd,Other,Grade B,2026-12-08,7500.0,7600.0,7500.0
 Keralam,Alappuzha,Kayamkulam Market,Bitter gourd,Other,FAQ,2026-12-08,5500.0,5700.0,5600.0
 Keralam,Kollam,Kollam Market,Bitter gourd,Bitter Gourd,Local,2026-12-08,6600.0,7000.0,6800.0
@@ -3696,6 +3722,7 @@ Keralam,Kottayam,Kottayam Market,Cabbage,Cabbage,FAQ,2026-12-08,3200.0,3600.0,34
 Keralam,Malappuram,Manjeri Market,Cabbage,Other,Local,2026-12-08,2150.0,2250.0,2200.0
 Keralam,Kasargod,Manjeswaram Market,Cabbage,Cabbage,FAQ,2026-12-08,3000.0,4000.0,3500.0
 Keralam,Kozhikode(Calicut),Mukkom Market,Cabbage,Cabbage,FAQ,2026-12-08,2200.0,2500.0,2300.0
+Keralam,Idukki,Munnar Market,Cabbage,Other,Medium,2026-12-08,6000.0,6000.0,6000.0
 Keralam,Thiruvananthapuram,Neyyatinkara Market,Cabbage,Other,FAQ,2026-12-08,3400.0,4000.0,3600.0
 Keralam,Ernakulam,North Paravur Market,Cabbage,Cabbage,FAQ,2026-12-08,2000.0,2500.0,2200.0
 Keralam,Palakad,Palakkad Market,Cabbage,Cabbage,FAQ,2026-12-08,1800.0,2500.0,2200.0
@@ -3813,8 +3840,8 @@ Keralam,Kollam,Kollam Market,Colacasia,Other,Local,2026-12-08,7000.0,7500.0,7300
 Keralam,Malappuram,Manjeri Market,Colacasia,Other,Local,2026-12-08,6450.0,6550.0,6500.0
 Keralam,Idukki,Munnar Market,Colacasia,Colacasia,Medium,2026-12-08,6500.0,6500.0,6500.0
 Keralam,Thiruvananthapuram,Neyyatinkara Market,Colacasia,Colacasia,FAQ,2026-12-08,5400.0,6000.0,5600.0
-Keralam,Ernakulam,North Paravur Market,Colacasia,Colacasia,Small,2026-12-08,4500.0,5500.0,5000.0
 Keralam,Ernakulam,North Paravur Market,Colacasia,Colacasia,Large,2026-12-08,6500.0,7000.0,6800.0
+Keralam,Ernakulam,North Paravur Market,Colacasia,Colacasia,Small,2026-12-08,4500.0,5500.0,5000.0
 Keralam,Palakad,Palakkad Market,Colacasia,Other,FAQ,2026-12-08,5500.0,6000.0,5800.0
 Keralam,Kottayam,Pampady Market,Colacasia,Other,FAQ,2026-12-08,4500.0,5500.0,5000.0
 Keralam,Malappuram,Parappanangadi Market,Colacasia,Colacasia,Small,2026-12-08,4600.0,4800.0,4700.0
@@ -3825,6 +3852,7 @@ Keralam,Ernakulam,Thrippunithura Market,Colacasia,Other,Medium,2026-12-08,7400.0
 Keralam,Kasargod,Kasargod Market,Copra,Copra,Local,2026-12-08,14000.0,14500.0,14200.0
 Keralam,Kannur,Kuthuparambu Market,Copra,Copra,FAQ,2026-12-08,15000.0,17000.0,16000.0
 Keralam,Malappuram,Manjeri Market,Coriander(Leaves),Coriander,Local,2026-12-08,7950.0,8050.0,8000.0
+Keralam,Idukki,Munnar Market,Coriander(Leaves),Coriander,Medium,2026-12-08,15000.0,15000.0,15000.0
 Keralam,Ernakulam,North Paravur Market,Coriander(Leaves),Coriander,FAQ,2026-12-08,10000.0,11500.0,10500.0
 Keralam,Malappuram,Parappanangadi Market,Coriander(Leaves),Coriander,FAQ,2026-12-08,4500.0,4700.0,4600.0
 Keralam,Kozhikode(Calicut),Quilandy Market,Coriander(Leaves),Other,FAQ,2026-12-08,6800.0,7000.0,7000.0
@@ -3846,6 +3874,7 @@ Keralam,Kozhikode(Calicut),Kallachi Market,Cowpea(Veg),Cowpea (Veg),FAQ,2026-12-
 Keralam,Wayanad,Kalpetta Market,Cowpea(Veg),Other,FAQ,2026-12-08,3100.0,3300.0,3200.0
 Keralam,Kannur,Kannur Market,Cowpea(Veg),Cowpea (Veg),Grade A,2026-12-08,3800.0,4100.0,3900.0
 Keralam,Kasargod,Kasargod Market,Cowpea(Veg),Cowpea (Veg),Local,2026-12-08,4000.0,4500.0,4200.0
+Keralam,Alappuzha,Kayamkulam Market,Cowpea(Veg),Other,FAQ,2026-12-08,2700.0,2900.0,2800.0
 Keralam,Kollam,Kollam Market,Cowpea(Veg),Other,Local,2026-12-08,4500.0,5000.0,4700.0
 Keralam,Kottayam,Kottayam Market,Cowpea(Veg),Cowpea (Veg),FAQ,2026-12-08,5200.0,5600.0,5400.0
 Keralam,Wayanad,Mananthavady Market,Cowpea(Veg),Cowpea (Veg),FAQ,2026-12-08,3800.0,4000.0,3900.0
@@ -3872,6 +3901,7 @@ Keralam,Alappuzha,Aroor Market,Cucumbar(Kheera),Other,FAQ,2026-12-08,3600.0,3800
 Keralam,Kottayam,Athirampuzha Market,Cucumbar(Kheera),Cucumbar,FAQ,2026-12-08,3000.0,3200.0,3100.0
 Keralam,Thiruvananthapuram,Chala Market,Cucumbar(Kheera),Other,FAQ,2026-12-08,2300.0,2700.0,2500.0
 Keralam,Thirssur,Chelakkara Market,Cucumbar(Kheera),Cucumbar,FAQ,2026-12-08,3500.0,3800.0,3600.0
+Keralam,Alappuzha,Chengannur Market,Cucumbar(Kheera),Other,FAQ,2026-12-08,1900.0,2200.0,2000.0
 Keralam,Kottayam,Ettumanoor Market,Cucumbar(Kheera),Cucumbar,FAQ,2026-12-08,2400.0,2800.0,2600.0
 Keralam,Kottayam,Ettumanoor VFPCK Market,Cucumbar(Kheera),Cucumbar,Grade A,2026-12-08,1800.0,2000.0,1900.0
 Keralam,Kozhikode(Calicut),Kallachi Market,Cucumbar(Kheera),Cucumbar,FAQ,2026-12-08,1600.0,2000.0,1800.0
@@ -3909,6 +3939,7 @@ Keralam,Thiruvananthapuram,Aralamoodu Market,Drumstick,Drumstick,FAQ,2026-12-08,
 Keralam,Thiruvananthapuram,Chala Market,Drumstick,Other,FAQ,2026-12-08,12000.0,13000.0,12500.0
 Keralam,Thirssur,Chavakkad Market,Drumstick,Drumstick,FAQ,2026-12-08,6000.0,7000.0,7000.0
 Keralam,Thirssur,Chelakkara Market,Drumstick,Drumstick,FAQ,2026-12-08,7000.0,7500.0,7200.0
+Keralam,Alappuzha,Chengannur Market,Drumstick,Other,FAQ,2026-12-08,11800.0,12300.0,12000.0
 Keralam,Kozhikode(Calicut),Kallachi Market,Drumstick,Drumstick,FAQ,2026-12-08,10200.0,10600.0,10400.0
 Keralam,Alappuzha,Kayamkulam Market,Drumstick,Other,FAQ,2026-12-08,11900.0,12100.0,12000.0
 Keralam,Malappuram,Manjeri Market,Drumstick,Other,Local,2026-12-08,12950.0,13050.0,13000.0
@@ -3926,6 +3957,7 @@ Keralam,Idukki,Vandiperiyar Market,Drumstick,Drumstick,Grade Range-1,2026-12-08,
 Keralam,Thirssur,Chelakkara Market,Duster Beans,Other,FAQ,2026-12-08,7400.0,7800.0,7500.0
 Keralam,Thiruvananthapuram,Neyyatinkara Market,Duster Beans,Other,FAQ,2026-12-08,3400.0,4000.0,3700.0
 Keralam,Ernakulam,ARWM Muvattupuzha,Elephant Yam(Suran)/Amorphophallus,Elephant Yam (Suran),Local,2026-12-08,2800.0,3500.0,3000.0
+Keralam,Ernakulam,Angamaly Market,Elephant Yam(Suran)/Amorphophallus,Amorphophallus,FAQ,2026-12-08,4000.0,6000.0,5000.0
 Keralam,Thiruvananthapuram,Aralamoodu Market,Elephant Yam(Suran)/Amorphophallus,Amorphophallus,FAQ,2026-12-08,4000.0,4000.0,4000.0
 Keralam,Alappuzha,Aroor Market,Elephant Yam(Suran)/Amorphophallus,Amorphophallus,FAQ,2026-12-08,4100.0,4300.0,4200.0
 Keralam,Thiruvananthapuram,Attingal Market,Elephant Yam(Suran)/Amorphophallus,Other,Local,2026-12-08,3700.0,5000.0,4000.0
@@ -3966,6 +3998,7 @@ Keralam,Idukki,Vandiperiyar Market,French Beans(Frasbean),French Beans (Frasbean
 Keralam,Kozhikode(Calicut),Vengeri(Kozhikode) Market,French Beans(Frasbean),French Beans (Frasbean),FAQ,2026-12-08,3300.0,3600.0,3600.0
 Keralam,Ernakulam,Angamaly Market,Garlic,Average,FAQ,2026-12-08,23000.0,28000.0,26000.0
 Keralam,Alappuzha,Aroor Market,Garlic,Other,FAQ,2026-12-08,22000.0,23100.0,23000.0
+Keralam,Alappuzha,Chengannur Market,Garlic,Garlic,FAQ,2026-12-08,15500.0,16200.0,16000.0
 Keralam,Malappuram,Manjeri Market,Garlic,Other,Local,2026-12-08,18950.0,19050.0,19000.0
 Keralam,Ernakulam,North Paravur Market,Garlic,Average,Grade Range-1,2026-12-08,21000.0,24000.0,23000.0
 Keralam,Palakad,Palakkad Market,Garlic,Garlic,FAQ,2026-12-08,26000.0,27000.0,26600.0
@@ -3978,6 +4011,7 @@ Keralam,Alappuzha,Aroor Market,Ginger(Green),Other,FAQ,2026-12-08,15000.0,15200.
 Keralam,Thiruvananthapuram,Chala Market,Ginger(Green),Other,FAQ,2026-12-08,7200.0,7800.0,7500.0
 Keralam,Thirssur,Chavakkad Market,Ginger(Green),Green Ginger,FAQ,2026-12-08,7000.0,9000.0,9000.0
 Keralam,Thirssur,Chelakkara Market,Ginger(Green),Green Ginger,FAQ,2026-12-08,8500.0,9000.0,8800.0
+Keralam,Alappuzha,Chengannur Market,Ginger(Green),Green Ginger,FAQ,2026-12-08,7900.0,8200.0,8000.0
 Keralam,Kozhikode(Calicut),Kallachi Market,Ginger(Green),Green Ginger,FAQ,2026-12-08,8800.0,9200.0,9000.0
 Keralam,Wayanad,Kalpetta Market,Ginger(Green),Green Ginger,FAQ,2026-12-08,8100.0,8300.0,8200.0
 Keralam,Alappuzha,Kayamkulam Market,Ginger(Green),Other,FAQ,2026-12-08,6900.0,7100.0,7000.0
@@ -4003,6 +4037,7 @@ Keralam,Thiruvananthapuram,Chala Market,Grapes,Other,Medium,2026-12-08,7500.0,85
 Keralam,Malappuram,Manjeri Market,Grapes,Other,Local,2026-12-08,7450.0,7550.0,7500.0
 Keralam,Kozhikode(Calicut),Mukkom Market,Grapes,Other,Large,2026-12-08,9000.0,10000.0,9500.0
 Keralam,Palakad,Palakkad Market,Green Avare(W),Green Avare (W),FAQ,2026-12-08,4500.0,5000.0,4800.0
+Keralam,Ernakulam,Angamaly Market,Green Chilli,Green Chilly,FAQ,2026-12-08,5500.0,11000.0,8400.0
 Keralam,Thiruvananthapuram,Aralamoodu Market,Green Chilli,Green Chilly,FAQ,2026-12-08,6000.0,7000.0,7000.0
 Keralam,Alappuzha,Aroor Market,Green Chilli,Other,FAQ,2026-12-08,5800.0,6000.0,5900.0
 Keralam,Thiruvananthapuram,Chala Market,Green Chilli,Other,Large,2026-12-08,22000.0,24000.0,23000.0
@@ -4020,8 +4055,8 @@ Keralam,Malappuram,Manjeri Market,Green Chilli,Other,Local,2026-12-08,5950.0,605
 Keralam,Kasargod,Manjeswaram Market,Green Chilli,Green Chilly,FAQ,2026-12-08,7000.0,8000.0,7500.0
 Keralam,Kozhikode(Calicut),Mukkom Market,Green Chilli,Green Chilly,FAQ,2026-12-08,5000.0,5400.0,5200.0
 Keralam,Thiruvananthapuram,Neyyatinkara Market,Green Chilli,Green Chilly,FAQ,2026-12-08,7400.0,8000.0,7700.0
-Keralam,Ernakulam,North Paravur Market,Green Chilli,Green Chilly,Large,2026-12-08,6000.0,7000.0,6500.0
 Keralam,Ernakulam,North Paravur Market,Green Chilli,Green Chilly,Small,2026-12-08,5000.0,6000.0,5500.0
+Keralam,Ernakulam,North Paravur Market,Green Chilli,Green Chilly,Large,2026-12-08,6000.0,7000.0,6500.0
 Keralam,Pathanamthitta,Omalloor Market,Green Chilli,Green Chilly,FAQ,2026-12-08,2500.0,3000.0,2850.0
 Keralam,Palakad,Palakkad Market,Green Chilli,Green Chilly,FAQ,2026-12-08,8000.0,9000.0,8600.0
 Keralam,Malappuram,Parappanangadi Market,Green Chilli,Other,FAQ,2026-12-08,5400.0,5600.0,5500.0
@@ -4050,8 +4085,8 @@ Keralam,Thiruvananthapuram,Aralamoodu Market,Lemon,Other,FAQ,2026-12-08,9000.0,1
 Keralam,Thiruvananthapuram,Chala Market,Lemon,Other,Large,2026-12-08,6000.0,7000.0,6500.0
 Keralam,Thiruvananthapuram,Chala Market,Lemon,Other,Small,2026-12-08,11000.0,12000.0,11500.0
 Keralam,Alappuzha,Chengannur Market,Lemon,Lemon,FAQ,2026-12-08,4900.0,5200.0,5000.0
-Keralam,Ernakulam,North Paravur Market,Lemon,Lemon,Small,2026-12-08,8000.0,9000.0,8500.0
 Keralam,Ernakulam,North Paravur Market,Lemon,Lemon,Large,2026-12-08,9000.0,10000.0,9500.0
+Keralam,Ernakulam,North Paravur Market,Lemon,Lemon,Small,2026-12-08,8000.0,9000.0,8500.0
 Keralam,Palakad,Palakkad Market,Lemon,Other,FAQ,2026-12-08,8000.0,9000.0,8600.0
 Keralam,Malappuram,Parappanangadi Market,Lemon,Lemon,FAQ,2026-12-08,6500.0,6700.0,6600.0
 Keralam,Ernakulam,Perumbavoor Market,Lemon,Lemon,Medium,2026-12-08,7000.0,8000.0,7500.0
@@ -4080,6 +4115,7 @@ Keralam,Thiruvananthapuram,Aralamoodu Market,Mango(Raw-Ripe),Mango - Raw-Ripe,FA
 Keralam,Thiruvananthapuram,Chala Market,Mango(Raw-Ripe),Other,FAQ,2026-12-08,9000.0,9500.0,9100.0
 Keralam,Thirssur,Chavakkad Market,Mango(Raw-Ripe),Mango - Raw-Ripe,FAQ,2026-12-08,6000.0,8000.0,8000.0
 Keralam,Thirssur,Chelakkara Market,Mango(Raw-Ripe),Other,FAQ,2026-12-08,6500.0,6800.0,6600.0
+Keralam,Alappuzha,Chengannur Market,Mango(Raw-Ripe),Mango - Raw-Ripe,FAQ,2026-12-08,5800.0,6100.0,6000.0
 Keralam,Kollam,Kollam Market,Mango(Raw-Ripe),Mango - Raw-Ripe,Local,2026-12-08,6400.0,7000.0,6700.0
 Keralam,Ernakulam,North Paravur Market,Mango(Raw-Ripe),Mango - Raw-Ripe,Medium,2026-12-08,8000.0,9000.0,8500.0
 Keralam,Palakad,Palakkad Market,Mango(Raw-Ripe),Mango - Raw-Ripe,FAQ,2026-12-08,9000.0,10000.0,9600.0
@@ -4099,6 +4135,7 @@ Keralam,Thiruvananthapuram,Chala Market,Onion,Onion,Small,2026-12-08,15000.0,164
 Keralam,Thirssur,Chavakkad Market,Onion,Big,FAQ,2026-12-08,5000.0,6000.0,6000.0
 Keralam,Thirssur,Chelakkara Market,Onion,Big,FAQ,2026-12-08,5800.0,6000.0,5900.0
 Keralam,Alappuzha,Chengannur Market,Onion,Onion,FAQ,2026-12-08,4900.0,5150.0,5000.0
+Keralam,Alappuzha,Chengannur Market,Onion,Small,FAQ,2026-12-08,17500.0,18200.0,18000.0
 Keralam,Kottayam,Ettumanoor Market,Onion,Big,FAQ,2026-12-08,5000.0,5400.0,5200.0
 Keralam,Kozhikode(Calicut),Kallachi Market,Onion,Big,FAQ,2026-12-08,4800.0,5200.0,5000.0
 Keralam,Kannur,Kannur Market,Onion,Onion,Grade A,2026-12-08,5200.0,5400.0,5300.0
@@ -4107,8 +4144,8 @@ Keralam,Alappuzha,Kayamkulam Market,Onion,Small,FAQ,2026-12-08,14400.0,14600.0,1
 Keralam,Kottayam,Kottayam Market,Onion,Big,FAQ,2026-12-08,5000.0,5400.0,5200.0
 Keralam,Kottayam,Kottayam Market,Onion,Onion,FAQ,2026-12-08,15500.0,15900.0,15700.0
 Keralam,Kozhikode(Calicut),Mukkom Market,Onion,Onion,FAQ,2026-12-08,5000.0,5500.0,5200.0
-Keralam,Ernakulam,North Paravur Market,Onion,1st Sort,Large,2026-12-08,5400.0,6000.0,5800.0
 Keralam,Ernakulam,North Paravur Market,Onion,1st Sort,Small,2026-12-08,14000.0,15000.0,14500.0
+Keralam,Ernakulam,North Paravur Market,Onion,1st Sort,Large,2026-12-08,5400.0,6000.0,5800.0
 Keralam,Palakad,Palakkad Market,Onion,Big,FAQ,2026-12-08,5000.0,5500.0,5300.0
 Keralam,Palakad,Palakkad Market,Onion,Small,FAQ,2026-12-08,16000.0,17000.0,16600.0
 Keralam,Malappuram,Parappanangadi Market,Onion,Other,FAQ,2026-12-08,4750.0,4950.0,4850.0
@@ -4162,6 +4199,7 @@ Keralam,Ernakulam,North Paravur Market,Potato,Red Nanital,FAQ,2026-12-08,5000.0,
 Keralam,Palakad,Palakkad Market,Potato,Potato,FAQ,2026-12-08,3000.0,4000.0,3600.0
 Keralam,Malappuram,Parappanangadi Market,Potato,Other,FAQ,2026-12-08,1880.0,2080.0,1980.0
 Keralam,Ernakulam,Perumbavoor Market,Potato,Potato,Medium,2026-12-08,3000.0,3600.0,3200.0
+Keralam,Kollam,Punalur Market,Potato,Potato,Medium,2026-12-08,3000.0,3500.0,3200.0
 Keralam,Kozhikode(Calicut),Quilandy Market,Potato,Other,FAQ,2026-12-08,2400.0,2500.0,2500.0
 Keralam,Kannur,Taliparamba Market,Potato,Potato,FAQ,2026-12-08,2700.0,2900.0,2800.0
 Keralam,Kannur,Thalasserry Market,Potato,Other,FAQ,2026-12-08,2000.0,2800.0,2300.0
@@ -4209,6 +4247,7 @@ Keralam,Wayanad,Kalpetta Market,Rubber,Other,FAQ,2026-12-08,25200.0,25400.0,2530
 Keralam,Wayanad,Mananthavady Market,Rubber,Other,Local,2026-12-08,23000.0,23000.0,23000.0
 Keralam,Wayanad,Pulpally Market,Rubber,Other,Local,2026-12-08,22600.0,22800.0,22700.0
 Keralam,Ernakulam,North Paravur Market,Seemebadnekai,Other,FAQ,2026-12-08,2200.0,3000.0,2500.0
+Keralam,Ernakulam,Angamaly Market,Snakeguard,Snakeguard,FAQ,2026-12-08,3500.0,6000.0,4700.0
 Keralam,Thiruvananthapuram,Aralamoodu Market,Snakeguard,Snakeguard,FAQ,2026-12-08,4000.0,4000.0,4000.0
 Keralam,Alappuzha,Aroor Market,Snakeguard,Other,FAQ,2026-12-08,4500.0,4700.0,4600.0
 Keralam,Kottayam,Athirampuzha Market,Snakeguard,Snakeguard,FAQ,2026-12-08,2500.0,2700.0,2600.0
@@ -4247,12 +4286,14 @@ Keralam,Kozhikode(Calicut),Vengeri(Kozhikode) Market,Snakeguard,Snakeguard,FAQ,2
 Keralam,Ernakulam,North Paravur Market,Sweet Potato,Hosur Green,Medium,2026-12-08,3500.0,4000.0,3800.0
 Keralam,Palakad,Palakkad Market,Sweet Potato,Sweet Potato,FAQ,2026-12-08,3000.0,4000.0,3600.0
 Keralam,Malappuram,Parappanangadi Market,Sweet Potato,Hosur Green,FAQ,2026-12-08,2300.0,2500.0,2400.0
+Keralam,Ernakulam,Angamaly Market,Tapioca,Tapioca,FAQ,2026-12-08,2500.0,3500.0,3000.0
 Keralam,Thiruvananthapuram,Aralamoodu Market,Tapioca,Tapioca,FAQ,2026-12-08,3500.0,3500.0,3500.0
 Keralam,Thirssur,Chavakkad Market,Tapioca,Tapioca,FAQ,2026-12-08,3000.0,4000.0,4000.0
 Keralam,Thirssur,Chelakkara Market,Tapioca,Tapioca,FAQ,2026-12-08,3200.0,3500.0,3400.0
 Keralam,Thirssur,Kodungalloor Market,Tapioca,Tapioca,Grade A,2026-12-08,2500.0,2500.0,2500.0
 Keralam,Wayanad,Mananthavady Market,Tapioca,Tapioca,Local,2026-12-08,3000.0,3200.0,3100.0
 Keralam,Kasargod,Manjeswaram Market,Tapioca,Other,FAQ,2026-12-08,5000.0,6000.0,5500.0
+Keralam,Idukki,Nedumkandam Market,Tapioca,Other,FAQ,2026-12-08,3800.0,3800.0,3800.0
 Keralam,Thiruvananthapuram,Neyyatinkara Market,Tapioca,Tapioca,FAQ,2026-12-08,4500.0,5000.0,4800.0
 Keralam,Ernakulam,North Paravur Market,Tapioca,Other,Local,2026-12-08,3300.0,4000.0,3500.0
 Keralam,Palakad,Palakkad Market,Tapioca,Tapioca,FAQ,2026-12-08,3000.0,4000.0,3600.0
@@ -4275,6 +4316,7 @@ Keralam,Alappuzha,Chengannur Market,Tomato,Tomato,Grade A,2026-12-08,3900.0,4200
 Keralam,Ernakulam,Ernakulam Market,Tomato,Tomato,FAQ,2026-12-08,3500.0,4200.0,3800.0
 Keralam,Kottayam,Ettumanoor Market,Tomato,Tomato,FAQ,2026-12-08,3800.0,4200.0,4000.0
 Keralam,Kozhikode(Calicut),Kallachi Market,Tomato,Tomato,FAQ,2026-12-08,2400.0,2800.0,2600.0
+Keralam,Alappuzha,Kayamkulam Market,Tomato,Other,FAQ,2026-12-08,3200.0,3400.0,3300.0
 Keralam,Kollam,Kollam Market,Tomato,Tomato,Local,2026-12-08,3200.0,3500.0,3300.0
 Keralam,Kottayam,Kottayam Market,Tomato,Other,FAQ,2026-12-08,4500.0,4900.0,4700.0
 Keralam,Kottayam,Kottayam Market,Tomato,Tomato,FAQ,2026-12-08,5500.0,5900.0,5700.0
@@ -4289,6 +4331,7 @@ Keralam,Malappuram,Parappanangadi Market,Tomato,Other,FAQ,2026-12-08,2330.0,2380
 Keralam,Thiruvananthapuram,Parassala Market,Tomato,Tomato,Local,2026-12-08,4000.0,4400.0,4200.0
 Keralam,Palakad,Perumatty VFPCK Market,Tomato,Hybrid,Local,2026-12-08,1500.0,2500.0,2000.0
 Keralam,Ernakulam,Perumbavoor Market,Tomato,Tomato,Medium,2026-12-08,3000.0,4200.0,3600.0
+Keralam,Kollam,Punalur Market,Tomato,Other,Medium,2026-12-08,3000.0,3300.0,3200.0
 Keralam,Kozhikode(Calicut),Quilandy Market,Tomato,Other,FAQ,2026-12-08,3000.0,3100.0,3000.0
 Keralam,Kannur,Taliparamba Market,Tomato,Tomato,FAQ,2026-12-08,2800.0,3000.0,2900.0
 Keralam,Kannur,Thalasserry Market,Tomato,Other,FAQ,2026-12-08,2200.0,3000.0,2600.0
@@ -4349,12 +4392,12 @@ Madhya Pradesh,Ashoknagar,Ashoknagar APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026
 Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,7220.0,7350.0,7350.0
 Madhya Pradesh,Shivpuri,Badarwas APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,7005.0,7100.0,7100.0
 Madhya Pradesh,Sagar,Banda APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,6805.0,6910.0,6910.0
-Madhya Pradesh,Raisen,Begamganj APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,5600.0,7125.0,7125.0
 Madhya Pradesh,Raisen,Begamganj APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,6300.0,7245.0,7245.0
+Madhya Pradesh,Raisen,Begamganj APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,5600.0,7125.0,7125.0
 Madhya Pradesh,Bhopal,Berasia APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,5025.0,7065.0,6900.0
 Madhya Pradesh,Betul,Betul APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6300.0,6300.0,6300.0
-Madhya Pradesh,Betul,Bhensdehi APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6800.0,6805.0,6800.0
 Madhya Pradesh,Betul,Bhensdehi APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,6600.0,6601.0,6601.0
+Madhya Pradesh,Betul,Bhensdehi APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6800.0,6805.0,6800.0
 Madhya Pradesh,Bhopal,Bhopal APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,5200.0,7178.0,7178.0
 Madhya Pradesh,Chhatarpur,Bijawar APMC,Bengal Gram(Gram)(Whole),Desi (F.A.Q. Split),Non-FAQ,2026-12-08,6810.0,6810.0,6810.0
 Madhya Pradesh,Seoni,Chhpara APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,6100.0,6200.0,6200.0
@@ -4379,25 +4422,25 @@ Madhya Pradesh,Narsinghpur,Kareli APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12
 Madhya Pradesh,Katni,Katni APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,3700.0,7587.0,7200.0
 Madhya Pradesh,Khargone,Khargone APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6699.0,7431.0,7431.0
 Madhya Pradesh,Sagar,Khurai APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,5160.0,7135.0,7101.0
-Madhya Pradesh,Shivpuri,Kolaras APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,5000.0,7240.0,7240.0
 Madhya Pradesh,Shivpuri,Kolaras APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,3000.0,7240.0,7240.0
+Madhya Pradesh,Shivpuri,Kolaras APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,5000.0,7240.0,7240.0
 Madhya Pradesh,Bhind,Lahar APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6635.0,6800.0,6800.0
 Madhya Pradesh,Chhatarpur,LavKush Nagar(Laundi) APMC,Bengal Gram(Gram)(Whole),Desi (F.A.Q. Split),FAQ,2026-12-08,6810.0,6810.0,6810.0
 Madhya Pradesh,Dewas,Loharda APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,7600.0,7600.0,7600.0
 Madhya Pradesh,Neemuch,Manasa APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,5800.0,7481.0,6701.0
 Madhya Pradesh,Mandla,Mandla APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,5500.0,5500.0,5500.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Bengal Gram(Gram)(Whole),Chana Kabuli,Non-FAQ,2026-12-08,5831.0,7691.0,6001.0
-Madhya Pradesh,Mandsaur,Mandsaur APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6301.0,7150.0,7150.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,4501.0,7280.0,6500.0
+Madhya Pradesh,Mandsaur,Mandsaur APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6301.0,7150.0,7150.0
 Madhya Pradesh,Morena,Morena APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,6600.0,6600.0,6600.0
 Madhya Pradesh,Ujjain,Nagda APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,6905.0,6905.0,6905.0
 Madhya Pradesh,Satna,Nagod APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,7022.0,7022.0,7022.0
-Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Bengal Gram(Gram)(Whole),Desi (F.A.Q. Split),FAQ,2026-12-08,6680.0,7500.0,7500.0
 Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Bengal Gram(Gram)(Whole),Desi (F.A.Q. Split),Non-FAQ,2026-12-08,6415.0,7526.0,7050.0
+Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Bengal Gram(Gram)(Whole),Desi (F.A.Q. Split),FAQ,2026-12-08,6680.0,7500.0,7500.0
 Madhya Pradesh,Neemuch,Neemuch APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,3000.0,7600.0,7200.0
 Madhya Pradesh,Jabalpur,Paatan APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6000.0,7110.0,7110.0
-Madhya Pradesh,Panna,Panna APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6660.0,7130.0,6980.0
 Madhya Pradesh,Panna,Panna APMC,Bengal Gram(Gram)(Whole),Gram,Non-FAQ,2026-12-08,6780.0,6780.0,6780.0
+Madhya Pradesh,Panna,Panna APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6660.0,7130.0,6980.0
 Madhya Pradesh,Damoh,Patharia APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6300.0,7170.0,7055.0
 Madhya Pradesh,Narmadapuram,Pipariya APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,5680.0,7550.0,7325.0
 Madhya Pradesh,Mandsaur,Piplya APMC,Bengal Gram(Gram)(Whole),Gram,FAQ,2026-12-08,6599.0,7191.0,7191.0
@@ -4455,8 +4498,8 @@ Madhya Pradesh,Chhatarpur,Chhatarpur APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,
 Madhya Pradesh,Mandsaur,Daloda APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,5500.0,8000.0,6500.0
 Madhya Pradesh,Damoh,Damoh APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,1310.0,8110.0,6500.0
 Madhya Pradesh,Dhar,Dhar APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,5500.0,5500.0,5500.0
-Madhya Pradesh,Sagar,Gadakota APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,Non-FAQ,2026-12-08,3700.0,3700.0,3700.0
 Madhya Pradesh,Sagar,Gadakota APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,5000.0,5000.0,5000.0
+Madhya Pradesh,Sagar,Gadakota APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,Non-FAQ,2026-12-08,3700.0,3700.0,3700.0
 Madhya Pradesh,Mandsaur,Garoth APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,Non-FAQ,2026-12-08,6801.0,7851.0,7851.0
 Madhya Pradesh,Guna,Guna APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,5000.0,7400.0,5300.0
 Madhya Pradesh,Khandwa,Harsood APMC,Black Gram(Urd Beans)(Whole),Organic,FAQ,2026-12-08,7800.0,7800.0,7800.0
@@ -4469,8 +4512,8 @@ Madhya Pradesh,Narsinghpur,Kareli APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ
 Madhya Pradesh,Katni,Katni APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,Non-FAQ,2026-12-08,4300.0,8200.0,6000.0
 Madhya Pradesh,Tikamgarh,Khargapur APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,6390.0,6700.0,6525.0
 Madhya Pradesh,Sagar,Khurai APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,2000.0,8000.0,6490.0
-Madhya Pradesh,Shivpuri,Kolaras APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,5000.0,7695.0,7005.0
 Madhya Pradesh,Shivpuri,Kolaras APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,Non-FAQ,2026-12-08,3405.0,7940.0,7050.0
+Madhya Pradesh,Shivpuri,Kolaras APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,5000.0,7695.0,7005.0
 Madhya Pradesh,Ujjain,Mahidpur APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,6920.0,6920.0,6920.0
 Madhya Pradesh,Neemuch,Manasa APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,FAQ,2026-12-08,1100.0,7901.0,7900.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Black Gram(Urd Beans)(Whole),Urda/Urd,Non-FAQ,2026-12-08,5000.0,8680.0,7200.0
@@ -4647,26 +4690,26 @@ Madhya Pradesh,Badwani,Anjad APMC,Cotton,Medium Fiber,FAQ,2026-12-08,8800.0,9400
 Madhya Pradesh,Badwani,Anjad APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8000.0,9250.0,9000.0
 Madhya Pradesh,Dhar,Badnawar APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8200.0,8900.0,8844.0
 Madhya Pradesh,Khargone,Badwaha APMC,Cotton,H4,FAQ,2026-12-08,9150.0,9150.0,9150.0
-Madhya Pradesh,Khargone,Badwaha APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,3700.0,8950.0,8750.0
 Madhya Pradesh,Khargone,Badwaha APMC,Cotton,Without Ginned Cotton,Non-FAQ,2026-12-08,8600.0,8700.0,8700.0
+Madhya Pradesh,Khargone,Badwaha APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,3700.0,8950.0,8750.0
 Madhya Pradesh,Badwani,Badwani APMC,Cotton,H4,FAQ,2026-12-08,8500.0,8750.0,8600.0
 Madhya Pradesh,Badwani,Balwadi APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8700.0,8930.0,8930.0
 Madhya Pradesh,Burhanpur,Burhanpur APMC,Cotton,Medium Fiber,FAQ,2026-12-08,8782.0,9080.0,8900.0
 Madhya Pradesh,Dhar,Dhamnod APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8151.0,9251.0,8900.0
 Madhya Pradesh,Dhar,Dhamnod APMC,Cotton,Without Ginned Cotton,Non-FAQ,2026-12-08,8801.0,8861.0,8861.0
 Madhya Pradesh,Dhar,Gandhwani APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8350.0,9180.0,8900.0
-Madhya Pradesh,Jhabua,Jhabua APMC,Cotton,Without Ginned Cotton,Non-FAQ,2026-12-08,6250.0,6650.0,6650.0
 Madhya Pradesh,Jhabua,Jhabua APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8200.0,10100.0,9000.0
+Madhya Pradesh,Jhabua,Jhabua APMC,Cotton,Without Ginned Cotton,Non-FAQ,2026-12-08,6250.0,6650.0,6650.0
 Madhya Pradesh,Alirajpur,Jobat APMC,Cotton,Ginned Cotton,FAQ,2026-12-08,8980.0,9011.0,9011.0
 Madhya Pradesh,Alirajpur,Jobat APMC,Cotton,Medium Fiber,FAQ,2026-12-08,8900.0,8900.0,8900.0
-Madhya Pradesh,Alirajpur,Jobat APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8400.0,9111.0,8900.0
 Madhya Pradesh,Alirajpur,Jobat APMC,Cotton,Without Ginned Cotton,Non-FAQ,2026-12-08,8750.0,8930.0,8900.0
+Madhya Pradesh,Alirajpur,Jobat APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8400.0,9111.0,8900.0
 Madhya Pradesh,Khargone,Karhi APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,7700.0,9000.0,8850.0
 Madhya Pradesh,Khargone,Kasrawad APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8100.0,8200.0,8200.0
 Madhya Pradesh,Khandwa,Khandwa APMC,Cotton,Ginned Cotton,FAQ,2026-12-08,8670.0,8840.0,8840.0
 Madhya Pradesh,Khandwa,Khandwa APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8000.0,9740.0,8850.0
-Madhya Pradesh,Khargone,Khargone APMC,Cotton,Without Ginned Cotton,Non-FAQ,2026-12-08,8700.0,8700.0,8700.0
 Madhya Pradesh,Khargone,Khargone APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,7885.0,9240.0,9000.0
+Madhya Pradesh,Khargone,Khargone APMC,Cotton,Without Ginned Cotton,Non-FAQ,2026-12-08,8700.0,8700.0,8700.0
 Madhya Pradesh,Badwani,Khetia APMC,Cotton,Without Ginned Cotton,FAQ,2026-12-08,8600.0,9865.0,9000.0
 Madhya Pradesh,Dhar,Kukshi APMC,Cotton,H4,FAQ,2026-12-08,8500.0,9000.0,8900.0
 Madhya Pradesh,Dhar,Kukshi APMC,Cotton,H4,Non-FAQ,2026-12-08,8875.0,8875.0,8875.0
@@ -4706,12 +4749,12 @@ Madhya Pradesh,Shivpuri,Shivpuri(F&V) APMC,Cucumbar(Kheera),Cucumbar,Grade B,202
 Madhya Pradesh,Indore,Indore(F&V) APMC,Drumstick,Drumstick,Local,2026-12-08,1500.0,4500.0,3000.0
 Madhya Pradesh,Sehore,Sehore(F&V) APMC,Drumstick,Drumstick,Grade Range-1,2026-12-08,4000.0,5000.0,4500.0
 Madhya Pradesh,Ratlam,A lot APMC,Garlic,Garlic,FAQ,2026-12-08,2600.0,15000.0,12600.0
-Madhya Pradesh,Dhar,Badnawar APMC,Garlic,Garlic,FAQ,2026-12-08,9600.0,9600.0,9600.0
 Madhya Pradesh,Dhar,Badnawar APMC,Garlic,Garlic,Non-FAQ,2026-12-08,3305.0,6110.0,6110.0
+Madhya Pradesh,Dhar,Badnawar APMC,Garlic,Garlic,FAQ,2026-12-08,9600.0,9600.0,9600.0
 Madhya Pradesh,Khargone,Badwaha (F&V) APMC,Garlic,Average,Grade Range-1,2026-12-08,8950.0,15000.0,12000.0
 Madhya Pradesh,Bhopal,Bhopal APMC,Garlic,Garlic,FAQ,2026-12-08,3400.0,17300.0,11000.0
-Madhya Pradesh,Mandsaur,Daloda APMC,Garlic,Garlic,Non-FAQ,2026-12-08,6700.0,15000.0,8000.0
 Madhya Pradesh,Mandsaur,Daloda APMC,Garlic,Garlic,FAQ,2026-12-08,3700.0,19500.0,11000.0
+Madhya Pradesh,Mandsaur,Daloda APMC,Garlic,Garlic,Non-FAQ,2026-12-08,6700.0,15000.0,8000.0
 Madhya Pradesh,Sagar,Deori APMC,Garlic,Garlic,FAQ,2026-12-08,3900.0,12200.0,4500.0
 Madhya Pradesh,Dewas,Dewas(F&V) APMC,Garlic,Other,FAQ,2026-12-08,1800.0,11000.0,3600.0
 Madhya Pradesh,Indore,Indore APMC,Garlic,Garlic,FAQ,2026-12-08,660.0,17560.0,4000.0
@@ -4746,6 +4789,7 @@ Madhya Pradesh,Sagar,Sagar(F&V) APMC,Ginger(Green),Green Ginger,Local,2026-12-08
 Madhya Pradesh,Sehore,Sehore(F&V) APMC,Ginger(Green),Green Ginger,Grade Range-1,2026-12-08,3000.0,5000.0,4000.0
 Madhya Pradesh,Shivpuri,Shivpuri(F&V) APMC,Ginger(Green),Green Ginger,Grade B,2026-12-08,4500.0,4500.0,4500.0
 Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Ginger(Green),Green Ginger,Medium,2026-12-08,740.0,3010.0,1710.0
+Madhya Pradesh,Satna,Satna(F&V) APMC,Grapes,Green,Grade A,2026-12-08,9000.0,9000.0,9000.0
 Madhya Pradesh,Khargone,Badwaha (F&V) APMC,Green Chilli,Green Chilly,Grade A,2026-12-08,2200.0,3300.0,2700.0
 Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,Green Chilli,Green Chilly,Local,2026-12-08,1300.0,2500.0,2000.0
 Madhya Pradesh,Dewas,Dewas(F&V) APMC,Green Chilli,Other,FAQ,2026-12-08,1500.0,3000.0,1600.0
@@ -4808,8 +4852,8 @@ Madhya Pradesh,Shivpuri,Badarwas APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,
 Madhya Pradesh,Shivpuri,Barad APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,5150.0,7450.0,6900.0
 Madhya Pradesh,Datia,Bhander APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,6100.0,7225.0,7200.0
 Madhya Pradesh,Chhatarpur,Bijawar APMC,Groundnut,Big (With Shell),Non-FAQ,2026-12-08,6750.0,6750.0,6750.0
-Madhya Pradesh,Chhatarpur,Chhatarpur APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,5100.0,6900.0,6850.0
 Madhya Pradesh,Chhatarpur,Chhatarpur APMC,Groundnut,Big (With Shell),Non-FAQ,2026-12-08,6500.0,6500.0,6500.0
+Madhya Pradesh,Chhatarpur,Chhatarpur APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,5100.0,6900.0,6850.0
 Madhya Pradesh,Mandsaur,Daloda APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,5151.0,8380.0,6700.0
 Madhya Pradesh,Mandsaur,Daloda APMC,Groundnut,Groundnut seed,FAQ,2026-12-08,6250.0,6250.0,6250.0
 Madhya Pradesh,Datia,Datia APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,6505.0,7470.0,7305.0
@@ -4819,8 +4863,8 @@ Madhya Pradesh,Indore,Indore APMC,Groundnut,Groundnut seed,FAQ,2026-12-08,10000.
 Madhya Pradesh,Ratlam,Jaora APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,5575.0,7051.0,7000.0
 Madhya Pradesh,Shivpuri,Karera APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,6000.0,7300.0,7300.0
 Madhya Pradesh,Shivpuri,Khaniadhana APMC,Groundnut,Big (With Shell),Non-FAQ,2026-12-08,6800.0,7125.0,7125.0
-Madhya Pradesh,Shivpuri,Kolaras APMC,Groundnut,Big (With Shell),Non-FAQ,2026-12-08,5300.0,7500.0,7500.0
 Madhya Pradesh,Shivpuri,Kolaras APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,6905.0,8305.0,7300.0
+Madhya Pradesh,Shivpuri,Kolaras APMC,Groundnut,Big (With Shell),Non-FAQ,2026-12-08,5300.0,7500.0,7500.0
 Madhya Pradesh,Shivpuri,Kolaras APMC,Groundnut,Groundnut seed,Non-FAQ,2026-12-08,7000.0,7000.0,7000.0
 Madhya Pradesh,Shivpuri,Magroni APMC,Groundnut,Big (With Shell),FAQ,2026-12-08,6550.0,8801.0,7350.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Groundnut,Big (With Shell),Non-FAQ,2026-12-08,5001.0,9601.0,6800.0
@@ -4841,6 +4885,7 @@ Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,Guar,Gwar,Local,2026-12-08,2500.0,4
 Madhya Pradesh,Morena,Kailaras APMC,Guar,Guaar,FAQ,2026-12-08,7251.0,7251.0,7251.0
 Madhya Pradesh,Morena,Morena APMC,Guar,Guaar,Non-FAQ,2026-12-08,6500.0,6500.0,6500.0
 Madhya Pradesh,Morena,Kailaras APMC,Guava,Other,Large,2026-12-08,1500.0,1500.0,1500.0
+Madhya Pradesh,Satna,Satna(F&V) APMC,Guava,Guava,Grade B,2026-12-08,3200.0,3200.0,3200.0
 Madhya Pradesh,Sheopur,Sheopurkalan (F&V) APMC,Guava,Other,Grade C,2026-12-08,2000.0,2300.0,2200.0
 Madhya Pradesh,Betul,Betul APMC,Gur(Jaggery),Jaggery,Non-FAQ,2026-12-08,4200.0,4200.0,4200.0
 Madhya Pradesh,Betul,Betul APMC,Gur(Jaggery),Jaggery,FAQ,2026-12-08,3000.0,3500.0,3500.0
@@ -4849,12 +4894,12 @@ Madhya Pradesh,Narsinghpur,Gotegaon APMC,Gur(Jaggery),Jaggery,FAQ,2026-12-08,370
 Madhya Pradesh,Narsinghpur,Kareli APMC,Gur(Jaggery),Jaggery,FAQ,2026-12-08,3800.0,4520.0,4200.0
 Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Gur(Jaggery),Jaggery,Non-FAQ,2026-12-08,4021.0,4056.0,4035.0
 Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Gur(Jaggery),Jaggery,FAQ,2026-12-08,4100.0,4750.0,4400.0
-Madhya Pradesh,Narsinghpur,Tendukheda APMC,Gur(Jaggery),Jaggery,Non-FAQ,2026-12-08,4000.0,4200.0,4100.0
 Madhya Pradesh,Narsinghpur,Tendukheda APMC,Gur(Jaggery),Jaggery,FAQ,2026-12-08,3911.0,3925.0,3911.0
+Madhya Pradesh,Narsinghpur,Tendukheda APMC,Gur(Jaggery),Jaggery,Non-FAQ,2026-12-08,4000.0,4200.0,4100.0
 Madhya Pradesh,Sagar,Sagar(F&V) APMC,Indian Beans(Seam),Beans or Semi,Local,2026-12-08,600.0,1000.0,800.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Isabgul(Psyllium),Isabgol,Non-FAQ,2026-12-08,10801.0,16201.0,16201.0
-Madhya Pradesh,Neemuch,Neemuch APMC,Isabgul(Psyllium),Isabgol,Non-FAQ,2026-12-08,13899.0,16070.0,16070.0
 Madhya Pradesh,Neemuch,Neemuch APMC,Isabgul(Psyllium),Isabgol,FAQ,2026-12-08,7500.0,15800.0,15800.0
+Madhya Pradesh,Neemuch,Neemuch APMC,Isabgul(Psyllium),Isabgol,Non-FAQ,2026-12-08,13899.0,16070.0,16070.0
 Madhya Pradesh,Bhind,Bhind APMC,Jowar(Sorghum),Jowar (Yellow),FAQ,2026-12-08,2410.0,2585.0,2585.0
 Madhya Pradesh,Chhindwara,Chaurai APMC,Jowar(Sorghum),Jowar (Yellow),FAQ,2026-12-08,2590.0,2590.0,2590.0
 Madhya Pradesh,Bhind,Gohad APMC,Jowar(Sorghum),Jowar (Yellow),FAQ,2026-12-08,2550.0,2830.0,2555.0
@@ -4873,10 +4918,11 @@ Madhya Pradesh,Dhar,Rajgarh APMC,Kabuli Chana(Chickpeas-White),Dollar Gram,FAQ,2
 Madhya Pradesh,Ratlam,Ratlam APMC,Kabuli Chana(Chickpeas-White),Dollar Gram,FAQ,2026-12-08,5900.0,9600.0,9600.0
 Madhya Pradesh,Khargone,Sanawad APMC,Kabuli Chana(Chickpeas-White),Dollar Gram,FAQ,2026-12-08,6900.0,10800.0,10800.0
 Madhya Pradesh,Neemuch,Neemuch APMC,Kalmegh,Kalmegh,FAQ,2026-12-08,3110.0,3110.0,3110.0
+Madhya Pradesh,Satna,Satna(F&V) APMC,Kinnow,Kinnow,Grade B,2026-12-08,3000.0,3000.0,3000.0
 Madhya Pradesh,Rewa,Baikunthpur APMC,Kodo Millet(Varagu),Kondo,Non-FAQ,2026-12-08,2200.0,2200.0,2200.0
 Madhya Pradesh,Dindori,Dindori APMC,Kodo Millet(Varagu),Kondo,Non-FAQ,2026-12-08,2300.0,2300.0,2300.0
-Madhya Pradesh,Jabalpur,Jabalpur APMC,Kodo Millet(Varagu),Kondo,Non-FAQ,2026-12-08,2285.0,2300.0,2300.0
 Madhya Pradesh,Jabalpur,Jabalpur APMC,Kodo Millet(Varagu),Kondo,FAQ,2026-12-08,2350.0,2400.0,2400.0
+Madhya Pradesh,Jabalpur,Jabalpur APMC,Kodo Millet(Varagu),Kondo,Non-FAQ,2026-12-08,2285.0,2300.0,2300.0
 Madhya Pradesh,Katni,Katni APMC,Kodo Millet(Varagu),Kondo,Non-FAQ,2026-12-08,1700.0,2525.0,2400.0
 Madhya Pradesh,Katni,Katni APMC,Kodo Millet(Varagu),Kondo,FAQ,2026-12-08,2100.0,2108.0,2100.0
 Madhya Pradesh,Mandla,Mandla APMC,Kodo Millet(Varagu),Kondo,Non-FAQ,2026-12-08,2400.0,2700.0,2700.0
@@ -4944,8 +4990,8 @@ Madhya Pradesh,Guna,Aron APMC,Maize,Local,FAQ,2026-12-08,2250.0,2783.0,2500.0
 Madhya Pradesh,Ashoknagar,Ashoknagar APMC,Maize,Local,Non-FAQ,2026-12-08,1750.0,1750.0,1750.0
 Madhya Pradesh,Ashoknagar,Ashoknagar APMC,Maize,Local,FAQ,2026-12-08,2175.0,2755.0,2685.0
 Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Maize,Local,FAQ,2026-12-08,2750.0,2810.0,2810.0
-Madhya Pradesh,Shivpuri,Badarwas APMC,Maize,Local,Non-FAQ,2026-12-08,2350.0,2790.0,2430.0
 Madhya Pradesh,Shivpuri,Badarwas APMC,Maize,Local,FAQ,2026-12-08,2205.0,2755.0,2590.0
+Madhya Pradesh,Shivpuri,Badarwas APMC,Maize,Local,Non-FAQ,2026-12-08,2350.0,2790.0,2430.0
 Madhya Pradesh,Shivpuri,Badarwas APMC,Maize,Sweet Corn (For Biscuits),FAQ,2026-12-08,2455.0,2455.0,2455.0
 Madhya Pradesh,Shivpuri,Badarwas APMC,Maize,Yellow,FAQ,2026-12-08,2405.0,2405.0,2405.0
 Madhya Pradesh,Shajapur,Badod APMC,Maize,Local,Non-FAQ,2026-12-08,2750.0,2750.0,2750.0
@@ -4958,8 +5004,8 @@ Madhya Pradesh,Sagar,Banda APMC,Maize,Local,Non-FAQ,2026-12-08,2340.0,2570.0,250
 Madhya Pradesh,Seoni,Barghat APMC,Maize,Local,FAQ,2026-12-08,2700.0,2700.0,2700.0
 Madhya Pradesh,Raisen,Begamganj APMC,Maize,Local,Non-FAQ,2026-12-08,2385.0,2700.0,2680.0
 Madhya Pradesh,Raisen,Begamganj APMC,Maize,Local,FAQ,2026-12-08,2000.0,2710.0,2600.0
-Madhya Pradesh,Betul,Betul APMC,Maize,Deshi Red,Non-FAQ,2026-12-08,2170.0,2245.0,2245.0
 Madhya Pradesh,Betul,Betul APMC,Maize,Deshi Red,FAQ,2026-12-08,2400.0,2800.0,2400.0
+Madhya Pradesh,Betul,Betul APMC,Maize,Deshi Red,Non-FAQ,2026-12-08,2170.0,2245.0,2245.0
 Madhya Pradesh,Betul,Betul APMC,Maize,Local,FAQ,2026-12-08,2575.0,2776.0,2765.0
 Madhya Pradesh,Betul,Betul APMC,Maize,Yellow,FAQ,2026-12-08,2500.0,2800.0,2724.0
 Madhya Pradesh,Betul,Bhensdehi APMC,Maize,Deshi Red,FAQ,2026-12-08,2571.0,2800.0,2800.0
@@ -4973,26 +5019,26 @@ Madhya Pradesh,Chhindwara,Chaurai APMC,Maize,Yellow,FAQ,2026-12-08,2398.0,2861.0
 Madhya Pradesh,Chhindwara,Chhindwara APMC,Maize,Local,FAQ,2026-12-08,2360.0,2910.0,2900.0
 Madhya Pradesh,Chhindwara,Chhindwara APMC,Maize,Popcorn,Non-FAQ,2026-12-08,2716.0,2716.0,2716.0
 Madhya Pradesh,Chhindwara,Chhindwara APMC,Maize,Yellow,Non-FAQ,2026-12-08,62.0,2844.0,2750.0
-Madhya Pradesh,Seoni,Chhpara APMC,Maize,Local,Non-FAQ,2026-12-08,2500.0,2805.0,2700.0
 Madhya Pradesh,Seoni,Chhpara APMC,Maize,Local,FAQ,2026-12-08,2210.0,2850.0,2810.0
+Madhya Pradesh,Seoni,Chhpara APMC,Maize,Local,Non-FAQ,2026-12-08,2500.0,2805.0,2700.0
 Madhya Pradesh,Seoni,Chhpara APMC,Maize,Yellow,FAQ,2026-12-08,2600.0,2750.0,2720.0
 Madhya Pradesh,Seoni,Chhpara APMC,Maize,Yellow,Non-FAQ,2026-12-08,2501.0,2705.0,2600.0
 Madhya Pradesh,Mandsaur,Daloda APMC,Maize,Local,FAQ,2026-12-08,2501.0,2860.0,2800.0
-Madhya Pradesh,Damoh,Damoh APMC,Maize,Local,FAQ,2026-12-08,2500.0,2980.0,2650.0
 Madhya Pradesh,Damoh,Damoh APMC,Maize,Local,Non-FAQ,2026-12-08,2590.0,2620.0,2590.0
+Madhya Pradesh,Damoh,Damoh APMC,Maize,Local,FAQ,2026-12-08,2500.0,2980.0,2650.0
 Madhya Pradesh,Sagar,Deori APMC,Maize,Local,Non-FAQ,2026-12-08,2570.0,2675.0,2620.0
 Madhya Pradesh,Sagar,Deori APMC,Maize,Local,FAQ,2026-12-08,2450.0,2700.0,2650.0
 Madhya Pradesh,Dhar,Dhamnod APMC,Maize,Local,FAQ,2026-12-08,2710.0,2939.0,2927.0
 Madhya Pradesh,Dhar,Dhar APMC,Maize,Local,FAQ,2026-12-08,2674.0,2904.0,2850.0
 Madhya Pradesh,Dindori,Dindori APMC,Maize,Local,Non-FAQ,2026-12-08,2300.0,2300.0,2300.0
 Madhya Pradesh,Sagar,Gadakota APMC,Maize,Local,FAQ,2026-12-08,2400.0,2710.0,2700.0
-Madhya Pradesh,Raisen,Gairatganj APMC,Maize,Local,FAQ,2026-12-08,2500.0,2500.0,2500.0
 Madhya Pradesh,Raisen,Gairatganj APMC,Maize,Local,Non-FAQ,2026-12-08,2350.0,2516.0,2500.0
+Madhya Pradesh,Raisen,Gairatganj APMC,Maize,Local,FAQ,2026-12-08,2500.0,2500.0,2500.0
 Madhya Pradesh,Dhar,Gandhwani APMC,Maize,Local,FAQ,2026-12-08,2825.0,2850.0,2850.0
 Madhya Pradesh,Vidisha,Ganjbasoda APMC,Maize,Local,FAQ,2026-12-08,2572.0,2572.0,2572.0
 Madhya Pradesh,Mandsaur,Garoth APMC,Maize,Local,Non-FAQ,2026-12-08,2551.0,2780.0,2765.0
-Madhya Pradesh,Seoni,Ghansour APMC,Maize,Local,Non-FAQ,2026-12-08,2350.0,2730.0,2421.0
 Madhya Pradesh,Seoni,Ghansour APMC,Maize,Local,FAQ,2026-12-08,2200.0,2360.0,2325.0
+Madhya Pradesh,Seoni,Ghansour APMC,Maize,Local,Non-FAQ,2026-12-08,2350.0,2730.0,2421.0
 Madhya Pradesh,Seoni,Ghansour APMC,Maize,Yellow,FAQ,2026-12-08,2250.0,2350.0,2300.0
 Madhya Pradesh,Narsinghpur,Gotegaon APMC,Maize,Local,Non-FAQ,2026-12-08,1901.0,1901.0,1901.0
 Madhya Pradesh,Narsinghpur,Gotegaon APMC,Maize,Local,FAQ,2026-12-08,2201.0,2960.0,2650.0
@@ -5005,8 +5051,8 @@ Madhya Pradesh,Sagar,Jaisinagar APMC,Maize,Local,FAQ,2026-12-08,2410.0,2710.0,25
 Madhya Pradesh,Sagar,Jaisinagar APMC,Maize,Yellow,FAQ,2026-12-08,2505.0,2675.0,2605.0
 Madhya Pradesh,Ratlam,Jaora APMC,Maize,Local,FAQ,2026-12-08,2626.0,2841.0,2840.0
 Madhya Pradesh,Neemuch,Javad APMC,Maize,Local,FAQ,2026-12-08,2555.0,2854.0,2800.0
-Madhya Pradesh,Damoh,Javera APMC,Maize,Local,FAQ,2026-12-08,2540.0,2540.0,2540.0
 Madhya Pradesh,Damoh,Javera APMC,Maize,Local,Non-FAQ,2026-12-08,2495.0,2650.0,2605.0
+Madhya Pradesh,Damoh,Javera APMC,Maize,Local,FAQ,2026-12-08,2540.0,2540.0,2540.0
 Madhya Pradesh,Alirajpur,Jobat APMC,Maize,Local,FAQ,2026-12-08,2610.0,2615.0,2615.0
 Madhya Pradesh,Narsinghpur,Kareli APMC,Maize,Local,FAQ,2026-12-08,2525.0,2811.0,2800.0
 Madhya Pradesh,Khargone,Karhi APMC,Maize,Local,FAQ,2026-12-08,2410.0,2870.0,2800.0
@@ -5015,8 +5061,8 @@ Madhya Pradesh,Seoni,Keolari APMC,Maize,Local,Non-FAQ,2026-12-08,2700.0,2700.0,2
 Madhya Pradesh,Seoni,Keolari APMC,Maize,Local,FAQ,2026-12-08,2560.0,2601.0,2570.0
 Madhya Pradesh,Sagar,Kesli APMC,Maize,Local,FAQ,2026-12-08,2415.0,2661.0,2600.0
 Madhya Pradesh,Khandwa,Khandwa APMC,Maize,Local,FAQ,2026-12-08,2700.0,2901.0,2850.0
-Madhya Pradesh,Khargone,Khargone APMC,Maize,Local,FAQ,2026-12-08,2000.0,2951.0,2850.0
 Madhya Pradesh,Khargone,Khargone APMC,Maize,Local,Non-FAQ,2026-12-08,2830.0,2830.0,2830.0
+Madhya Pradesh,Khargone,Khargone APMC,Maize,Local,FAQ,2026-12-08,2000.0,2951.0,2850.0
 Madhya Pradesh,Shivpuri,Khatora APMC,Maize,Local,FAQ,2026-12-08,2225.0,2755.0,2500.0
 Madhya Pradesh,Badwani,Khetia APMC,Maize,Yellow,FAQ,2026-12-08,2605.0,2935.0,2920.0
 Madhya Pradesh,Rajgarh,Khilchipur APMC,Maize,Local,FAQ,2026-12-08,2541.0,2821.0,2800.0
@@ -5030,30 +5076,30 @@ Madhya Pradesh,Seoni,Lakhnadon APMC,Maize,Local,FAQ,2026-12-08,75.0,2719.0,2500.
 Madhya Pradesh,Seoni,Lakhnadon APMC,Maize,Yellow,FAQ,2026-12-08,2607.0,2691.0,2691.0
 Madhya Pradesh,Vidisha,Lateri APMC,Maize,Local,FAQ,2026-12-08,2605.0,2670.0,2670.0
 Madhya Pradesh,Vidisha,Lateri APMC,Maize,Local,Non-FAQ,2026-12-08,1700.0,1950.0,1700.0
-Madhya Pradesh,Neemuch,Manasa APMC,Maize,Local,Non-FAQ,2026-12-08,2842.0,2855.0,2855.0
 Madhya Pradesh,Neemuch,Manasa APMC,Maize,Local,FAQ,2026-12-08,2641.0,2872.0,2810.0
+Madhya Pradesh,Neemuch,Manasa APMC,Maize,Local,Non-FAQ,2026-12-08,2842.0,2855.0,2855.0
 Madhya Pradesh,Dhar,Manawar APMC,Maize,Local,FAQ,2026-12-08,2650.0,2945.0,2925.0
-Madhya Pradesh,Mandla,Mandla APMC,Maize,Local,Non-FAQ,2026-12-08,2650.0,2650.0,2650.0
 Madhya Pradesh,Mandla,Mandla APMC,Maize,Local,FAQ,2026-12-08,2500.0,2500.0,2500.0
+Madhya Pradesh,Mandla,Mandla APMC,Maize,Local,Non-FAQ,2026-12-08,2650.0,2650.0,2650.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Maize,Local,FAQ,2026-12-08,2000.0,2863.0,2841.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Maize,Local,Non-FAQ,2026-12-08,2390.0,2866.0,2861.0
 Madhya Pradesh,Indore,Mhow (Ambedkar Nagar) APMC,Maize,Local,Non-FAQ,2026-12-08,2725.0,2725.0,2725.0
-Madhya Pradesh,Betul,Multai APMC,Maize,Local,FAQ,2026-12-08,2500.0,2810.0,2750.0
 Madhya Pradesh,Betul,Multai APMC,Maize,Local,Non-FAQ,2026-12-08,2710.0,2810.0,2750.0
+Madhya Pradesh,Betul,Multai APMC,Maize,Local,FAQ,2026-12-08,2500.0,2810.0,2750.0
 Madhya Pradesh,Ashoknagar,Mungawali APMC,Maize,Local,Non-FAQ,2026-12-08,2450.0,2695.0,2655.0
 Madhya Pradesh,Ujjain,Nagda APMC,Maize,Yellow,FAQ,2026-12-08,2695.0,2695.0,2695.0
-Madhya Pradesh,Mandla,Nainpur APMC,Maize,Local,FAQ,2026-12-08,2510.0,2720.0,2720.0
 Madhya Pradesh,Mandla,Nainpur APMC,Maize,Local,Non-FAQ,2026-12-08,2475.0,2571.0,2571.0
+Madhya Pradesh,Mandla,Nainpur APMC,Maize,Local,FAQ,2026-12-08,2510.0,2720.0,2720.0
 Madhya Pradesh,Mandla,Nainpur APMC,Maize,Yellow,Non-FAQ,2026-12-08,2450.0,2510.0,2510.0
 Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Maize,Local,FAQ,2026-12-08,2600.0,2650.0,2600.0
-Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Maize,Yellow,FAQ,2026-12-08,2400.0,2826.0,2780.0
 Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Maize,Yellow,Non-FAQ,2026-12-08,2550.0,2825.0,2700.0
+Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Maize,Yellow,FAQ,2026-12-08,2400.0,2826.0,2780.0
 Madhya Pradesh,Neemuch,Neemuch APMC,Maize,Local,FAQ,2026-12-08,2660.0,2922.0,2860.0
 Madhya Pradesh,Raisen,Obedullaganj APMC,Maize,Local,FAQ,2026-12-08,2550.0,2661.0,2661.0
 Madhya Pradesh,Jabalpur,Paatan APMC,Maize,Local,FAQ,2026-12-08,2225.0,2725.0,2690.0
 Madhya Pradesh,Jabalpur,Paatan APMC,Maize,Local,Non-FAQ,2026-12-08,2660.0,2670.0,2670.0
-Madhya Pradesh,Seoni,Palari APMC,Maize,Local,FAQ,2026-12-08,2500.0,2650.0,2625.0
 Madhya Pradesh,Seoni,Palari APMC,Maize,Local,Non-FAQ,2026-12-08,2570.0,2699.0,2600.0
+Madhya Pradesh,Seoni,Palari APMC,Maize,Local,FAQ,2026-12-08,2500.0,2650.0,2625.0
 Madhya Pradesh,Seoni,Palari APMC,Maize,Yellow,Non-FAQ,2026-12-08,2500.0,2520.0,2506.0
 Madhya Pradesh,Khandwa,Pandhana APMC,Maize,Local,FAQ,2026-12-08,2750.0,2870.0,2859.0
 Madhya Pradesh,Pandhurna,Pandhurna APMC,Maize,Local,Non-FAQ,2026-12-08,2650.0,2920.0,2920.0
@@ -5078,12 +5124,12 @@ Madhya Pradesh,Ratlam,Sailana APMC,Maize,Local,FAQ,2026-12-08,2200.0,3501.0,2831
 Madhya Pradesh,Khargone,Sanawad APMC,Maize,Local,FAQ,2026-12-08,2676.0,2750.0,2750.0
 Madhya Pradesh,Khargone,Segaon APMC,Maize,Local,FAQ,2026-12-08,2425.0,2911.0,2900.0
 Madhya Pradesh,Jabalpur,Sehora APMC,Maize,Local,FAQ,2026-12-08,2300.0,2300.0,2300.0
-Madhya Pradesh,Badwani,Sendhwa APMC,Maize,Local,FAQ,2026-12-08,2650.0,2930.0,2900.0
 Madhya Pradesh,Badwani,Sendhwa APMC,Maize,Local,Non-FAQ,2026-12-08,2750.0,2915.0,2850.0
-Madhya Pradesh,Seoni,Seoni APMC,Maize,Local,Non-FAQ,2026-12-08,2495.0,2970.0,2850.0
+Madhya Pradesh,Badwani,Sendhwa APMC,Maize,Local,FAQ,2026-12-08,2650.0,2930.0,2900.0
 Madhya Pradesh,Seoni,Seoni APMC,Maize,Local,FAQ,2026-12-08,2450.0,2780.0,2600.0
-Madhya Pradesh,Seoni,Seoni APMC,Maize,Yellow,FAQ,2026-12-08,2500.0,2800.0,2725.0
+Madhya Pradesh,Seoni,Seoni APMC,Maize,Local,Non-FAQ,2026-12-08,2495.0,2970.0,2850.0
 Madhya Pradesh,Seoni,Seoni APMC,Maize,Yellow,Non-FAQ,2026-12-08,2492.0,2816.0,2600.0
+Madhya Pradesh,Seoni,Seoni APMC,Maize,Yellow,FAQ,2026-12-08,2500.0,2800.0,2725.0
 Madhya Pradesh,Ashoknagar,Shadora APMC,Maize,Local,FAQ,2026-12-08,2200.0,2735.0,2525.0
 Madhya Pradesh,Jabalpur,Shahpura Bhitoni (F&V) APMC,Maize,Yellow,Non-FAQ,2026-12-08,2701.0,2701.0,2701.0
 Madhya Pradesh,Jabalpur,Shahpura Bhitoni (F&V) APMC,Maize,Yellow,FAQ,2026-12-08,2665.0,2765.0,2765.0
@@ -5120,6 +5166,7 @@ Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Methi(Leaves),Methi,Medium,2026-12-08,410
 Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,Mousambi(Sweet Lime),Mousambi,Grade A,2026-12-08,1500.0,3000.0,2800.0
 Madhya Pradesh,Dhar,Dhar(F&V) APMC,Mousambi(Sweet Lime),Other,Local,2026-12-08,2000.0,3500.0,2700.0
 Madhya Pradesh,Indore,Indore(F&V) APMC,Mousambi(Sweet Lime),Mousambi,Local,2026-12-08,1500.0,4000.0,2500.0
+Madhya Pradesh,Satna,Satna(F&V) APMC,Mousambi(Sweet Lime),Mousambi,Grade B,2026-12-08,2500.0,2500.0,2500.0
 Madhya Pradesh,Neemuch,Neemuch APMC,Muesli,Muesli,FAQ,2026-12-08,80000.0,82100.0,82100.0
 Madhya Pradesh,Neemuch,Neemuch APMC,Muesli,Safed Musli,FAQ,2026-12-08,80800.0,80800.0,80800.0
 Madhya Pradesh,Panna,Ajaygarh APMC,Mustard,Mustard,FAQ,2026-12-08,8700.0,8750.0,8700.0
@@ -5186,8 +5233,8 @@ Madhya Pradesh,Dhar,Kukshi(F&V) APMC,Onion,Onion,Grade A,2026-12-08,2000.0,3000.
 Madhya Pradesh,Sagar,Malthone(F&V) APMC,Onion,Onion,FAQ,2026-12-08,2100.0,2100.0,2100.0
 Madhya Pradesh,Neemuch,Manasa APMC,Onion,Onion,FAQ,2026-12-08,770.0,2790.0,1536.0
 Madhya Pradesh,Dhar,Manawar(F&V) APMC,Onion,Onion,Grade B,2026-12-08,2200.0,2800.0,2500.0
-Madhya Pradesh,Mandsaur,Mandsaur APMC,Onion,Onion,Non-FAQ,2026-12-08,301.0,8611.0,1920.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Onion,Onion,FAQ,2026-12-08,1001.0,2591.0,1802.0
+Madhya Pradesh,Mandsaur,Mandsaur APMC,Onion,Onion,Non-FAQ,2026-12-08,301.0,8611.0,1920.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Onion,Onion-Organic,FAQ,2026-12-08,1501.0,1501.0,1501.0
 Madhya Pradesh,Indore,Mhow (Ambedkar Nagar) (F&V) APMC,Onion,Onion,Grade B,2026-12-08,2000.0,4000.0,2250.0
 Madhya Pradesh,Narmadapuram,Narmadapuram (F&V) APMC,Onion,Onion,FAQ,2026-12-08,1580.0,4310.0,1800.0
@@ -5215,21 +5262,21 @@ Madhya Pradesh,Morena,Morena APMC,Other green and fresh vegetables,Other green a
 Madhya Pradesh,Sagar,Sagar(F&V) APMC,Other green and fresh vegetables,Other green and fresh vegetables,Local,2026-12-08,600.0,800.0,700.0
 Madhya Pradesh,Anupur,Anuppur APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,2000.0,2441.0,2000.0
 Madhya Pradesh,Ashoknagar,Ashoknagar APMC,Paddy(Common),Dhan,FAQ,2026-12-08,2050.0,4900.0,4800.0
-Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy(Common),1718,FAQ,2026-12-08,4752.0,4860.0,4860.0
 Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy(Common),1718,Non-FAQ,2026-12-08,4875.0,4875.0,4875.0
-Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy(Common),1885,FAQ,2026-12-08,4800.0,4852.0,4852.0
+Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy(Common),1718,FAQ,2026-12-08,4752.0,4860.0,4860.0
 Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy(Common),1885,Non-FAQ,2026-12-08,4800.0,4800.0,4800.0
+Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy(Common),1885,FAQ,2026-12-08,4800.0,4852.0,4852.0
 Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy(Common),1886,FAQ,2026-12-08,4625.0,4750.0,4750.0
 Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy(Common),Basmati,FAQ,2026-12-08,4605.0,4605.0,4605.0
 Madhya Pradesh,Narmadapuram,Babai (Makhan Nagar) APMC,Paddy(Common),Paddy,Non-FAQ,2026-12-08,4750.0,4750.0,4750.0
 Madhya Pradesh,Chhatarpur,Badamalhera APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,1723.0,1762.0,1762.0
 Madhya Pradesh,Sehore,Baktara APMC,Paddy(Common),2552,FAQ,2026-12-08,4150.0,4150.0,4150.0
-Madhya Pradesh,Balaghat,Balaghat APMC,Paddy(Common),Common,Non-FAQ,2026-12-08,1800.0,1900.0,1900.0
 Madhya Pradesh,Balaghat,Balaghat APMC,Paddy(Common),Common,FAQ,2026-12-08,1700.0,1800.0,1800.0
+Madhya Pradesh,Balaghat,Balaghat APMC,Paddy(Common),Common,Non-FAQ,2026-12-08,1800.0,1900.0,1900.0
 Madhya Pradesh,Balaghat,Balaghat APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,1805.0,1870.0,1870.0
 Madhya Pradesh,Balaghat,Balaghat APMC,Paddy(Common),Dhan,FAQ,2026-12-08,1850.0,1850.0,1850.0
-Madhya Pradesh,Balaghat,Balaghat APMC,Paddy(Common),Paddy,Non-FAQ,2026-12-08,1850.0,1900.0,1900.0
 Madhya Pradesh,Balaghat,Balaghat APMC,Paddy(Common),Paddy,FAQ,2026-12-08,1780.0,1860.0,1805.0
+Madhya Pradesh,Balaghat,Balaghat APMC,Paddy(Common),Paddy,Non-FAQ,2026-12-08,1850.0,1900.0,1900.0
 Madhya Pradesh,Narmadapuram,Bankhedi APMC,Paddy(Common),Dhan,FAQ,2026-12-08,1812.0,5100.0,2318.0
 Madhya Pradesh,Narmadapuram,Bankhedi APMC,Paddy(Common),Kranti,FAQ,2026-12-08,2236.0,2330.0,2310.0
 Madhya Pradesh,Morena,Banmorkalan APMC,Paddy(Common),Basmati 1509,FAQ,2026-12-08,4100.0,4620.0,4600.0
@@ -5287,8 +5334,8 @@ Madhya Pradesh,Anupur,Jaithari APMC,Paddy(Common),Common,Non-FAQ,2026-12-08,2200
 Madhya Pradesh,Anupur,Jaithari APMC,Paddy(Common),Common,FAQ,2026-12-08,2210.0,2210.0,2210.0
 Madhya Pradesh,Anupur,Jaithari APMC,Paddy(Common),Dhan,FAQ,2026-12-08,2150.0,2200.0,2200.0
 Madhya Pradesh,Damoh,Javera APMC,Paddy(Common),Paddy,FAQ,2026-12-08,1800.0,2000.0,2000.0
-Madhya Pradesh,Katni,Katni APMC,Paddy(Common),Common,FAQ,2026-12-08,1800.0,1980.0,1800.0
 Madhya Pradesh,Katni,Katni APMC,Paddy(Common),Common,Non-FAQ,2026-12-08,1810.0,1813.0,1812.0
+Madhya Pradesh,Katni,Katni APMC,Paddy(Common),Common,FAQ,2026-12-08,1800.0,1980.0,1800.0
 Madhya Pradesh,Katni,Katni APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,1616.0,2311.0,2050.0
 Madhya Pradesh,Katni,Katni APMC,Paddy(Common),Dhan,FAQ,2026-12-08,1973.0,1980.0,1980.0
 Madhya Pradesh,Katni,Katni APMC,Paddy(Common),Paddy,Non-FAQ,2026-12-08,1950.0,1950.0,1950.0
@@ -5299,12 +5346,12 @@ Madhya Pradesh,Mandla,Krishi Upaj Mandi Samiti Bichhiya,Paddy(Common),Paddy,FAQ,
 Madhya Pradesh,Seoni,Lakhnadon APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,1800.0,2050.0,2050.0
 Madhya Pradesh,Seoni,Lakhnadon APMC,Paddy(Common),Other,Non-FAQ,2026-12-08,1775.0,2005.0,2005.0
 Madhya Pradesh,Balaghat,Lalbarra APMC,Paddy(Common),Paddy,FAQ,2026-12-08,4300.0,4541.0,4541.0
-Madhya Pradesh,Gwalior,Lashkar APMC,Paddy(Common),Dhan,FAQ,2026-12-08,4780.0,4810.0,4800.0
 Madhya Pradesh,Gwalior,Lashkar APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,3800.0,4845.0,4815.0
+Madhya Pradesh,Gwalior,Lashkar APMC,Paddy(Common),Dhan,FAQ,2026-12-08,4780.0,4810.0,4800.0
 Madhya Pradesh,Shivpuri,Magroni APMC,Paddy(Common),Paddy,FAQ,2026-12-08,4435.0,4615.0,4550.0
 Madhya Pradesh,Maihar,Maihar APMC,Paddy(Common),Paddy,Non-FAQ,2026-12-08,1526.0,2102.0,2102.0
-Madhya Pradesh,Mandla,Mandla APMC,Paddy(Common),Common,Non-FAQ,2026-12-08,2250.0,2450.0,2450.0
 Madhya Pradesh,Mandla,Mandla APMC,Paddy(Common),Common,FAQ,2026-12-08,2445.0,2445.0,2445.0
+Madhya Pradesh,Mandla,Mandla APMC,Paddy(Common),Common,Non-FAQ,2026-12-08,2250.0,2450.0,2450.0
 Madhya Pradesh,Mandla,Mandla APMC,Paddy(Common),Paddy,Non-FAQ,2026-12-08,2100.0,2415.0,2200.0
 Madhya Pradesh,Balaghat,Mohgaon APMC,Paddy(Common),Common,FAQ,2026-12-08,2448.0,2448.0,2448.0
 Madhya Pradesh,Balaghat,Mohgaon APMC,Paddy(Common),Paddy,FAQ,2026-12-08,2441.0,2445.0,2445.0
@@ -5314,8 +5361,8 @@ Madhya Pradesh,Ashoknagar,Mungawali APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,3
 Madhya Pradesh,Satna,Nagod APMC,Paddy(Common),Dhan,FAQ,2026-12-08,1920.0,2000.0,2000.0
 Madhya Pradesh,Mandla,Nainpur APMC,Paddy(Common),Common,Non-FAQ,2026-12-08,2080.0,2200.0,2130.0
 Madhya Pradesh,Mandla,Nainpur APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,2095.0,2095.0,2095.0
-Madhya Pradesh,Narmadapuram,Narmadapuram APMC,Paddy(Common),Dhan,FAQ,2026-12-08,4000.0,5055.0,4825.0
 Madhya Pradesh,Narmadapuram,Narmadapuram APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,4400.0,4831.0,4831.0
+Madhya Pradesh,Narmadapuram,Narmadapuram APMC,Paddy(Common),Dhan,FAQ,2026-12-08,4000.0,5055.0,4825.0
 Madhya Pradesh,Raisen,Obedullaganj APMC,Paddy(Common),1692,FAQ,2026-12-08,4390.0,4390.0,4390.0
 Madhya Pradesh,Raisen,Obedullaganj APMC,Paddy(Common),1718,FAQ,2026-12-08,3555.0,4300.0,4300.0
 Madhya Pradesh,Jabalpur,Paatan APMC,Paddy(Common),Basmati,FAQ,2026-12-08,3955.0,4900.0,4800.0
@@ -5333,6 +5380,7 @@ Madhya Pradesh,Raisen,Raisen APMC,Paddy(Common),Basmati,Non-FAQ,2026-12-08,4600.
 Madhya Pradesh,Raisen,Raisen APMC,Paddy(Common),Dhan,FAQ,2026-12-08,4500.0,5165.0,4800.0
 Madhya Pradesh,Maihar,Ramnagar APMC,Paddy(Common),Paddy,Non-FAQ,2026-12-08,2050.0,2050.0,2050.0
 Madhya Pradesh,Jabalpur,Sehora APMC,Paddy(Common),Common,FAQ,2026-12-08,1300.0,2575.0,2065.0
+Madhya Pradesh,Jabalpur,Sehora APMC,Paddy(Common),Dhan,FAQ,2026-12-08,2295.0,2315.0,2310.0
 Madhya Pradesh,Jabalpur,Sehora APMC,Paddy(Common),Paddy,Non-FAQ,2026-12-08,1900.0,2025.0,2025.0
 Madhya Pradesh,Jabalpur,Sehora APMC,Paddy(Common),Paddy,FAQ,2026-12-08,1750.0,1780.0,1750.0
 Madhya Pradesh,Datia,Sevda APMC,Paddy(Common),Dhan,Non-FAQ,2026-12-08,4100.0,5115.0,4760.0
@@ -5355,6 +5403,7 @@ Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,Papaya,Other,Grade A,2026-12-08,130
 Madhya Pradesh,Harda,Harda(F&V) APMC,Papaya,Papaya,Medium,2026-12-08,3000.0,4000.0,3500.0
 Madhya Pradesh,Indore,Indore(F&V) APMC,Papaya,Papaya,Local,2026-12-08,600.0,2500.0,1400.0
 Madhya Pradesh,Narmadapuram,Narmadapuram (F&V) APMC,Papaya,Papaya,Grade A,2026-12-08,2730.0,3210.0,3040.0
+Madhya Pradesh,Satna,Satna(F&V) APMC,Papaya,Papaya,Grade A,2026-12-08,1600.0,1600.0,1600.0
 Madhya Pradesh,Dhar,Dhar(F&V) APMC,Pea Pod/Pea Cod/हरी मटर,Local,Local,2026-12-08,2000.0,3800.0,2700.0
 Madhya Pradesh,Narsinghpur,Gotegaon(F&V) APMC,Pea Pod/Pea Cod/हरी मटर,Pea,FAQ,2026-12-08,4600.0,4600.0,4600.0
 Madhya Pradesh,Morena,Kailaras APMC,Pea Pod/Pea Cod/हरी मटर,Pea,FAQ,2026-12-08,3000.0,3500.0,3500.0
@@ -5385,8 +5434,8 @@ Madhya Pradesh,Dhar,Dhar(F&V) APMC,Potato,Other,Local,2026-12-08,700.0,1300.0,10
 Madhya Pradesh,Guna,Guna(F&V) APMC,Potato,Other,Grade B,2026-12-08,900.0,1000.0,950.0
 Madhya Pradesh,Mauganj,Hanumana(F&V) APMC,Potato,Desi,Grade A,2026-12-08,760.0,760.0,760.0
 Madhya Pradesh,Harda,Harda(F&V) APMC,Potato,Desi,Medium,2026-12-08,800.0,1000.0,900.0
-Madhya Pradesh,Indore,Indore APMC,Potato,Local,Non-FAQ,2026-12-08,1085.0,1725.0,1725.0
 Madhya Pradesh,Indore,Indore APMC,Potato,Local,FAQ,2026-12-08,231.0,1535.0,1535.0
+Madhya Pradesh,Indore,Indore APMC,Potato,Local,Non-FAQ,2026-12-08,1085.0,1725.0,1725.0
 Madhya Pradesh,Narmadapuram,Itarsi(F&V) APMC,Potato,Potato,FAQ,2026-12-08,1000.0,1100.0,1000.0
 Madhya Pradesh,Morena,Kailaras APMC,Potato,Other,FAQ,2026-12-08,300.0,1100.0,1100.0
 Madhya Pradesh,Katni,Katni APMC,Potato,Potato,FAQ,2026-12-08,500.0,500.0,500.0
@@ -5429,8 +5478,8 @@ Madhya Pradesh,Sagar,Sagar(F&V) APMC,Raddish,Raddish,Local,2026-12-08,500.0,700.
 Madhya Pradesh,Indore,Sanwer(F&V) APMC,Raddish,Raddish,FAQ,2026-12-08,700.0,1000.0,800.0
 Madhya Pradesh,Shivpuri,Shivpuri(F&V) APMC,Raddish,Raddish,Grade B,2026-12-08,600.0,600.0,600.0
 Madhya Pradesh,Panna,Ajaygarh APMC,Red gram/Arhar/Tur(whole),Arhar Dal(Tur),FAQ,2026-12-08,7500.0,7650.0,7500.0
-Madhya Pradesh,Burhanpur,Burhanpur APMC,Red gram/Arhar/Tur(whole),Arhar Dal(Tur),FAQ,2026-12-08,9251.0,9251.0,9251.0
 Madhya Pradesh,Burhanpur,Burhanpur APMC,Red gram/Arhar/Tur(whole),Arhar Dal(Tur),Non-FAQ,2026-12-08,9500.0,9500.0,9500.0
+Madhya Pradesh,Burhanpur,Burhanpur APMC,Red gram/Arhar/Tur(whole),Arhar Dal(Tur),FAQ,2026-12-08,9251.0,9251.0,9251.0
 Madhya Pradesh,Damoh,Damoh APMC,Red gram/Arhar/Tur(whole),Arhar Dal(Tur),FAQ,2026-12-08,6400.0,8740.0,7460.0
 Madhya Pradesh,Indore,Indore APMC,Red gram/Arhar/Tur(whole),Arhar Dal(Tur),FAQ,2026-12-08,7750.0,7750.0,7750.0
 Madhya Pradesh,Jabalpur,Jabalpur APMC,Red gram/Arhar/Tur(whole),Arhar Dal(Tur),FAQ,2026-12-08,7200.0,9300.0,9300.0
@@ -5504,8 +5553,8 @@ Madhya Pradesh,Chhindwara,Chaurai APMC,Soyabean,Yellow,FAQ,2026-12-08,7000.0,700
 Madhya Pradesh,Chhindwara,Chhindwara APMC,Soyabean,Soyabeen,FAQ,2026-12-08,6800.0,7326.0,7000.0
 Madhya Pradesh,Mandsaur,Daloda APMC,Soyabean,Other,FAQ,2026-12-08,7381.0,7381.0,7381.0
 Madhya Pradesh,Mandsaur,Daloda APMC,Soyabean,Soyabeen,FAQ,2026-12-08,4700.0,7550.0,7300.0
-Madhya Pradesh,Damoh,Damoh APMC,Soyabean,Soyabeen,FAQ,2026-12-08,4900.0,7380.0,7270.0
 Madhya Pradesh,Damoh,Damoh APMC,Soyabean,Soyabeen,Non-FAQ,2026-12-08,7100.0,7300.0,7250.0
+Madhya Pradesh,Damoh,Damoh APMC,Soyabean,Soyabeen,FAQ,2026-12-08,4900.0,7380.0,7270.0
 Madhya Pradesh,Dewas,Dewas APMC,Soyabean,Soyabeen,FAQ,2026-12-08,5151.0,7300.0,7250.0
 Madhya Pradesh,Dhar,Dhamnod APMC,Soyabean,Soyabeen,FAQ,2026-12-08,7090.0,7350.0,7275.0
 Madhya Pradesh,Dhar,Dhar APMC,Soyabean,Soyabeen,FAQ,2026-12-08,2100.0,7862.0,7300.0
@@ -5543,8 +5592,8 @@ Madhya Pradesh,Shivpuri,Kolaras APMC,Soyabean,Soyabeen,FAQ,2026-12-08,6600.0,723
 Madhya Pradesh,Dhar,Kukshi APMC,Soyabean,Soyabeen,FAQ,2026-12-08,6925.0,7020.0,7020.0
 Madhya Pradesh,Vidisha,Kurwai APMC,Soyabean,Soyabeen,Non-FAQ,2026-12-08,6800.0,6800.0,6800.0
 Madhya Pradesh,Dewas,Loharda APMC,Soyabean,Soyabeen,FAQ,2026-12-08,7050.0,7050.0,7050.0
-Madhya Pradesh,Ujjain,Mahidpur APMC,Soyabean,Soyabeen,FAQ,2026-12-08,1615.0,7500.0,7300.0
 Madhya Pradesh,Ujjain,Mahidpur APMC,Soyabean,Soyabeen,Non-FAQ,2026-12-08,2650.0,7201.0,7201.0
+Madhya Pradesh,Ujjain,Mahidpur APMC,Soyabean,Soyabeen,FAQ,2026-12-08,1615.0,7500.0,7300.0
 Madhya Pradesh,Neemuch,Manasa APMC,Soyabean,Soyabeen,FAQ,2026-12-08,1900.0,7549.0,7261.0
 Madhya Pradesh,Dhar,Manawar APMC,Soyabean,Soyabeen,FAQ,2026-12-08,7288.0,7350.0,7350.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Soyabean,Soyabeen,FAQ,2026-12-08,500.0,7522.0,7200.0
@@ -5559,8 +5608,8 @@ Madhya Pradesh,Khandwa,Pandhana APMC,Soyabean,Soyabeen,FAQ,2026-12-08,7125.0,715
 Madhya Pradesh,Khandwa,Pandhana APMC,Soyabean,Yellow,FAQ,2026-12-08,7301.0,7301.0,7301.0
 Madhya Pradesh,Damoh,Patharia APMC,Soyabean,Soyabeen,FAQ,2026-12-08,5130.0,7515.0,7325.0
 Madhya Pradesh,Jhabua,Petlawad APMC,Soyabean,Soyabeen,FAQ,2026-12-08,7240.0,7950.0,7240.0
-Madhya Pradesh,Mandsaur,Piplya APMC,Soyabean,Soyabeen,FAQ,2026-12-08,3020.0,7541.0,7300.0
 Madhya Pradesh,Mandsaur,Piplya APMC,Soyabean,Soyabeen,Non-FAQ,2026-12-08,1700.0,1700.0,1700.0
+Madhya Pradesh,Mandsaur,Piplya APMC,Soyabean,Soyabeen,FAQ,2026-12-08,3020.0,7541.0,7300.0
 Madhya Pradesh,Shivpuri,Pohari APMC,Soyabean,Soyabeen,FAQ,2026-12-08,5820.0,7330.0,6895.0
 Madhya Pradesh,Guna,Raghogarh APMC,Soyabean,Soyabeen,FAQ,2026-12-08,6760.0,6760.0,6760.0
 Madhya Pradesh,Sagar,Rahatgarh APMC,Soyabean,Yellow,FAQ,2026-12-08,6800.0,7250.0,7205.0
@@ -5662,8 +5711,8 @@ Madhya Pradesh,Ashoknagar,Ashoknagar APMC,Wheat,Sharbati,FAQ,2026-12-08,3125.0,4
 Madhya Pradesh,Ashoknagar,Ashoknagar APMC,Wheat,Wheat,FAQ,2026-12-08,2325.0,3280.0,2950.0
 Madhya Pradesh,Shivpuri,Badarwas APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2655.0,3300.0,2700.0
 Madhya Pradesh,Khargone,Badwaha APMC,Wheat,Wheat,FAQ,2026-12-08,2850.0,3001.0,3001.0
-Madhya Pradesh,Rewa,Baikunthpur APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2550.0,2620.0,2600.0
 Madhya Pradesh,Rewa,Baikunthpur APMC,Wheat,Wheat,FAQ,2026-12-08,2580.0,2580.0,2580.0
+Madhya Pradesh,Rewa,Baikunthpur APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2550.0,2620.0,2600.0
 Madhya Pradesh,Balaghat,Balaghat APMC,Wheat,Local,FAQ,2026-12-08,2390.0,2420.0,2420.0
 Madhya Pradesh,Sagar,Banda APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2592.0,2626.0,2624.0
 Madhya Pradesh,Narmadapuram,Bankhedi APMC,Wheat,Mill Quality,FAQ,2026-12-08,2641.0,2691.0,2691.0
@@ -5677,8 +5726,8 @@ Madhya Pradesh,Datia,Bhander APMC,Wheat,Mill Quality,FAQ,2026-12-08,2609.0,2740.
 Madhya Pradesh,Mandsaur,Bhanpura APMC,Wheat,Mill Quality,FAQ,2026-12-08,2700.0,2800.0,2800.0
 Madhya Pradesh,Bhind,Bhind APMC,Wheat,Wheat,FAQ,2026-12-08,2689.0,2750.0,2750.0
 Madhya Pradesh,Bhopal,Bhopal APMC,Wheat,Mill Quality,Non-FAQ,2026-12-08,2690.0,2691.0,2691.0
-Madhya Pradesh,Bhopal,Bhopal APMC,Wheat,Wheat,FAQ,2026-12-08,2501.0,3176.0,3176.0
 Madhya Pradesh,Bhopal,Bhopal APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2690.0,2690.0,2690.0
+Madhya Pradesh,Bhopal,Bhopal APMC,Wheat,Wheat,FAQ,2026-12-08,2501.0,3176.0,3176.0
 Madhya Pradesh,Chhatarpur,Bijawar APMC,Wheat,Mill Quality,Non-FAQ,2026-12-08,2590.0,2680.0,2650.0
 Madhya Pradesh,Burhanpur,Burhanpur APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2726.0,2726.0,2726.0
 Madhya Pradesh,Ashoknagar,Chanderi APMC,Wheat,Wheat,FAQ,2026-12-08,2500.0,2510.0,2500.0
@@ -5713,8 +5762,8 @@ Madhya Pradesh,Dewas,Haatpipliya APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2600.0,2600
 Madhya Pradesh,Mauganj,Hanumana APMC,Wheat,Mill Quality,FAQ,2026-12-08,2500.0,2500.0,2500.0
 Madhya Pradesh,Chhatarpur,Harpalpur APMC,Wheat,Mill Quality,FAQ,2026-12-08,2699.0,2699.0,2699.0
 Madhya Pradesh,Chhatarpur,Harpalpur APMC,Wheat,Wheat,FAQ,2026-12-08,2588.0,2699.0,2645.0
-Madhya Pradesh,Khandwa,Harsood APMC,Wheat,Mill Quality,FAQ,2026-12-08,2550.0,2710.0,2710.0
 Madhya Pradesh,Khandwa,Harsood APMC,Wheat,Mill Quality,Non-FAQ,2026-12-08,2810.0,2810.0,2810.0
+Madhya Pradesh,Khandwa,Harsood APMC,Wheat,Mill Quality,FAQ,2026-12-08,2550.0,2710.0,2710.0
 Madhya Pradesh,Narmadapuram,Itarsi APMC,Wheat,Mill Quality,FAQ,2026-12-08,2775.0,2785.0,2785.0
 Madhya Pradesh,Narmadapuram,Itarsi APMC,Wheat,Wheat,FAQ,2026-12-08,2401.0,2826.0,2801.0
 Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,Wheat,FAQ,2026-12-08,2300.0,2700.0,2640.0
@@ -5747,12 +5796,12 @@ Madhya Pradesh,Ujjain,Mahidpur APMC,Wheat,Wheat,FAQ,2026-12-08,2300.0,3114.0,270
 Madhya Pradesh,Maihar,Maihar APMC,Wheat,Local,Non-FAQ,2026-12-08,2550.0,2647.0,2645.0
 Madhya Pradesh,Maihar,Maihar APMC,Wheat,Local,FAQ,2026-12-08,2515.0,2515.0,2515.0
 Madhya Pradesh,Neemuch,Manasa APMC,Wheat,Wheat,FAQ,2026-12-08,2700.0,3345.0,3100.0
-Madhya Pradesh,Dhar,Manawar APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2700.0,2700.0,2700.0
 Madhya Pradesh,Dhar,Manawar APMC,Wheat,Wheat,FAQ,2026-12-08,2800.0,3000.0,2875.0
+Madhya Pradesh,Dhar,Manawar APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2700.0,2700.0,2700.0
 Madhya Pradesh,Mandla,Mandla APMC,Wheat,Mill Quality,Non-FAQ,2026-12-08,2500.0,2710.0,2710.0
 Madhya Pradesh,Mandla,Mandla APMC,Wheat,Mill Quality,FAQ,2026-12-08,2710.0,2710.0,2710.0
-Madhya Pradesh,Mandsaur,Mandsaur APMC,Wheat,Wheat,FAQ,2026-12-08,2647.0,3452.0,3283.0
 Madhya Pradesh,Mandsaur,Mandsaur APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2501.0,3453.0,3300.0
+Madhya Pradesh,Mandsaur,Mandsaur APMC,Wheat,Wheat,FAQ,2026-12-08,2647.0,3452.0,3283.0
 Madhya Pradesh,Indore,Mhow (Ambedkar Nagar) APMC,Wheat,Mill Quality,Non-FAQ,2026-12-08,2400.0,2400.0,2400.0
 Madhya Pradesh,Balaghat,Mohgaon APMC,Wheat,Wheat,FAQ,2026-12-08,2627.0,2630.0,2630.0
 Madhya Pradesh,Balaghat,Mohgaon APMC,Wheat,Wheat Mix,FAQ,2026-12-08,2628.0,2630.0,2628.0
@@ -5760,8 +5809,8 @@ Madhya Pradesh,Morena,Morena APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2691.0,2724.0,2
 Madhya Pradesh,Bhind,Mow APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2510.0,2590.0,2550.0
 Madhya Pradesh,Betul,Multai APMC,Wheat,Mill Quality,FAQ,2026-12-08,2765.0,2850.0,2850.0
 Madhya Pradesh,Ashoknagar,Mungawali APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2475.0,2660.0,2650.0
-Madhya Pradesh,Ujjain,Nagda APMC,Wheat,Wheat,FAQ,2026-12-08,2615.0,3080.0,2725.0
 Madhya Pradesh,Ujjain,Nagda APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2615.0,2740.0,2740.0
+Madhya Pradesh,Ujjain,Nagda APMC,Wheat,Wheat,FAQ,2026-12-08,2615.0,3080.0,2725.0
 Madhya Pradesh,Satna,Nagod APMC,Wheat,Mill Quality,FAQ,2026-12-08,2485.0,2650.0,2648.0
 Madhya Pradesh,Satna,Nagod APMC,Wheat,Wheat,FAQ,2026-12-08,2551.0,2720.0,2580.0
 Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Wheat,Mill Quality,Non-FAQ,2026-12-08,2650.0,2744.0,2741.0
@@ -5778,8 +5827,8 @@ Madhya Pradesh,Rajgarh,Pachaur APMC,Wheat,Mill Quality,FAQ,2026-12-08,2690.0,270
 Madhya Pradesh,Rajgarh,Pachaur APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2740.0,2760.0,2760.0
 Madhya Pradesh,Tikamgarh,Palera APMC,Wheat,Mill Quality,Non-FAQ,2026-12-08,2630.0,2640.0,2640.0
 Madhya Pradesh,Khandwa,Pandhana APMC,Wheat,Wheat,FAQ,2026-12-08,2651.0,2700.0,2700.0
-Madhya Pradesh,Panna,Panna APMC,Wheat,Mill Quality,Non-FAQ,2026-12-08,2500.0,2545.0,2535.0
 Madhya Pradesh,Panna,Panna APMC,Wheat,Mill Quality,FAQ,2026-12-08,2549.0,2549.0,2549.0
+Madhya Pradesh,Panna,Panna APMC,Wheat,Mill Quality,Non-FAQ,2026-12-08,2500.0,2545.0,2535.0
 Madhya Pradesh,Panna,Panna APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2530.0,2550.0,2545.0
 Madhya Pradesh,Balaghat,Paraswada APMC,Wheat,Wheat,FAQ,2026-12-08,2590.0,2590.0,2590.0
 Madhya Pradesh,Damoh,Patharia APMC,Wheat,Wheat,FAQ,2026-12-08,2300.0,2683.0,2639.0
@@ -5805,6 +5854,7 @@ Madhya Pradesh,Rajgarh,Sarangpur APMC,Wheat,Mill Quality,FAQ,2026-12-08,2750.0,2
 Madhya Pradesh,Satna,Satna APMC,Wheat,Mill Quality,FAQ,2026-12-08,2550.0,2560.0,2560.0
 Madhya Pradesh,Satna,Satna APMC,Wheat,Wheat,FAQ,2026-12-08,2639.0,2890.0,2671.0
 Madhya Pradesh,Khargone,Segaon APMC,Wheat,Wheat,FAQ,2026-12-08,2901.0,2901.0,2901.0
+Madhya Pradesh,Jabalpur,Sehora APMC,Wheat,Mill Quality,FAQ,2026-12-08,2314.0,2680.0,2658.0
 Madhya Pradesh,Narmadapuram,Semriharchand APMC,Wheat,Mill Quality,FAQ,2026-12-08,2530.0,2556.0,2556.0
 Madhya Pradesh,Badwani,Sendhwa APMC,Wheat,Wheat,Non-FAQ,2026-12-08,2860.0,2860.0,2860.0
 Madhya Pradesh,Badwani,Sendhwa APMC,Wheat,Wheat,FAQ,2026-12-08,2860.0,2911.0,2905.0
@@ -5853,8 +5903,8 @@ Madhya Pradesh,Narsinghpur,Kareli APMC,buttery,Buttery,FAQ,2026-12-08,4242.0,461
 Madhya Pradesh,Katni,Katni APMC,buttery,Buttery,Non-FAQ,2026-12-08,2900.0,3821.0,3650.0
 Madhya Pradesh,Seoni,Keolari APMC,buttery,Buttery,FAQ,2026-12-08,3200.0,3250.0,3250.0
 Madhya Pradesh,Sagar,Khurai APMC,buttery,Buttery,FAQ,2026-12-08,3400.0,3800.0,3800.0
-Madhya Pradesh,Mandla,Mandla APMC,buttery,Buttery,FAQ,2026-12-08,3610.0,3610.0,3610.0
 Madhya Pradesh,Mandla,Mandla APMC,buttery,Buttery,Non-FAQ,2026-12-08,3550.0,3550.0,3550.0
+Madhya Pradesh,Mandla,Mandla APMC,buttery,Buttery,FAQ,2026-12-08,3610.0,3610.0,3610.0
 Madhya Pradesh,Ashoknagar,Mungawali APMC,buttery,Buttery,Non-FAQ,2026-12-08,3830.0,3850.0,3840.0
 Madhya Pradesh,Satna,Nagod APMC,buttery,Buttery,FAQ,2026-12-08,3525.0,3765.0,3765.0
 Madhya Pradesh,Panna,Panna APMC,buttery,Buttery,FAQ,2026-12-08,3730.0,3840.0,3730.0
@@ -5893,8 +5943,8 @@ Maharashtra,Thane,APMC Kalyan,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,320
 Maharashtra,Ahilyanagar,APMC Kopargaon,Bajra(Pearl Millet/Cumbu),Other,Non-FAQ,2026-12-08,2570.0,2570.0,2570.0
 Maharashtra,Buldhana,APMC Malkapur,Bajra(Pearl Millet/Cumbu),Other,Non-FAQ,2026-12-08,2595.0,2895.0,2600.0
 Maharashtra,Mumbai,APMC Mumbai,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,2900.0,3700.0,3450.0
-Maharashtra,Nashik,APMC Nandgaon,Bajra(Pearl Millet/Cumbu),Other,Non-FAQ,2026-12-08,2675.0,2899.0,2750.0
 Maharashtra,Nashik,APMC Nandgaon,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,2900.0,3800.0,2950.0
+Maharashtra,Nashik,APMC Nandgaon,Bajra(Pearl Millet/Cumbu),Other,Non-FAQ,2026-12-08,2675.0,2899.0,2750.0
 Maharashtra,Nandurbar,APMC Nandurbar,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,3050.0,3050.0,3050.0
 Maharashtra,Nandurbar,APMC Nandurbar,Bajra(Pearl Millet/Cumbu),Other,Non-FAQ,2026-12-08,2300.0,2675.0,2675.0
 Maharashtra,Chattrapati Sambhajinagar,APMC Paithan,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,2900.0,3440.0,3391.0
@@ -5904,8 +5954,8 @@ Maharashtra,Nashik,APMC Satana,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,30
 Maharashtra,Nashik,APMC Satana,Bajra(Pearl Millet/Cumbu),Other,Non-FAQ,2026-12-08,2476.0,2476.0,2476.0
 Maharashtra,Ahilyanagar,APMC Shevgaon,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,3000.0,3000.0,3000.0
 Maharashtra,Nashik,APMC Sinner,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,3455.0,3455.0,3455.0
-Maharashtra,Chattrapati Sambhajinagar,APMC Vaijpur,Bajra(Pearl Millet/Cumbu),Other,Non-FAQ,2026-12-08,2205.0,2800.0,2600.0
 Maharashtra,Chattrapati Sambhajinagar,APMC Vaijpur,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,3155.0,3155.0,3155.0
+Maharashtra,Chattrapati Sambhajinagar,APMC Vaijpur,Bajra(Pearl Millet/Cumbu),Other,Non-FAQ,2026-12-08,2205.0,2800.0,2600.0
 Maharashtra,Jalgaon,Jalgaon(Masawat),Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,3021.0,3021.0,3021.0
 Maharashtra,Kolhapur,Kolhapur(Laxmipuri),Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-08,3600.0,4300.0,3950.0
 Maharashtra,Nagpur,APMC Hingna,Banana,Other,Local,2026-12-08,1500.0,2500.0,2000.0
@@ -6032,6 +6082,7 @@ Maharashtra,Amarawati,Amrawati(Frui & Veg. Market),Bitter gourd,Other,Local,2026
 Maharashtra,Chandrapur,Chandrapur(Ganjwad),Bitter gourd,Other,Local,2026-12-08,2000.0,4000.0,3000.0
 Maharashtra,Pune,Junnar(Otur),Bitter gourd,Other,Local,2026-12-08,1000.0,3000.0,2200.0
 Maharashtra,Pune,Khed(Chakan),Bitter gourd,Other,Local,2026-12-08,2000.0,4000.0,3000.0
+Maharashtra,Nashik,"Premium Krushi Utpanna Bazar, Nashik",Bitter gourd,Other,Local,2026-12-08,2300.0,4000.0,3200.0
 Maharashtra,Pune,Pune(Manjri),Bitter gourd,Other,Local,2026-12-08,6000.0,8000.0,7000.0
 Maharashtra,Pune,Pune(Moshi),Bitter gourd,Other,Local,2026-12-08,2000.0,3000.0,2500.0
 Maharashtra,Mumbai,APMC Mumbai,Black Gram Dal(Urd Dal),Other,Local,2026-12-08,11000.0,14000.0,12700.0
@@ -6373,8 +6424,8 @@ Maharashtra,Amarawati,APMC Amarawati,Green Gram(Moong)(Whole),Other,Non-FAQ,2026
 Maharashtra,Nashik,APMC Devala,Green Gram(Moong)(Whole),Green (Whole),FAQ,2026-12-08,9600.0,9600.0,9600.0
 Maharashtra,Solapur,APMC Dudhani,Green Gram(Moong)(Whole),Green (Whole),Non-FAQ,2026-12-08,6300.0,7805.0,7202.0
 Maharashtra,Thane,APMC Kalyan,Green Gram(Moong)(Whole),Other,FAQ,2026-12-08,9400.0,9600.0,9500.0
-Maharashtra,Buldhana,APMC Malkapur,Green Gram(Moong)(Whole),Other,FAQ,2026-12-08,9000.0,9000.0,9000.0
 Maharashtra,Buldhana,APMC Malkapur,Green Gram(Moong)(Whole),Other,Non-FAQ,2026-12-08,7975.0,7975.0,7975.0
+Maharashtra,Buldhana,APMC Malkapur,Green Gram(Moong)(Whole),Other,FAQ,2026-12-08,9000.0,9000.0,9000.0
 Maharashtra,Mumbai,APMC Mumbai,Green Gram(Moong)(Whole),Other,FAQ,2026-12-08,9500.0,14000.0,12000.0
 Maharashtra,Pune,APMC Pune,Green Gram(Moong)(Whole),Green (Whole),FAQ,2026-12-08,9000.0,9800.0,9400.0
 Maharashtra,Chattrapati Sambhajinagar,APMC Vaijpur,Green Gram(Moong)(Whole),Other,Non-FAQ,2026-12-08,8500.0,8500.0,8500.0
@@ -6500,8 +6551,8 @@ Maharashtra,Amarawati,APMC Achalpur,Maize,Other,FAQ,2026-12-08,2500.0,2870.0,269
 Maharashtra,Jalgaon,APMC Amalner,Maize,Deshi Red,FAQ,2026-12-08,2700.0,3000.0,3000.0
 Maharashtra,Amarawati,APMC Amarawati,Maize,Deshi Red,FAQ,2026-12-08,2550.0,2800.0,2675.0
 Maharashtra,Amarawati,APMC Chandur Bazar,Maize,Other,FAQ,2026-12-08,2700.0,2900.0,2800.0
-Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Maize,Yellow,FAQ,2026-12-08,2800.0,2956.0,2878.0
 Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Maize,Yellow,Non-FAQ,2026-12-08,2000.0,2000.0,2000.0
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Maize,Yellow,FAQ,2026-12-08,2800.0,2956.0,2878.0
 Maharashtra,Buldhana,APMC Chikali,Maize,Deshi Red,FAQ,2026-12-08,2851.0,2851.0,2851.0
 Maharashtra,Jalgaon,APMC Chopda,Maize,Yellow,FAQ,2026-12-08,2851.0,2951.0,2851.0
 Maharashtra,Nashik,APMC Devala,Maize,Yellow,FAQ,2026-12-08,2600.0,3015.0,2900.0
@@ -6631,8 +6682,8 @@ Maharashtra,Amarawati,Amrawati(Frui & Veg. Market),Orange,Other,Local,2026-12-08
 Maharashtra,Mumbai,Mumbai- Fruit Market,Orange,Other,Local,2026-12-08,4000.0,8000.0,6000.0
 Maharashtra,Pune,Pune(Moshi),Orange,Other,Local,2026-12-08,7000.0,7000.0,7000.0
 Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market)",Orange,Other,Local,2026-12-08,3000.0,5000.0,4000.0
-Maharashtra,Gondiya,APMC Amgaon,Paddy(Common),Other,FAQ,2026-12-08,3350.0,3582.0,3466.0
 Maharashtra,Gondiya,APMC Amgaon,Paddy(Common),Other,Non-FAQ,2026-12-08,2175.0,2275.0,2225.0
+Maharashtra,Gondiya,APMC Amgaon,Paddy(Common),Other,FAQ,2026-12-08,3350.0,3582.0,3466.0
 Maharashtra,Gadchiroli,APMC Armori,Paddy(Common),Other,FAQ,2026-12-08,2830.0,3850.0,3180.0
 Maharashtra,Chandrapur,APMC Brahmpuri,Paddy(Common),Other,FAQ,2026-12-08,3000.0,3400.0,3200.0
 Maharashtra,Gadchiroli,APMC Gadchiroli,Paddy(Common),Other,FAQ,2026-12-08,2830.0,3850.0,3180.0
@@ -6647,8 +6698,8 @@ Maharashtra,Chandrapur,APMC Savali,Paddy(Common),Other,FAQ,2026-12-08,3310.0,368
 Maharashtra,Chandrapur,APMC Sindevahi,Paddy(Common),Other,FAQ,2026-12-08,2600.0,2650.0,2600.0
 Maharashtra,Gondiya,APMC Tiroda,Paddy(Common),Other,FAQ,2026-12-08,2800.0,3158.0,2979.0
 Maharashtra,Gondiya,APMC Tiroda,Paddy(Common),Other,Non-FAQ,2026-12-08,2195.0,2223.0,2209.0
-Maharashtra,Gadchiroli,Armori(Desaiganj),Paddy(Common),Other,Non-FAQ,2026-12-08,2000.0,2400.0,2205.0
 Maharashtra,Gadchiroli,Armori(Desaiganj),Paddy(Common),Other,FAQ,2026-12-08,3250.0,3520.0,3364.0
+Maharashtra,Gadchiroli,Armori(Desaiganj),Paddy(Common),Other,Non-FAQ,2026-12-08,2000.0,2400.0,2205.0
 Maharashtra,Jalgaon,APMC Bhusaval,Papaya,Other,Local,2026-12-08,1200.0,1500.0,1500.0
 Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Papaya,Other,Local,2026-12-08,700.0,900.0,800.0
 Maharashtra,Jalgaon,APMC Jalgaon,Papaya,Other,Local,2026-12-08,1000.0,1500.0,1200.0
@@ -6748,10 +6799,10 @@ Maharashtra,Jalgaon,APMC Amalner,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,
 Maharashtra,Amarawati,APMC Amarawati,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,9700.0,10031.0,9865.0
 Maharashtra,Solapur,APMC Barshi,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,9500.0,9500.0,9500.0
 Maharashtra,Nanded,APMC Bhokar,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8775.0,8775.0,8775.0
-Maharashtra,Amarawati,APMC Chandur Bazar,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8450.0,9110.0,8780.0
 Maharashtra,Amarawati,APMC Chandur Bazar,Red gram/Arhar/Tur(whole),Other,Non-FAQ,2026-12-08,7200.0,7200.0,7200.0
-Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Red gram/Arhar/Tur(whole),Other,Non-FAQ,2026-12-08,8300.0,8300.0,8300.0
+Maharashtra,Amarawati,APMC Chandur Bazar,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8450.0,9110.0,8780.0
 Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8500.0,10230.0,9365.0
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Red gram/Arhar/Tur(whole),Other,Non-FAQ,2026-12-08,8300.0,8300.0,8300.0
 Maharashtra,Buldhana,APMC Chikali,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8800.0,9700.0,9250.0
 Maharashtra,Jalgaon,APMC Chopda,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8811.0,9982.0,9300.0
 Maharashtra,Amarawati,APMC Daryapur,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8500.0,9800.0,9500.0
@@ -6763,11 +6814,11 @@ Maharashtra,Wardha,APMC Hinganghat,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-0
 Maharashtra,Jalgaon,APMC Jalgaon,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,9200.0,9200.0,9200.0
 Maharashtra,Ahilyanagar,APMC Karjat,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,9000.0,9500.0,9300.0
 Maharashtra,Solapur,APMC Karmala,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,9300.0,9300.0,9300.0
-Maharashtra,Buldhana,APMC Khamgaon,Red gram/Arhar/Tur(whole),Other,Non-FAQ,2026-12-08,7300.0,7500.0,7400.0
 Maharashtra,Buldhana,APMC Khamgaon,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8750.0,9900.0,9325.0
+Maharashtra,Buldhana,APMC Khamgaon,Red gram/Arhar/Tur(whole),Other,Non-FAQ,2026-12-08,7300.0,7500.0,7400.0
 Maharashtra,Buldhana,APMC Malkapur,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8880.0,10090.0,9900.0
-Maharashtra,Washim,APMC Manora,Red gram/Arhar/Tur(whole),Other,Non-FAQ,2026-12-08,4400.0,7300.0,5850.0
 Maharashtra,Washim,APMC Manora,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8899.0,9452.0,9175.0
+Maharashtra,Washim,APMC Manora,Red gram/Arhar/Tur(whole),Other,Non-FAQ,2026-12-08,4400.0,7300.0,5850.0
 Maharashtra,Buldhana,APMC Mehekar,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,9000.0,9700.0,9500.0
 Maharashtra,Akola,APMC Murtizapur,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,9000.0,9730.0,9365.0
 Maharashtra,Nashik,APMC Nandgaon,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-08,8450.0,9850.0,9250.0
@@ -6989,8 +7040,8 @@ Maharashtra,Jalgaon,APMC Amalner,Wheat,Other,FAQ,2026-12-08,2650.0,3350.0,3350.0
 Maharashtra,Amarawati,APMC Amarawati,Wheat,Other,FAQ,2026-12-08,2615.0,3000.0,2807.0
 Maharashtra,Amarawati,APMC Anajngaon,Wheat,Other,Non-FAQ,2026-12-08,2500.0,2600.0,2550.0
 Maharashtra,Bhandara,APMC Bhandara,Wheat,Maharashtra 2189,FAQ,2026-12-08,2900.0,2900.0,2900.0
-Maharashtra,Amarawati,APMC Chandur Bazar,Wheat,Other,FAQ,2026-12-08,2700.0,2700.0,2700.0
 Maharashtra,Amarawati,APMC Chandur Bazar,Wheat,Other,Non-FAQ,2026-12-08,2400.0,2600.0,2600.0
+Maharashtra,Amarawati,APMC Chandur Bazar,Wheat,Other,FAQ,2026-12-08,2700.0,2700.0,2700.0
 Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Wheat,Other,FAQ,2026-12-08,2800.0,3000.0,2900.0
 Maharashtra,Buldhana,APMC Chikali,Wheat,Other,Non-FAQ,2026-12-08,2200.0,2500.0,2350.0
 Maharashtra,Jalgaon,APMC Chopda,Wheat,Other,FAQ,2026-12-08,3172.0,3172.0,3172.0
@@ -7003,8 +7054,8 @@ Maharashtra,Thane,APMC Kalyan,Wheat,Sharbati,FAQ,2026-12-08,3400.0,3600.0,3500.0
 Maharashtra,Ahilyanagar,APMC Karjat,Wheat,Other,FAQ,2026-12-08,2800.0,3300.0,3000.0
 Maharashtra,Buldhana,APMC Khamgaon,Wheat,Other,FAQ,2026-12-08,2625.0,2800.0,2712.0
 Maharashtra,Ahilyanagar,APMC Kopargaon,Wheat,Other,FAQ,2026-12-08,2830.0,3251.0,2959.0
-Maharashtra,Buldhana,APMC Malkapur,Wheat,Other,Non-FAQ,2026-12-08,2605.0,2605.0,2605.0
 Maharashtra,Buldhana,APMC Malkapur,Wheat,Other,FAQ,2026-12-08,2850.0,3160.0,3000.0
+Maharashtra,Buldhana,APMC Malkapur,Wheat,Other,Non-FAQ,2026-12-08,2605.0,2605.0,2605.0
 Maharashtra,Buldhana,APMC Mehekar,Wheat,Other,FAQ,2026-12-08,3000.0,3500.0,3300.0
 Maharashtra,Mumbai,APMC Mumbai,Wheat,Other,FAQ,2026-12-08,3000.0,5500.0,4250.0
 Maharashtra,Nagpur,APMC Nagpur,Wheat,Other,FAQ,2026-12-08,2750.0,3138.0,3041.0
@@ -7288,6 +7339,7 @@ Odisha,Nuapada,Khariar Road APMC,Bhindi(Ladies Finger),Bhindi,Grade A,2026-12-08
 Odisha,Koraput,Koraput APMC,Bhindi(Ladies Finger),Other,Grade B,2026-12-08,2500.0,3500.0,3000.0
 Odisha,Koraput,Koraput(Semilguda) APMC,Bhindi(Ladies Finger),Other,Grade A,2026-12-08,2500.0,3500.0,3000.0
 Odisha,Sonepur,Pandkital APMC,Bhindi(Ladies Finger),Other,Local,2026-12-08,3500.0,3600.0,3600.0
+Odisha,Sambalpur,Rairakhol APMC,Bhindi(Ladies Finger),Bhindi,Local,2026-12-08,4300.0,4800.0,4500.0
 Odisha,Rayagada,Rayagada(Muniguda) APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-08,4200.0,6300.0,5300.0
 Odisha,Bolangir,Tusura APMC,Bhindi(Ladies Finger),Other,Local,2026-12-08,2600.0,3000.0,2800.0
 Odisha,Keonjhar,Anandapur APMC,Bitter gourd,Bitter Gourd,Local,2026-12-08,4600.0,4600.0,4600.0
@@ -7312,6 +7364,7 @@ Odisha,Koraput,Koraput APMC,Bitter gourd,Other,Grade B,2026-12-08,3000.0,4000.0,
 Odisha,Koraput,Koraput(Semilguda) APMC,Bitter gourd,Other,Grade B,2026-12-08,2500.0,3500.0,3000.0
 Odisha,Rayagada,Rayagada(Muniguda) APMC,Bitter gourd,Bitter Gourd,FAQ,2026-12-08,7200.0,8300.0,7900.0
 Odisha,Nayagarh,Sarankul APMC,Bitter gourd,Bitter Gourd,Grade Range-2,2026-12-08,3800.0,4200.0,4000.0
+Odisha,Mayurbhanja,Saraskana APMC,Bitter gourd,Bitter Gourd,Medium,2026-12-08,4000.0,6000.0,4400.0
 Odisha,Angul,Talcher APMC,Bitter gourd,Bitter Gourd,Grade C,2026-12-08,4000.0,4800.0,4500.0
 Odisha,Bolangir,Tusura APMC,Bitter gourd,Other,Local,2026-12-08,2600.0,3000.0,2800.0
 Odisha,Bargarh,Attabira APMC,Bottle gourd,Bottle Gourd,Local,2026-12-08,1850.0,2150.0,2000.0
@@ -7320,6 +7373,7 @@ Odisha,Kalahandi,Bhawanipatna APMC,Bottle gourd,Other,Local,2026-12-08,2900.0,29
 Odisha,Sundergarh,Bonai APMC,Bottle gourd,Other,FAQ,2026-12-08,1965.0,2280.0,2145.0
 Odisha,Bargarh,Godbhaga APMC,Bottle gourd,Other,Local,2026-12-08,1850.0,2150.0,2000.0
 Odisha,Khurda,Jatni APMC,Bottle gourd,Bottle Gourd,Grade B,2026-12-08,2200.0,2200.0,2200.0
+Odisha,Nowarangpur,Nawarangpur APMC,Bottle gourd,Bottle Gourd,Grade B,2026-12-08,2000.0,2000.0,2000.0
 Odisha,Keonjhar,Anandapur APMC,Brinjal,Other,Local,2026-12-08,3500.0,3500.0,3500.0
 Odisha,Angul,Angul(Atthamallick) APMC,Brinjal,Brinjal,Grade B,2026-12-08,3000.0,5000.0,4000.0
 Odisha,Bargarh,Attabira APMC,Brinjal,Other,Local,2026-12-08,2150.0,2450.0,2300.0
@@ -7364,6 +7418,7 @@ Odisha,Sambalpur,Rairakhol APMC,Brinjal,Brinjal,Grade C,2026-12-08,2500.0,3000.0
 Odisha,Cuttack,Rairangpur APMC,Brinjal,Brinjal,Medium,2026-12-08,5500.0,5500.0,5500.0
 Odisha,Rayagada,Rayagada APMC,Brinjal,Brinjal,Local,2026-12-08,3900.0,4000.0,4000.0
 Odisha,Nayagarh,Sarankul APMC,Brinjal,Round,Grade Range-2,2026-12-08,3800.0,4200.0,4000.0
+Odisha,Mayurbhanja,Saraskana APMC,Brinjal,Brinjal,Medium,2026-12-08,3500.0,5000.0,3700.0
 Odisha,Sundergarh,Sargipali APMC,Brinjal,Brinjal,FAQ,2026-12-08,2100.0,2500.0,2300.0
 Odisha,Bargarh,Sohela APMC,Brinjal,Brinjal,Local,2026-12-08,1800.0,2200.0,2000.0
 Odisha,Angul,Talcher APMC,Brinjal,Other,Grade C,2026-12-08,3000.0,3800.0,3500.0
@@ -7375,7 +7430,9 @@ Odisha,Balasore,Balasore APMC,Cabbage,Cabbage,Grade B,2026-12-08,1200.0,1200.0,1
 Odisha,Cuttack,Banki APMC,Cabbage,Cabbage,Medium,2026-12-08,1500.0,2000.0,1500.0
 Odisha,Balasore,Barikpur APMC,Cabbage,Other,Grade B,2026-12-08,1200.0,1200.0,1200.0
 Odisha,Mayurbhanja,Baripada APMC,Cabbage,Cabbage,Medium,2026-12-08,1000.0,1500.0,1200.0
+Odisha,Mayurbhanja,Betnoti APMC,Cabbage,Cabbage,FAQ,2026-12-08,1000.0,1400.0,1200.0
 Odisha,Bolangir,Bolangir APMC,Cabbage,Other,Local,2026-12-08,3000.0,3400.0,3200.0
+Odisha,Boudh,Boudh APMC,Cabbage,Other,Local,2026-12-08,3000.0,4000.0,3500.0
 Odisha,Deogarh,Deogarh APMC,Cabbage,Cabbage,Grade A,2026-12-08,3600.0,4000.0,3800.0
 Odisha,Dhenkanal,Dhenkanal APMC,Cabbage,Cabbage,Grade B,2026-12-08,2800.0,3100.0,3000.0
 Odisha,Sonepur,Dungurapalli APMC,Cabbage,Cabbage,Local,2026-12-08,3000.0,3500.0,3200.0
@@ -7419,6 +7476,7 @@ Odisha,Nuapada,Khariar APMC,Carrot,Carrot,Grade A,2026-12-08,6000.0,6000.0,6000.
 Odisha,Nuapada,Khariar Road APMC,Carrot,Other,Grade A,2026-12-08,6000.0,6000.0,6000.0
 Odisha,Cuttack,Rairangpur APMC,Carrot,Carrot,Medium,2026-12-08,4000.0,4000.0,4000.0
 Odisha,Rayagada,Rayagada APMC,Carrot,Other,Local,2026-12-08,4900.0,5000.0,5000.0
+Odisha,Sundergarh,Sargipali APMC,Carrot,Other,FAQ,2026-12-08,3000.0,3500.0,3200.0
 Odisha,Bargarh,Attabira APMC,Cauliflower,Other,Local,2026-12-08,2050.0,2350.0,2200.0
 Odisha,Balasore,Balasore APMC,Cauliflower,Cauliflower,Grade B,2026-12-08,1400.0,1400.0,1400.0
 Odisha,Khurda,Balugaon APMC,Cauliflower,Local,Grade A,2026-12-08,3800.0,3800.0,3800.0
@@ -7429,6 +7487,7 @@ Odisha,Mayurbhanja,Betnoti APMC,Cauliflower,Cauliflower,FAQ,2026-12-08,1000.0,14
 Odisha,Ganjam,Bhanjanagar APMC,Cauliflower,Cauliflower,Large,2026-12-08,3200.0,3400.0,3300.0
 Odisha,Bolangir,Bolangir APMC,Cauliflower,Other,Local,2026-12-08,3000.0,3400.0,3200.0
 Odisha,Bolangir,Bolangir(Patnagarh) APMC,Cauliflower,Other,Local,2026-12-08,2600.0,2600.0,2600.0
+Odisha,Boudh,Boudh APMC,Cauliflower,Other,Local,2026-12-08,3500.0,4500.0,4000.0
 Odisha,Deogarh,Deogarh APMC,Cauliflower,Other,Grade A,2026-12-08,2600.0,3000.0,2800.0
 Odisha,Dhenkanal,Dhenkanal APMC,Cauliflower,Cauliflower,Grade B,2026-12-08,3700.0,4200.0,4000.0
 Odisha,Sonepur,Dungurapalli APMC,Cauliflower,Other,Local,2026-12-08,3000.0,3500.0,3200.0
@@ -7475,6 +7534,7 @@ Odisha,Balasore,Balasore APMC,Cucumbar(Kheera),Cucumbar,Grade B,2026-12-08,2800.
 Odisha,Cuttack,Banki APMC,Cucumbar(Kheera),Other,Medium,2026-12-08,3000.0,3500.0,3000.0
 Odisha,Bolangir,Bolangir APMC,Cucumbar(Kheera),Other,Local,2026-12-08,2200.0,2600.0,2400.0
 Odisha,Sundergarh,Bonai APMC,Cucumbar(Kheera),Other,Local,2026-12-08,3125.0,3465.0,3320.0
+Odisha,Boudh,Boudh APMC,Cucumbar(Kheera),Other,Local,2026-12-08,5500.0,6500.0,6000.0
 Odisha,Deogarh,Deogarh APMC,Cucumbar(Kheera),Other,Grade A,2026-12-08,4000.0,4400.0,4200.0
 Odisha,Dhenkanal,Dhenkanal APMC,Cucumbar(Kheera),Cucumbar,Grade B,2026-12-08,4800.0,5200.0,5000.0
 Odisha,Dhenkanal,Hindol APMC,Cucumbar(Kheera),Cucumbar,Grade B,2026-12-08,4500.0,5000.0,4800.0
@@ -7490,6 +7550,7 @@ Odisha,Koraput,Koraput(Semilguda) APMC,Cucumbar(Kheera),Cucumbar,Grade B,2026-12
 Odisha,Nowarangpur,Nabarangpur(Umerkote) APMC,Cucumbar(Kheera),Cucumbar,Grade B,2026-12-08,2800.0,2800.0,2800.0
 Odisha,Mayurbhanja,Narasinghpur APMC,Cucumbar(Kheera),Cucumbar,Local,2026-12-08,4000.0,6000.0,5000.0
 Odisha,Rayagada,Rayagada(Muniguda) APMC,Cucumbar(Kheera),Cucumbar,FAQ,2026-12-08,3300.0,4500.0,3900.0
+Odisha,Mayurbhanja,Udala APMC,Cucumbar(Kheera),Cucumbar,FAQ,2026-12-08,2500.0,3500.0,3000.0
 Odisha,Rayagada,Gunpur APMC,Drumstick,Drumstick,FAQ,2026-12-08,8200.0,9500.0,9000.0
 Odisha,Dhenkanal,Hindol APMC,Drumstick,Drumstick,Grade B,2026-12-08,7500.0,8000.0,7800.0
 Odisha,Nuapada,Khariar APMC,Drumstick,Other,Grade A,2026-12-08,8000.0,8000.0,8000.0
@@ -7513,10 +7574,12 @@ Odisha,Nuapada,Khariar APMC,Leafy Vegetable,Leafy Vegetables,Grade A,2026-12-08,
 Odisha,Ganjam,Digapahandi APMC,Little gourd(Kundru),Little gourd (Kundru),FAQ,2026-12-08,2500.0,2700.0,2600.0
 Odisha,Khurda,Jatni APMC,Little gourd(Kundru),Little gourd (Kundru),Grade B,2026-12-08,1500.0,1500.0,1500.0
 Odisha,Mayurbhanja,Karanjia APMC,Little gourd(Kundru),Little gourd (Kundru),Local,2026-12-08,2500.0,2700.0,2600.0
+Odisha,Nowarangpur,Nawarangpur APMC,Maize,Hybrid/Local,Local,2026-12-08,2400.0,3205.0,2400.0
 Odisha,Gajapati,Parlakhemundi APMC,Mousambi(Sweet Lime),Mousambi,Grade Range-1,2026-12-08,3000.0,3200.0,3100.0
 Odisha,Khurda,Balugaon APMC,Onion,Other,Grade A,2026-12-08,3600.0,3600.0,3600.0
 Odisha,Sonepur,Birmaharajpur APMC,Onion,Onion,Local,2026-12-08,4300.0,4800.0,4500.0
 Odisha,Bolangir,Bolangir APMC,Onion,Other,Medium,2026-12-08,4000.0,5000.0,4500.0
+Odisha,Boudh,Boudh APMC,Onion,Other,Local,2026-12-08,5000.0,6000.0,5500.0
 Odisha,Bhadrak,Chandabali APMC,Onion,Other,Grade Range-2,2026-12-08,4200.0,4400.0,4300.0
 Odisha,Sonepur,Dungurapalli APMC,Onion,Other,Local,2026-12-08,4000.0,4500.0,4200.0
 Odisha,Dhenkanal,Hindol APMC,Onion,Other,Grade B,2026-12-08,4700.0,5000.0,4800.0
@@ -7537,6 +7600,7 @@ Odisha,Deogarh,Deogarh APMC,Papaya(Raw),Other,Grade A,2026-12-08,1400.0,1800.0,1
 Odisha,Ganjam,Digapahandi APMC,Papaya(Raw),Other,FAQ,2026-12-08,900.0,1100.0,1000.0
 Odisha,Balasore,Balasore APMC,Pointed gourd(Parval),Pointed gourd (Parval),Grade B,2026-12-08,4800.0,4800.0,4800.0
 Odisha,Khurda,Balugaon APMC,Pointed gourd(Parval),Other,Grade A,2026-12-08,4000.0,4000.0,4000.0
+Odisha,Balasore,Barikpur APMC,Pointed gourd(Parval),Other,Grade B,2026-12-08,4800.0,4800.0,4800.0
 Odisha,Mayurbhanja,Betnoti APMC,Pointed gourd(Parval),Other,FAQ,2026-12-08,2800.0,3200.0,3000.0
 Odisha,Bolangir,Bolangir APMC,Pointed gourd(Parval),Other,Local,2026-12-08,2400.0,2800.0,2600.0
 Odisha,Dhenkanal,Dhenkanal APMC,Pointed gourd(Parval),Other,Grade B,2026-12-08,6800.0,7200.0,7000.0
@@ -7555,9 +7619,11 @@ Odisha,Dhenkanal,Hindol APMC,Potato,Potato,Grade B,2026-12-08,1500.0,1700.0,1600
 Odisha,Dhenkanal,Kamakhyanagar APMC,Potato,Potato,Grade A,2026-12-08,4000.0,4000.0,4000.0
 Odisha,Nuapada,Khariar Road APMC,Potato,Other,Grade A,2026-12-08,2000.0,2000.0,2000.0
 Odisha,Sonepur,Pandkital APMC,Potato,Other,Local,2026-12-08,1890.0,1950.0,1920.0
+Odisha,Sambalpur,Rairakhol APMC,Potato,Potato,Grade B,2026-12-08,1200.0,1500.0,1300.0
 Odisha,Sundergarh,Sargipali APMC,Potato,Other,FAQ,2026-12-08,1500.0,1800.0,1600.0
 Odisha,Angul,Talcher APMC,Potato,Other,Grade C,2026-12-08,850.0,1200.0,1000.0
 Odisha,Bolangir,Tusura APMC,Potato,Other,Medium,2026-12-08,1600.0,2000.0,1800.0
+Odisha,Mayurbhanja,Udala APMC,Potato,Potato,FAQ,2026-12-08,900.0,1100.0,1000.0
 Odisha,Keonjhar,Anandapur APMC,Pumpkin,Pumpkin,Local,2026-12-08,1360.0,1360.0,1360.0
 Odisha,Bargarh,Attabira APMC,Pumpkin,Other,Local,2026-12-08,950.0,1150.0,1050.0
 Odisha,Balasore,Balasore APMC,Pumpkin,Pumpkin,Grade B,2026-12-08,1500.0,1500.0,1500.0
@@ -7586,6 +7652,7 @@ Odisha,Nuapada,Khariar Road APMC,Pumpkin,Pumpkin,Grade A,2026-12-08,2000.0,2000.
 Odisha,Koraput,Koraput APMC,Pumpkin,Pumpkin,Grade A,2026-12-08,800.0,1200.0,1000.0
 Odisha,Koraput,Koraput(Semilguda) APMC,Pumpkin,Pumpkin,Grade B,2026-12-08,800.0,1200.0,1000.0
 Odisha,Mayurbhanja,Narasinghpur APMC,Pumpkin,Pumpkin,Local,2026-12-08,2000.0,3000.0,2500.0
+Odisha,Nowarangpur,Nawarangpur APMC,Pumpkin,Pumpkin,Grade B,2026-12-08,1600.0,1600.0,1600.0
 Odisha,Balasore,Nilagiri APMC,Pumpkin,Other,Local,2026-12-08,2350.0,2400.0,2400.0
 Odisha,Puri,Nimapara APMC,Pumpkin,Other,Grade A,2026-12-08,2000.0,2000.0,2000.0
 Odisha,Bargarh,Padampur APMC,Pumpkin,Pumpkin,Local,2026-12-08,800.0,1000.0,900.0
@@ -7662,6 +7729,7 @@ Odisha,Koraput,Koraput APMC,Tomato,Local,Grade A,2026-12-08,2500.0,3500.0,3000.0
 Odisha,Koraput,Koraput(Semilguda) APMC,Tomato,Local,Grade B,2026-12-08,2500.0,3000.0,2800.0
 Odisha,Kalahandi,Mukhiguda APMC,Tomato,Tomato,Grade B,2026-12-08,2300.0,3500.0,2900.0
 Odisha,Mayurbhanja,Narasinghpur APMC,Tomato,Tomato,Local,2026-12-08,3000.0,4000.0,3500.0
+Odisha,Nowarangpur,Nawarangpur APMC,Tomato,Tomato,Grade B,2026-12-08,2100.0,2700.0,2100.0
 Odisha,Balasore,Nilagiri APMC,Tomato,Other,Local,2026-12-08,4250.0,4300.0,4300.0
 Odisha,Bargarh,Padampur APMC,Tomato,Tomato,Medium,2026-12-08,1500.0,1900.0,1700.0
 Odisha,Angul,Pallahara APMC,Tomato,Other,FAQ,2026-12-08,1800.0,2200.0,2000.0
@@ -7794,10 +7862,12 @@ Punjab,Ferozpur,Zira APMC,Capsicum,Other,Local,2026-12-08,2600.0,2600.0,2600.0
 Punjab,Jalandhar,Adampur APMC,Carrot,Carrot,FAQ,2026-12-08,1200.0,1500.0,1500.0
 Punjab,Sangrur,Ahmedgarh APMC,Carrot,Other,Medium,2026-12-08,1000.0,1200.0,1200.0
 Punjab,Gurdaspur,Batala APMC,Carrot,Other,Grade C,2026-12-08,2800.0,3200.0,3000.0
+Punjab,Jalandhar,Bhogpur APMC,Carrot,Carrot,Local,2026-12-08,1400.0,1400.0,1400.0
 Punjab,Amritsar,Chogawan APMC,Carrot,Carrot,Grade A,2026-12-08,1430.0,1430.0,1430.0
 Punjab,Hoshiarpur,Dasuya APMC,Carrot,Carrot,FAQ,2026-12-08,1500.0,1500.0,1500.0
 Punjab,Mohali,Dera Bassi APMC,Carrot,Other,Local,2026-12-08,3000.0,3000.0,3000.0
 Punjab,Gurdaspur,Dinanagar APMC,Carrot,Other,Medium,2026-12-08,1800.0,2000.0,1900.0
+Punjab,Ludhiana,Doraha APMC,Carrot,Carrot,Local,2026-12-08,1800.0,2200.0,2000.0
 Punjab,Gurdaspur,F.G.Churian APMC,Carrot,Carrot,Grade A,2026-12-08,1200.0,1200.0,1200.0
 Punjab,Hoshiarpur,Garh Shankar APMC,Carrot,Carrot,FAQ,2026-12-08,2700.0,2700.0,2700.0
 Punjab,Hoshiarpur,GarhShankar (Kotfatuhi) APMC,Carrot,Carrot,FAQ,2026-12-08,2800.0,2800.0,2800.0
@@ -7831,6 +7901,7 @@ Punjab,Mohali,Dera Bassi APMC,Cauliflower,Other,Local,2026-12-08,1500.0,1500.0,1
 Punjab,Gurdaspur,Dhariwal APMC,Cauliflower,Cauliflower,Grade A,2026-12-08,3400.0,3400.0,3400.0
 Punjab,Sangrur,Dhuri APMC,Cauliflower,Other,Medium,2026-12-08,700.0,1000.0,800.0
 Punjab,Gurdaspur,Dinanagar APMC,Cauliflower,Cauliflower,Medium,2026-12-08,900.0,1000.0,950.0
+Punjab,Ludhiana,Doraha APMC,Cauliflower,Local,Local,2026-12-08,800.0,1200.0,1000.0
 Punjab,Gurdaspur,F.G.Churian APMC,Cauliflower,Cauliflower,Grade A,2026-12-08,1000.0,1000.0,1000.0
 Punjab,Hoshiarpur,Garh Shankar APMC,Cauliflower,Cauliflower,FAQ,2026-12-08,1000.0,1000.0,1000.0
 Punjab,Hoshiarpur,GarhShankar (Kotfatuhi) APMC,Cauliflower,Other,FAQ,2026-12-08,1200.0,1200.0,1200.0
@@ -7919,6 +7990,7 @@ Punjab,Hoshiarpur,Tanda Urmur APMC,Garlic,Garlic,Grade Range-1,2026-12-08,15000.
 Punjab,Hoshiarpur,Garh Shankar APMC,Ginger(Dry),Vegitable-fresh,FAQ,2026-12-08,4800.0,4800.0,4800.0
 Punjab,Jalandhar,Adampur APMC,Ginger(Green),Green Ginger,FAQ,2026-12-08,5500.0,6000.0,6000.0
 Punjab,Hoshiarpur,Dasuya APMC,Ginger(Green),Other,FAQ,2026-12-08,7000.0,7000.0,7000.0
+Punjab,Ludhiana,Doraha APMC,Ginger(Green),Green Ginger,Local,2026-12-08,5000.0,7000.0,6000.0
 Punjab,Gurdaspur,Gurdaspur APMC,Ginger(Green),Other,Grade A,2026-12-08,5250.0,5250.0,5250.0
 Punjab,Fazilka,Jalalabad APMC,Ginger(Green),Other,Medium,2026-12-08,5500.0,5600.0,5500.0
 Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Ginger(Green),Green Ginger,FAQ,2026-12-08,2500.0,4600.0,3500.0
@@ -7933,6 +8005,7 @@ Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Grapes,Other,Medium,2026-12-08,3
 Punjab,Sangrur,Lehra Gaga APMC,Grapes,Other,Grade A,2026-12-08,12000.0,12000.0,12000.0
 Punjab,Patiala,Nabha APMC,Grapes,Other,Grade B,2026-12-08,11000.0,11000.0,11000.0
 Punjab,Jalandhar,Adampur APMC,Green Chilli,Green Chilly,FAQ,2026-12-08,2500.0,3000.0,3000.0
+Punjab,Jalandhar,Bhogpur APMC,Green Chilli,Green Chilly,Local,2026-12-08,3000.0,3000.0,3000.0
 Punjab,Kapurthala,Bhulath (Nadala) APMC,Green Chilli,Green Chilly,Local,2026-12-08,1800.0,1850.0,1850.0
 Punjab,Kapurthala,Bhulath APMC,Green Chilli,Green Chilly,Local,2026-12-08,2500.0,2550.0,2550.0
 Punjab,Hoshiarpur,Dasuya APMC,Green Chilli,Other,FAQ,2026-12-08,2600.0,2600.0,2600.0
@@ -8153,6 +8226,7 @@ Punjab,Patiala,Patiala APMC,Pumpkin,Other,Grade A,2026-12-08,1000.0,1200.0,1100.
 Punjab,Hoshiarpur,Tanda Urmur APMC,Pumpkin,Pumpkin,Grade A,2026-12-08,2000.0,2500.0,2200.0
 Punjab,Jalandhar,Adampur APMC,Raddish,Raddish,FAQ,2026-12-08,800.0,1000.0,1000.0
 Punjab,Sangrur,Ahmedgarh APMC,Raddish,Raddish,Local,2026-12-08,1200.0,1500.0,1500.0
+Punjab,Jalandhar,Bhogpur APMC,Raddish,Raddish,Local,2026-12-08,700.0,700.0,700.0
 Punjab,Kapurthala,Bhulath (Nadala) APMC,Raddish,Other,Local,2026-12-08,1200.0,1250.0,1250.0
 Punjab,Kapurthala,Bhulath APMC,Raddish,Raddish,Local,2026-12-08,1000.0,1050.0,1050.0
 Punjab,Hoshiarpur,Dasuya APMC,Raddish,Raddish,FAQ,2026-12-08,1000.0,1000.0,1000.0
@@ -8171,6 +8245,7 @@ Punjab,Ludhiana,Khanna APMC,Raddish,Raddish,Grade A,2026-12-08,700.0,700.0,700.0
 Punjab,Mohali,Kharar APMC,Raddish,Raddish,Local,2026-12-08,1000.0,2000.0,1500.0
 Punjab,Sangrur,Lehra Gaga APMC,Raddish,Other,Grade A,2026-12-08,800.0,800.0,800.0
 Punjab,Jalandhar,Lohian Khas APMC,Raddish,Other,Local,2026-12-08,600.0,1000.0,800.0
+Punjab,Amritsar,Majitha APMC,Raddish,Raddish,Local,2026-12-08,500.0,500.0,500.0
 Punjab,Jalandhar,Mehatpur APMC,Raddish,Raddish,Local,2026-12-08,700.0,900.0,800.0
 Punjab,Ropar (Rupnagar),Morinda APMC,Raddish,Raddish,Medium,2026-12-08,600.0,800.0,700.0
 Punjab,Hoshiarpur,Mukerian APMC,Raddish,Raddish,Local,2026-12-08,700.0,900.0,800.0
@@ -8204,6 +8279,7 @@ Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Spinach,Spinach,FAQ,2026-12-08,5
 Punjab,Fatehgarh,Khamano APMC,Spinach,Spinach,FAQ,2026-12-08,1500.0,1500.0,1500.0
 Punjab,Mohali,Kharar APMC,Spinach,Other,Local,2026-12-08,1000.0,3000.0,2000.0
 Punjab,Jalandhar,Lohian Khas APMC,Spinach,Other,Local,2026-12-08,600.0,1000.0,800.0
+Punjab,Amritsar,Majitha APMC,Spinach,Spinach,Local,2026-12-08,700.0,700.0,700.0
 Punjab,Jalandhar,Mehatpur APMC,Spinach,Other,Local,2026-12-08,600.0,800.0,700.0
 Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Spinach,Spinach,FAQ,2026-12-08,1500.0,2500.0,2000.0
 Punjab,Patiala,Patiala APMC,Spinach,Other,Grade A,2026-12-08,700.0,900.0,800.0
@@ -8303,6 +8379,7 @@ Rajasthan,Hanumangarh,Goluwala APMC,Barley(Jau),Other,Non-FAQ,2026-12-08,2650.0,
 Rajasthan,Kota,Kota APMC,Barley(Jau),Local,Local,2026-12-08,3255.0,3255.0,3255.0
 Rajasthan,Jaipur,Jaipur (F&V) APMC,Beetroot,Beetroot,FAQ,2026-12-08,1800.0,2000.0,1900.0
 Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Beetroot,Beetroot,Grade B,2026-12-08,2300.0,2700.0,2500.0
+Rajasthan,Baran,Anta APMC,Bengal Gram(Gram)(Whole),Other,Local,2026-12-08,6700.0,6800.0,6750.0
 Rajasthan,Baran,Atru APMC,Bengal Gram(Gram)(Whole),Other,Local,2026-12-08,5580.0,7098.0,6339.0
 Rajasthan,Baran,Baran APMC,Bengal Gram(Gram)(Whole),Other,Local,2026-12-08,6701.0,7112.0,6900.0
 Rajasthan,Jaipur,Bassi APMC,Bengal Gram(Gram)(Whole),999,Local,2026-12-08,6870.0,7290.0,7080.0
@@ -8437,8 +8514,8 @@ Rajasthan,Bikaner,Lunkaransar APMC,Groundnut,Other,Local,2026-12-08,7000.0,9400.
 Rajasthan,Jaisalmer,Mohangarh APMC,Groundnut,Balli/Habbu,Grade Range-1,2026-12-08,7200.0,8200.0,7700.0
 Rajasthan,Jodhpur,Osiyan Mathania APMC,Groundnut,Other,Local,2026-12-08,7000.0,7500.0,7250.0
 Rajasthan,Sikar,Palsana APMC,Groundnut,Balli/Habbu,FAQ,2026-12-08,6500.0,8000.0,7500.0
-Rajasthan,Bikaner,Pugal Road Grain APMC,Groundnut,Other,Local,2026-12-08,6226.0,6226.0,6226.0
 Rajasthan,Bikaner,Pugal Road Grain APMC,Groundnut,Other,FAQ,2026-12-08,4751.0,7701.0,6226.0
+Rajasthan,Bikaner,Pugal Road Grain APMC,Groundnut,Other,Local,2026-12-08,6226.0,6226.0,6226.0
 Rajasthan,Jalore,Raniwara APMC,Groundnut,Other,FAQ,2026-12-08,6500.0,7500.0,7000.0
 Rajasthan,Bikaner,Sridungargarh APMC,Groundnut,Local,Local,2026-12-08,7601.0,7601.0,7601.0
 Rajasthan,Hanumangarh,Bhadara APMC,Guar,Gwar,Grade Range-3,2026-12-08,7700.0,7936.0,7818.0
@@ -8822,6 +8899,7 @@ Tamil Nadu,Virudhunagar,Sivakasi(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2
 Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-08,1800.0,2000.0,1900.0
 Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-08,2500.0,3000.0,2750.0
 Tamil Nadu,Coimbatore,Sulur(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-08,4000.0,5000.0,4500.0
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-08,4500.0,5500.0,5000.0
 Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-08,3000.0,3000.0,3000.0
 Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-08,4000.0,5000.0,4500.0
 Tamil Nadu,Thenkasi,Tenkasi(Uzhavar Sandhai ),Amaranthus,Amaranthus,Local,2026-12-08,1500.0,2000.0,1750.0
@@ -10693,6 +10771,7 @@ Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),Capsicum,Capsicum,Local,2026-12
 Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Capsicum,Capsicum,Local,2026-12-08,5500.0,6000.0,5750.0
 Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Capsicum,Capsicum,Local,2026-12-08,5600.0,6000.0,5800.0
 Tamil Nadu,Coimbatore,Sulur(Uzhavar Sandhai ),Capsicum,Capsicum,Local,2026-12-08,5400.0,6000.0,5700.0
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Capsicum,Capsicum,Local,2026-12-08,7500.0,8000.0,7750.0
 Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),Capsicum,Capsicum,Local,2026-12-08,5000.0,5000.0,5000.0
 Tamil Nadu,Thenkasi,Tenkasi(Uzhavar Sandhai ),Capsicum,Capsicum,Local,2026-12-08,7000.0,7000.0,7000.0
 Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),Capsicum,Capsicum,Local,2026-12-08,6500.0,7000.0,6750.0
@@ -13575,6 +13654,7 @@ Tamil Nadu,Virudhunagar,Sivakasi(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Loc
 Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-08,3800.0,4000.0,3900.0
 Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-08,5000.0,6000.0,5500.0
 Tamil Nadu,Coimbatore,Sulur(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-08,5400.0,6000.0,5700.0
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-08,5500.0,6000.0,5750.0
 Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-08,4000.0,5000.0,4500.0
 Tamil Nadu,Thenkasi,Tenkasi(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-08,6000.0,6000.0,6000.0
 Tamil Nadu,Erode,Thalavadi(Uzhavar Sandhai ),Mint(Pudina),Mint(Pudina),Local,2026-12-08,4400.0,4800.0,4600.0
@@ -14032,6 +14112,7 @@ Tamil Nadu,Ranipet,Ammoor RM,Paddy(Common),Other,Local,2026-12-08,1958.0,3717.0,
 Tamil Nadu,Thiruvannamalai,Arani RM,Paddy(Common),Other,Local,2026-12-08,3052.0,3323.0,3187.5
 Tamil Nadu,Villupuram,Avalurpet RM,Paddy(Common),Other,Local,2026-12-08,2512.0,3492.0,3002.0
 Tamil Nadu,Thiruvannamalai,Chetpet RM,Paddy(Common),ADT 37,Local,2026-12-08,2879.0,3009.0,2944.0
+Tamil Nadu,Thiruvannamalai,Polur RM,Paddy(Common),ADT 37,Local,2026-12-08,2471.0,2959.0,2715.0
 Tamil Nadu,Thiruppur,Udumalpettai RM,Paddy(Common),Other,Local,2026-12-08,1800.0,2000.0,1900.0
 Tamil Nadu,Kallakurichi,Ulundurpet RM,Paddy(Common),B P T,Local,2026-12-08,2501.0,3988.0,3244.5
 Tamil Nadu,Thiruvannamalai,Vandavasi RM,Paddy(Common),Ponni,Local,2026-12-08,3292.0,3292.0,3292.0
@@ -14338,6 +14419,7 @@ Tamil Nadu,Virudhunagar,Sivakasi(Uzhavar Sandhai ),Potato,Red Nanital,Local,2026
 Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Potato,Other,Local,2026-12-08,6000.0,6800.0,6400.0
 Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Potato,Red Nanital,Local,2026-12-08,3000.0,3500.0,3250.0
 Tamil Nadu,Coimbatore,Sulur(Uzhavar Sandhai ),Potato,Red Nanital,Local,2026-12-08,5000.0,6500.0,5750.0
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Potato,Other,Local,2026-12-08,6400.0,6800.0,6600.0
 Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),Potato,Other,Local,2026-12-08,2800.0,3000.0,2900.0
 Tamil Nadu,Erode,Thalavadi(Uzhavar Sandhai ),Potato,Red Nanital,Local,2026-12-08,3400.0,3800.0,3600.0
 Tamil Nadu,Virudhunagar,Thalavaipuram(Uzhavar Sandhai ),Potato,Red Nanital,Local,2026-12-08,3000.0,3500.0,3250.0
@@ -14845,6 +14927,7 @@ Tamil Nadu,Virudhunagar,Sivakasi(Uzhavar Sandhai ),Ridgeguard(Tori),Ridgeguard(T
 Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Ridgeguard(Tori),Ridgeguard(Tori),Local,2026-12-08,4000.0,4400.0,4200.0
 Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Ridgeguard(Tori),Ridgeguard(Tori),Local,2026-12-08,3500.0,4000.0,3750.0
 Tamil Nadu,Coimbatore,Sulur(Uzhavar Sandhai ),Ridgeguard(Tori),Ridgeguard(Tori),Local,2026-12-08,4000.0,4800.0,4400.0
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Ridgeguard(Tori),Ridgeguard(Tori),Local,2026-12-08,5000.0,5500.0,5250.0
 Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Ridgeguard(Tori),Ridgeguard(Tori),Local,2026-12-08,4000.0,4800.0,4400.0
 Tamil Nadu,Thenkasi,Tenkasi(Uzhavar Sandhai ),Ridgeguard(Tori),Ridgeguard(Tori),Local,2026-12-08,5000.0,5000.0,5000.0
 Tamil Nadu,Erode,Thalavadi(Uzhavar Sandhai ),Ridgeguard(Tori),Ridgeguard(Tori),Local,2026-12-08,3500.0,4000.0,3750.0
@@ -15040,6 +15123,7 @@ Tamil Nadu,Virudhunagar,Sivakasi(Uzhavar Sandhai ),Snakeguard,Snakeguard,Local,2
 Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Snakeguard,Snakeguard,Local,2026-12-08,3000.0,3400.0,3200.0
 Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Snakeguard,Snakeguard,Local,2026-12-08,3000.0,3500.0,3250.0
 Tamil Nadu,Coimbatore,Sulur(Uzhavar Sandhai ),Snakeguard,Snakeguard,Local,2026-12-08,2600.0,3000.0,2800.0
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Snakeguard,Snakeguard,Local,2026-12-08,3400.0,3800.0,3600.0
 Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),Snakeguard,Snakeguard,Local,2026-12-08,4000.0,4000.0,4000.0
 Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Snakeguard,Snakeguard,Local,2026-12-08,2500.0,3000.0,2750.0
 Tamil Nadu,Thenkasi,Tenkasi(Uzhavar Sandhai ),Snakeguard,Snakeguard,Local,2026-12-08,3000.0,3000.0,3000.0
@@ -15645,6 +15729,7 @@ Tamil Nadu,Virudhunagar,Sivakasi(Uzhavar Sandhai ),Tomato,Deshi,Local,2026-12-08
 Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Tomato,Local,Local,2026-12-08,1800.0,2000.0,1900.0
 Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Tomato,Deshi,Local,2026-12-08,2500.0,3000.0,2750.0
 Tamil Nadu,Coimbatore,Sulur(Uzhavar Sandhai ),Tomato,Deshi,Local,2026-12-08,2400.0,2800.0,2600.0
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Tomato,Local,Local,2026-12-08,2400.0,2800.0,2600.0
 Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),Tomato,Other,Local,2026-12-08,2800.0,3000.0,2900.0
 Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Tomato,Deshi,Local,2026-12-08,1800.0,2200.0,2000.0
 Tamil Nadu,Thenkasi,Tenkasi(Uzhavar Sandhai ),Tomato,Local,Local,2026-12-08,2000.0,2000.0,2000.0
@@ -15882,6 +15967,7 @@ Telangana,Hanumakonda,"Excise Colony,RBZ",Brinjal,Other,Grade A,2026-12-08,5200.
 Telangana,Medchal Malkajgiri,"Kukatpally,RBZ",Brinjal,Brinjal,Local,2026-12-08,3500.0,3500.0,3500.0
 Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Brinjal,Arkasheela Mattigulla,Local,2026-12-08,4000.0,4000.0,4000.0
 Telangana,Nalgonda,Miryalaguda APMC,Brinjal,Other,Grade A,2026-12-08,5000.0,5000.0,5000.0
+Telangana,Nalgonda,Miryalguda(Rythu Bazar),Brinjal,Arkasheela Mattigulla,Grade A,2026-12-08,5000.0,5000.0,5000.0
 Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Brinjal,Brinjal,Grade A,2026-12-08,3500.0,3500.0,3500.0
 Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Brinjal,Brinjal,Grade A,2026-12-08,3500.0,3500.0,3500.0
 Telangana,Ranga Reddy,"Saroornagar,RBZ",Brinjal,Other,Medium,2026-12-08,3500.0,3500.0,3500.0
@@ -15905,6 +15991,7 @@ Telangana,Siddipet,Siddipet(Rythu Bazar),Capsicum,Capsicum,Grade A,2026-12-08,35
 Telangana,Hyderabad,"Alwal,RBZ",Carrot,Carrot,FAQ,2026-12-08,2100.0,2100.0,2100.0
 Telangana,Hanumakonda,"Excise Colony,RBZ",Carrot,Other,Grade A,2026-12-08,5000.0,5000.0,5000.0
 Telangana,Medchal Malkajgiri,"Kukatpally,RBZ",Carrot,Carrot,Local,2026-12-08,2100.0,2100.0,2100.0
+Telangana,Nalgonda,Miryalguda(Rythu Bazar),Carrot,Carrot,Grade A,2026-12-08,5000.0,5000.0,5000.0
 Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Carrot,Carrot,Grade A,2026-12-08,2100.0,2100.0,2100.0
 Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Carrot,Carrot,Grade A,2026-12-08,2100.0,2100.0,2100.0
 Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,Other,Medium,2026-12-08,2100.0,2100.0,2100.0
@@ -16089,6 +16176,7 @@ Telangana,Ranga Reddy,Chevella APMC,Tomato,Local,Local,2026-12-08,1000.0,1000.0,
 Telangana,Hanumakonda,"Excise Colony,RBZ",Tomato,Other,Grade A,2026-12-08,2000.0,2000.0,2000.0
 Telangana,Medchal Malkajgiri,"Kukatpally,RBZ",Tomato,Deshi,Local,2026-12-08,1900.0,1900.0,1900.0
 Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,Deshi,Local,2026-12-08,3000.0,3000.0,3000.0
+Telangana,Nalgonda,Miryalguda(Rythu Bazar),Tomato,Deshi,Grade A,2026-12-08,2500.0,2500.0,2500.0
 Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,Deshi,FAQ,2026-12-08,3000.0,3000.0,3000.0
 Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Tomato,Deshi,Grade A,2026-12-08,1900.0,1900.0,1900.0
 Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Tomato,Tomato,Local,2026-12-08,1900.0,1900.0,1900.0
@@ -16174,6 +16262,7 @@ Tripura,North Tripura,Kanchanpur,Green Chilli,Green Chilly,FAQ,2026-12-08,15000.
 Tripura,Dhalai,Masli,Green Chilli,Green Chilly,Local,2026-12-08,15000.0,17000.0,16000.0
 Tripura,West District,Mohanpur APMC,Green Chilli,Green Chilly,Local,2026-12-08,12700.0,12900.0,12800.0
 Tripura,Unokoti,Panichowki,Green Chilli,Green Chilly,Medium,2026-12-08,7600.0,7600.0,7600.0
+Tripura,Gomati,Silachhari APMC,Green Chilli,Green Chilly,FAQ,2026-12-08,10000.0,12000.0,11000.0
 Tripura,West District,Kamalghat,Indian Beans(Seam),Indian Beans (Seam),Local,2026-12-08,6000.0,6200.0,6100.0
 Tripura,West District,Mohanpur APMC,Indian Beans(Seam),Indian Beans (Seam),Local,2026-12-08,6300.0,6500.0,6400.0
 Tripura,North Tripura,Kanchanpur,Masur Dal,Masur Dal,FAQ,2026-12-08,10000.0,10500.0,10250.0
@@ -16739,6 +16828,7 @@ West Bengal,Nadia,Karimpur APMC,Brinjal,Other,Grade A,2026-12-08,5000.0,5500.0,5
 West Bengal,Purba Bardhaman,Katwa APMC,Brinjal,Brinjal,FAQ,2026-12-08,5800.0,6200.0,6000.0
 West Bengal,Bankura,Khatra APMC,Brinjal,Round/Long,FAQ,2026-12-08,4000.0,4800.0,4500.0
 West Bengal,Murshidabad,Lalbagh APMC,Brinjal,Brinjal,FAQ,2026-12-08,4400.0,4550.0,4500.0
+West Bengal,Coochbehar,Mathabhanga APMC,Brinjal,Brinjal,FAQ,2026-12-08,3800.0,4200.0,4000.0
 West Bengal,Coochbehar,Mekhliganj APMC,Brinjal,Brinjal,FAQ,2026-12-08,3800.0,4200.0,4000.0
 West Bengal,Purba Bardhaman,Memari APMC,Brinjal,Brinjal,FAQ,2026-12-08,6000.0,6500.0,6200.0
 West Bengal,Howrah,Nimdhighi Market,Brinjal,Other,FAQ,2026-12-08,5000.0,6000.0,5500.0
@@ -16762,6 +16852,7 @@ West Bengal,Dakshin Dinajpur,Balurghat APMC,Carrot,Carrot,FAQ,2026-12-08,3600.0,
 West Bengal,Dakshin Dinajpur,Gangarampur(Dakshin Dinajpur) APMC,Carrot,Other,FAQ,2026-12-08,3500.0,4000.0,3800.0
 West Bengal,Medinipur(W),Ghatal APMC,Carrot,Carrot,FAQ,2026-12-08,5400.0,5600.0,5500.0
 West Bengal,Jhargram,Jhargram APMC,Carrot,Other,FAQ,2026-12-08,5500.0,6000.0,5600.0
+West Bengal,Howrah,Nimdhighi Market,Carrot,Carrot,FAQ,2026-12-08,6000.0,7000.0,6500.0
 West Bengal,Uttar Dinajpur,Raiganj APMC,Carrot,Carrot,FAQ,2026-12-08,3800.0,4200.0,4000.0
 West Bengal,Howrah,Ramkrishanpur(Howrah),Carrot,Carrot,FAQ,2026-12-08,6000.0,7000.0,6500.0
 West Bengal,Kolkata,Sealdah Koley Market APMC,Carrot,Other,FAQ,2026-12-08,5000.0,6000.0,5000.0
@@ -16807,6 +16898,7 @@ West Bengal,Nadia,Karimpur APMC,Green Chilli,Green Chilly,Grade A,2026-12-08,420
 West Bengal,Purba Bardhaman,Katwa APMC,Green Chilli,Green Chilly,FAQ,2026-12-08,3500.0,3800.0,3600.0
 West Bengal,Murshidabad,Lalbagh APMC,Green Chilli,Green Chilly,FAQ,2026-12-08,3450.0,3550.0,3500.0
 West Bengal,Purba Bardhaman,Memari APMC,Green Chilli,Green Chilly,FAQ,2026-12-08,3500.0,3800.0,3600.0
+West Bengal,Howrah,Nimdhighi Market,Green Chilli,Other,FAQ,2026-12-08,4500.0,5500.0,5000.0
 West Bengal,Howrah,Ramkrishanpur(Howrah),Green Chilli,Green Chilly,FAQ,2026-12-08,4500.0,6000.0,5000.0
 West Bengal,Kolkata,Sealdah Koley Market APMC,Green Chilli,Other,FAQ,2026-12-08,3500.0,5000.0,4000.0
 West Bengal,Howrah,Ramkrishanpur(Howrah),Green Gram Dal(Moong Dal),Green Gram Dal,FAQ,2026-12-08,12300.0,12700.0,12500.0
@@ -16907,6 +16999,7 @@ West Bengal,Dakshin Dinajpur,Balurghat APMC,Raddish,Other,FAQ,2026-12-08,900.0,1
 West Bengal,Dakshin Dinajpur,Gangarampur(Dakshin Dinajpur) APMC,Raddish,Other,FAQ,2026-12-08,800.0,1200.0,1000.0
 West Bengal,Jalpaiguri,Jalpaiguri Sadar APMC,Raddish,Other,FAQ,2026-12-08,1100.0,1300.0,1200.0
 West Bengal,Puruliya,Balarampur APMC,Rice,Other,FAQ,2026-12-08,3800.0,4000.0,3900.0
+West Bengal,Sounth 24 Parganas,Baruipur(Canning) APMC,Rice,Common,FAQ,2026-12-08,3500.0,3600.0,3550.0
 West Bengal,Sounth 24 Parganas,Baruipur(Canning) APMC,Rice,Fine,FAQ,2026-12-08,5300.0,5500.0,5400.0
 West Bengal,Coochbehar,Baxirhat APMC,Rice,Other,FAQ,2026-12-08,3800.0,4000.0,3900.0
 West Bengal,Murshidabad,Beldanga APMC,Rice,Other,FAQ,2026-12-08,4000.0,4100.0,4050.0
@@ -16935,6 +17028,7 @@ West Bengal,Hooghly,Champadanga APMC,Rice(Fine/Superfine/Grade A),Fine,FAQ,2026-
 West Bengal,Medinipur(E),Egra/contai APMC,Rice(Fine/Superfine/Grade A),Fine,FAQ,2026-12-08,4200.0,4400.0,4300.0
 West Bengal,Nadia,Karimpur APMC,Rice(Fine/Superfine/Grade A),Fine,Grade Range-1,2026-12-08,5200.0,5400.0,5300.0
 West Bengal,Bankura,Khatra APMC,Rice(Fine/Superfine/Grade A),Common,FAQ,2026-12-08,3500.0,3650.0,3550.0
+West Bengal,Howrah,Nimdhighi Market,Rice(Fine/Superfine/Grade A),Sona Mansoori Non Basmati,Grade Range-1,2026-12-08,3400.0,3600.0,3500.0
 West Bengal,Hooghly,Pandua APMC,Rice(Fine/Superfine/Grade A),Fine,FAQ,2026-12-08,5100.0,5450.0,5300.0
 West Bengal,Howrah,Ramkrishanpur(Howrah),Rice(Fine/Superfine/Grade A),Sona Mansoori Non Basmati,FAQ,2026-12-08,3400.0,3600.0,3500.0
 West Bengal,Nadia,Bethuadahari APMC,Ridgeguard(Tori),Other,Grade A,2026-12-08,4400.0,4600.0,4500.0

@@ -73,6 +73,15 @@ def daily_summary(df: pd.DataFrame) -> pd.DataFrame:
     return out.sort_index()
 
 
+def mandi_prices_on(df: pd.DataFrame, day: pd.Timestamp) -> pd.Series:
+    """Each mandi's typical price on `day` (one value per mandi)."""
+    rows = df[df[schema.DATE] == pd.Timestamp(day)]
+    if rows.empty:
+        return pd.Series(dtype=float)
+    keys = [schema.STATE, schema.DISTRICT, schema.MARKET]
+    return rows.groupby(keys, observed=True)[schema.MODAL_PRICE].median().dropna()
+
+
 def percent_change(new: float | None, old: float | None) -> float | None:
     """Percent move from `old` to `new`; None when it cannot be computed."""
     if new is None or old is None or pd.isna(new) or pd.isna(old) or old == 0:

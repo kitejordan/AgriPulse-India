@@ -13,13 +13,14 @@ from agripulse.analytics import (
     build_snapshot,
     compare_crops,
     daily_summary,
+    mandi_prices_on,
     percent_change,
     regional_ranking,
     seasonal_pattern,
 )
 from agripulse.filters import ALL, Selection, apply_place_and_period
 from agripulse.ui import charts, components, copy, export, palette
-from agripulse.ui.units import Unit, percent, rupees, scale
+from agripulse.ui.units import Unit, long_date, percent, rupees, scale
 
 FRIENDLY_COLUMNS = {
     schema.DATE: "Date",
@@ -68,17 +69,19 @@ def render_history(ctx: ViewContext) -> None:
         have = "only one day of prices" if days == 1 else f"{days} days of prices"
         st.markdown(
             components.empty_state(
-                "Not enough days to draw a line yet.",
+                "The price line needs at least two days.",
                 f"We have {have} so far, and the line appears from the second day. "
-                "Pick a longer period above if you chose a short one. "
-                "The other tabs already show today's prices.",
+                "Pick a longer period above if you chose a short one.",
             ),
             unsafe_allow_html=True,
         )
-        return
+    else:
+        st.plotly_chart(
+            charts.trend_chart(summary, ctx.unit), width="stretch", config={"displayModeBar": False}
+        )
+        st.caption("To compare districts or mandis, open the Compare places tab.")
 
-    st.plotly_chart(charts.trend_chart(summary, ctx.unit), width="stretch", config={"displayModeBar": False})
-    st.caption("To compare districts or mandis, open the Compare places tab.")
+    _render_spread(ctx)
 
     st.markdown(
         components.section(
@@ -92,7 +95,8 @@ def render_history(ctx: ViewContext) -> None:
         st.markdown(
             components.empty_state(
                 "Seasonal patterns need about a year of prices.",
-                f"We have {have} days so far. This chart fills in automatically as the archive grows.",
+                f"We have {have} {'day' if have == 1 else 'days'} so far. "
+                "This chart fills in automatically as the archive grows.",
             ),
             unsafe_allow_html=True,
         )
@@ -239,6 +243,27 @@ def render_compare_places(ctx: ViewContext) -> None:
         st.caption(f"{row.Place} last reported {sel.crop} on {row.last_report:%d %b %Y}.")
 
 
+def _render_spread(ctx: ViewContext) -> None:
+    """Today's prices side by side: how far apart mandis are."""
+    day = ctx.snapshot.as_of
+    prices = mandi_prices_on(ctx.scope, pd.Timestamp(day))
+    if len(prices) < 5:
+        return
+    st.markdown(
+        components.section(
+            f"How prices differ between mandis on {long_date(day)}",
+            "Each bar counts the mandis whose price falls in that range. "
+            "The dotted line marks the typical price.",
+        ),
+        unsafe_allow_html=True,
+    )
+    st.plotly_chart(charts.spread_chart(prices, ctx.unit), width="stretch", config={"displayModeBar": False})
+    if hidden := charts.spread_hidden(prices):
+        st.caption(
+            f"{hidden} mandis with far higher or lower prices are not drawn, to keep the chart readable."
+        )
+
+
 # ----------------------------------------------------------------------- board
 def render_board(ctx: ViewContext, movers: pd.DataFrame) -> str | None:
     """Every crop at a glance. Returns a crop name if the person tapped a row."""
@@ -294,11 +319,12 @@ def render_board(ctx: ViewContext, movers: pd.DataFrame) -> str | None:
         selection_mode="single-row",
         key=f"board_{st.session_state.get('board_epoch', 0)}",
         column_config={
-            price_label: st.column_config.NumberColumn(format=price_format),
-            "Change this week": st.column_config.NumberColumn(format="%+.1f%%"),
+            "Crop": st.column_config.TextColumn(width=150),
+            price_label: st.column_config.NumberColumn(format=price_format, width="small"),
+            "Change this week": st.column_config.NumberColumn(format="%+.1f%%", width="small"),
             "Last 30 days": st.column_config.LineChartColumn(width="medium"),
             "Mandis": st.column_config.NumberColumn(
-                help="How many mandis reported this crop on its latest day"
+                width="small", help="How many mandis reported this crop on its latest day"
             ),
         },
     )

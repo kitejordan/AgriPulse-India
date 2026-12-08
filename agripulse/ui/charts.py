@@ -8,6 +8,7 @@ assigned in a fixed order, and a legend whenever two or more series appear.
 from __future__ import annotations
 
 import calendar
+import math
 
 import pandas as pd
 import plotly.graph_objects as go
@@ -22,7 +23,7 @@ FONT = "Public Sans, system-ui, -apple-system, 'Segoe UI', sans-serif"
 def _base_layout(fig: go.Figure, height: int, unit: Unit | None = None) -> go.Figure:
     fig.update_layout(
         height=height,
-        margin={"l": 8, "r": 8, "t": 12, "b": 8},
+        margin={"l": 16, "r": 16, "t": 18, "b": 12},
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
         font={"family": FONT, "color": palette.TEXT, "size": 13},
@@ -52,6 +53,18 @@ def _base_layout(fig: go.Figure, height: int, unit: Unit | None = None) -> go.Fi
         tickformat=unit.axis_format if unit else None,
     )
     return fig
+
+
+def _date_axis(fig: go.Figure, first: pd.Timestamp, last: pd.Timestamp) -> None:
+    """Level, non-repeating date labels, and a range that ends at the data with air for the end label."""
+    span = max((last - first).days, 1)
+    fig.update_xaxes(range=[first, last + pd.Timedelta(days=max(span // 40, 1))], tickangle=0)
+    fig.update_layout(margin={"b": 46})  # room for two-line month and year labels
+    if span <= 75:
+        fig.update_xaxes(tickformat="%d %b", nticks=6)
+    else:
+        step = max(1, math.ceil(span / 30.4 / 5))  # about five labels, one per N months
+        fig.update_xaxes(dtick=f"M{step}", tickformat="%b<br>%Y")
 
 
 def _hover(values: pd.Series, unit: Unit) -> list[str]:
@@ -139,6 +152,7 @@ def trend_chart(
     _base_layout(fig, 400, unit)
     fig.update_layout(hovermode="x unified")
     fig.update_layout(margin={"r": 70})
+    _date_axis(fig, x[0], x[-1])
     return fig
 
 
@@ -192,6 +206,7 @@ def compare_chart(indexed: pd.DataFrame, slots: dict[str, int]) -> go.Figure:
     _base_layout(fig, 420)
     fig.update_layout(hovermode="x unified")
     fig.update_layout(margin={"r": 110})
+    _date_axis(fig, indexed.index[0], indexed.index[-1])
     fig.update_yaxes(
         title={"text": "Price (start of period = 100)", "font": {"size": 12, "color": palette.MUTED}}
     )
@@ -232,6 +247,9 @@ def places_chart(daily: pd.DataFrame, baseline: pd.Series, unit: Unit, slots: di
         )
     _base_layout(fig, 420, unit)
     fig.update_layout(hovermode="x unified")
+    longest = max((daily[c].dropna().index for c in daily.columns), key=len, default=baseline.index)
+    if len(longest) > 1:
+        _date_axis(fig, longest[0], longest[-1])
     return fig
 
 
@@ -267,6 +285,61 @@ def places_bars(
     _base_layout(fig, max(70 + 40 * len(names), 220))
     fig.update_xaxes(showgrid=False, showticklabels=False, linecolor="rgba(0,0,0,0)")
     fig.update_yaxes(showgrid=False, tickfont={"color": palette.TEXT, "size": 13})
+    return fig
+
+
+def _spread_range(values: pd.Series) -> tuple[float, float, int]:
+    """Axis range for the spread chart and how many prices fall outside it.
+
+    With plenty of mandis, prices far beyond the middle half are left off the axis, so one
+    mis-keyed price cannot squash everyone else into a single bar.
+    """
+    low, high = float(values.min()), float(values.max())
+    if len(values) < 20:
+        return low, high, 0
+    q1, q3 = (float(v) for v in values.quantile([0.25, 0.75]))
+    reach = 3 * (q3 - q1)
+    if reach <= 0:
+        return low, high, 0
+    kept = values[(values >= q1 - reach) & (values <= q3 + reach)]
+    outside = len(values) - len(kept)
+    if not outside:
+        return low, high, 0
+    return float(kept.min()), float(kept.max()), outside
+
+
+def spread_hidden(prices: pd.Series) -> int:
+    """How many mandi prices `spread_chart` leaves off its axis."""
+    return _spread_range(prices.dropna())[2]
+
+
+def spread_chart(prices: pd.Series, unit: Unit, bins: int = 22) -> go.Figure:
+    """How many mandis sit at each price level on one day, with the typical price marked."""
+    quintal = prices.dropna().astype(float)
+    low, high, _ = _spread_range(quintal)
+    values = quintal.map(lambda v: scale(v, unit))
+    low, high = scale(low, unit), scale(high, unit)
+    size = (high - low) / bins or 1.0
+    fig = go.Figure(
+        go.Histogram(
+            x=values,
+            xbins={"start": low, "end": high + size * 1e-6, "size": size},
+            marker={"color": palette.SERIES[0], "line": {"width": 1.5, "color": "white"}},
+            hovertemplate="%{x}<br><b>%{y} mandis</b><extra></extra>",
+        )
+    )
+    fig.add_vline(
+        x=float(values.median()),
+        line={"color": palette.INK, "width": 1.5, "dash": "dot"},
+        annotation={"text": f"Typical {rupees(float(quintal.median()), unit)}", "font": {"size": 12}},
+        annotation_position="top",
+    )
+    _base_layout(fig, 300, unit)
+    fig.update_layout(bargap=0.04, margin={"t": 34, "b": 30})
+    fig.update_xaxes(tickprefix="₹", tickformat=unit.axis_format, range=[low - size, high + size])
+    fig.update_yaxes(
+        tickprefix="", tickformat="d", automargin=True, title={"text": "Mandis", "font": {"size": 12}}
+    )
     return fig
 
 

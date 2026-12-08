@@ -228,9 +228,11 @@ def main() -> None:
         st.markdown(components.empty_state(headline, advice), unsafe_allow_html=True)
         st.stop()
 
-    swing = classify_swing(daily_summary(scope))
+    summary = daily_summary(scope)
+    swing = classify_swing(summary)
+    history = [float(v) for v in summary["median"].dropna().tail(90)]
     st.markdown(
-        components.hero(snapshot, selection, unit, copy.insight_lines(snapshot, swing, unit)),
+        components.hero(snapshot, selection, unit, copy.insight_lines(snapshot, swing, unit), history),
         unsafe_allow_html=True,
     )
     st.markdown(components.ledger(snapshot, unit), unsafe_allow_html=True)
@@ -282,6 +284,8 @@ def main() -> None:
         tabs.render_compare(ctx)
     with t_data:
         tabs.render_data(ctx)
+
+    st.markdown(components.footer(long_date(last), data.is_demo), unsafe_allow_html=True)
 
     if tapped and tapped != selection.crop:
         st.session_state["pending_crop"] = tapped

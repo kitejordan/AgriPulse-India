@@ -105,6 +105,7 @@ tests/                      unit tests plus end-to-end runs of the real app
 Design choices worth knowing:
 
 - **One CSV per day, not one big CSV.** `data/prices/2026/2026-12-08.csv`. The feed adds on the order of a megabyte or more each day, so a single file would pass GitHub's 100 MB limit within months. Daily files never conflict, keep git history small, and let the dashboard read only what it needs. They are still plain CSV: open any of them in Excel.
+- **Places.** Pick a state, then a district, then a mandi. Every place in the archive is listed, even one with no prices for the chosen crop; the page then says what that place does report and where the crop is reported. The Compare places tab draws up to 5 states, districts or mandis against the all-India price. Lines appear from the second day of data.
 - **Safe to re-run.** Merging the same data twice changes nothing. A rerun on the same day updates that day's file, keyed on state, district, market, crop, variety, grade and date.
 - **The "price" is the middle value.** National figures use the median across mandis, so one mistyped price cannot swing the number.
 - **Plain language first.** The top of the page says what the price is, whether it is rising, how jumpy it is, and where it is cheapest, before any chart.

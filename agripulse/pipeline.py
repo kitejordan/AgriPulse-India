@@ -27,6 +27,7 @@ class SyncReport:
     dropped_bad_date: int
     dropped_bad_price: int
     dropped_duplicates: int
+    conflicting_duplicates: int
     partitions_touched: int
     rows_added: int
     latest_date: date | None
@@ -35,7 +36,7 @@ class SyncReport:
         return (
             f"received={self.received} kept={self.kept} "
             f"dropped(date={self.dropped_bad_date}, price={self.dropped_bad_price}, "
-            f"duplicate={self.dropped_duplicates}) "
+            f"duplicate={self.dropped_duplicates}, conflicting={self.conflicting_duplicates}) "
             f"files_updated={self.partitions_touched} new_rows={self.rows_added} "
             f"latest={self.latest_date}"
         )
@@ -70,7 +71,16 @@ def import_csv(
     `since` and `commodities` keep the archive to a size git can carry.
     """
     wanted = {c.strip().lower() for c in commodities} if commodities else None
-    totals = {"received": 0, "kept": 0, "bad_date": 0, "bad_price": 0, "dupes": 0, "files": 0, "added": 0}
+    totals = {
+        "received": 0,
+        "kept": 0,
+        "bad_date": 0,
+        "bad_price": 0,
+        "dupes": 0,
+        "conflicts": 0,
+        "files": 0,
+        "added": 0,
+    }
 
     for chunk in pd.read_csv(path, chunksize=chunk_rows, dtype=str):
         cleaned = clean_frame(chunk)
@@ -86,6 +96,7 @@ def import_csv(
         totals["bad_date"] += cleaned.dropped_bad_date
         totals["bad_price"] += cleaned.dropped_bad_price
         totals["dupes"] += cleaned.dropped_duplicates
+        totals["conflicts"] += cleaned.conflicting_duplicates
         totals["files"] += write.partitions_touched
         totals["added"] += write.rows_added
         log.info("imported %d rows so far", totals["kept"])
@@ -96,6 +107,7 @@ def import_csv(
         dropped_bad_date=totals["bad_date"],
         dropped_bad_price=totals["bad_price"],
         dropped_duplicates=totals["dupes"],
+        conflicting_duplicates=totals["conflicts"],
         partitions_touched=totals["files"],
         rows_added=totals["added"],
         latest_date=store.latest_date(),
@@ -109,6 +121,7 @@ def _report(cleaned: CleanResult, files: int, added: int, latest: date | None) -
         dropped_bad_date=cleaned.dropped_bad_date,
         dropped_bad_price=cleaned.dropped_bad_price,
         dropped_duplicates=cleaned.dropped_duplicates,
+        conflicting_duplicates=cleaned.conflicting_duplicates,
         partitions_touched=files,
         rows_added=added,
         latest_date=latest,

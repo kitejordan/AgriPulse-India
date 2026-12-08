@@ -61,6 +61,13 @@ def test_duplicates_collapse_keeping_the_last(make_record):
     assert result.frame.iloc[0][schema.MODAL_PRICE] == 2100
 
 
+def test_conflicting_duplicates_are_counted_separately_from_identical_ones(make_record):
+    identical = clean_records([make_record(), make_record()])
+    assert (identical.dropped_duplicates, identical.conflicting_duplicates) == (1, 0)
+    conflicting = clean_records([make_record(modal_price="2000"), make_record(modal_price="2100")])
+    assert (conflicting.dropped_duplicates, conflicting.conflicting_duplicates) == (1, 1)
+
+
 def test_whitespace_is_normalised(make_record):
     frame = clean_records([make_record(market="  Khanna   Mandi ", grade="")]).frame
     assert frame.iloc[0][schema.MARKET] == "Khanna Mandi"

@@ -1,8 +1,10 @@
 from datetime import date
 
+import pandas as pd
 import pytest
 
 from agripulse import filters as F
+from agripulse import schema
 from agripulse.analytics import Extreme, Snapshot, Swing
 from agripulse.ui import copy, palette
 from agripulse.ui.units import Unit, group_indian, long_date, percent, rupees
@@ -26,6 +28,22 @@ def test_selection_filters_crop_place_and_dates(make_prices):
     assert F.crops_by_popularity(frame)[0] == "Wheat"
     assert F.options(frame, "State") == ["Bihar", "Punjab"]
     assert F.trailing_start(date(2026, 12, 8), 7) == date(2026, 12, 2)
+
+
+def test_district_filter_narrows_to_one_district():
+    frame = pd.DataFrame(
+        {
+            schema.STATE: ["MP", "MP", "Bihar"],
+            schema.DISTRICT: ["Rewa", "Satna", "Rewa"],
+            schema.MARKET: ["A", "B", "C"],
+            schema.COMMODITY: ["Wheat"] * 3,
+            schema.VARIETY: ["V"] * 3,
+            schema.DATE: pd.Timestamp("2026-12-08"),
+            schema.MODAL_PRICE: [1.0, 2.0, 3.0],
+        }
+    )
+    assert len(F.apply_selection(frame, F.Selection("Wheat", district="Rewa"))) == 2
+    assert len(F.apply_selection(frame, F.Selection("Wheat", state="MP", district="Rewa"))) == 1
 
 
 def test_place_and_period_leaves_crops_alone(make_prices):
@@ -80,6 +98,9 @@ def test_headline_and_location_wording():
     )
     assert "in Punjab" in copy.headline(snap, F.Selection("Wheat", state="Punjab"), Unit.QUINTAL)
     assert "at Khanna mandi" in copy.headline(snap, F.Selection("Wheat", market="Khanna"), Unit.KG)
+    assert "in Rewa district" in copy.headline(
+        snap, F.Selection("Garlic", state="Madhya Pradesh", district="Rewa"), Unit.QUINTAL
+    )
 
 
 def test_takeaways_read_naturally():

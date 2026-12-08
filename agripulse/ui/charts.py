@@ -147,7 +147,7 @@ def ranking_chart(table: pd.DataFrame, label_column: str, unit: Unit, top: int, 
     shown = table.tail(top) if costliest else table.head(top)
     shown = shown.sort_values("price", ascending=True)
     labels = shown[label_column].astype(str)
-    if label_column == schema.MARKET:
+    if label_column in (schema.MARKET, schema.DISTRICT):
         labels = labels + ", " + shown[schema.STATE].astype(str)
     fig = go.Figure(
         go.Bar(
@@ -195,6 +195,78 @@ def compare_chart(indexed: pd.DataFrame, slots: dict[str, int]) -> go.Figure:
     fig.update_yaxes(
         title={"text": "Price (start of period = 100)", "font": {"size": 12, "color": palette.MUTED}}
     )
+    return fig
+
+
+def places_chart(daily: pd.DataFrame, baseline: pd.Series, unit: Unit, slots: dict[str, int]) -> go.Figure:
+    """Typical price per day for several places, with the all-India price as a grey reference."""
+    fig = go.Figure()
+    if not baseline.empty:
+        fig.add_trace(
+            go.Scatter(
+                x=baseline.index,
+                y=baseline.map(lambda v: scale(v, unit)),
+                mode="lines",
+                name="All India",
+                line={"width": 1.75, "color": palette.MUTED, "dash": "dot"},
+                customdata=_hover(baseline, unit),
+                hovertemplate="%{x|%d %b %Y}<br>All India: <b>%{customdata}</b><extra></extra>",
+            )
+        )
+    for place in daily.columns:
+        values = daily[place].dropna()
+        if values.empty:
+            continue
+        fig.add_trace(
+            go.Scatter(
+                x=values.index,
+                y=values.map(lambda v: scale(v, unit)),
+                mode="lines" if len(values) > 1 else "markers",
+                name=place,
+                connectgaps=True,
+                line={"width": 2.25, "color": palette.SERIES[slots[place]]},
+                marker={"size": 9, "color": palette.SERIES[slots[place]]},
+                customdata=_hover(values, unit),
+                hovertemplate="%{x|%d %b %Y}<br>" + place + ": <b>%{customdata}</b><extra></extra>",
+            )
+        )
+    _base_layout(fig, 420, unit)
+    fig.update_layout(hovermode="x unified")
+    return fig
+
+
+def places_bars(
+    table: pd.DataFrame, baseline_price: float | None, unit: Unit, slots: dict[str, int]
+) -> go.Figure:
+    """Latest price per place as bars, for when there is only one day of history to draw.
+
+    The all-India price is a grey bar of its own, so values never collide with a reference line.
+    """
+    shown = table.sort_values("price", ascending=True)
+    names = list(shown["Place"])
+    prices = [float(v) for v in shown["price"]]
+    colors = [palette.SERIES[slots[p]] for p in names]
+    if baseline_price is not None:
+        names.insert(0, "All India")
+        prices.insert(0, float(baseline_price))
+        colors.insert(0, palette.NEUTRAL_BAR)
+    fig = go.Figure(
+        go.Bar(
+            x=[scale(v, unit) for v in prices],
+            y=names,
+            orientation="h",
+            marker={"color": colors, "cornerradius": 4},
+            width=0.62,
+            text=[rupees(v, unit) for v in prices],
+            textposition="outside",
+            textfont={"color": palette.TEXT, "size": 12},
+            cliponaxis=False,
+            hovertemplate="<b>%{y}</b><br>%{text}<extra></extra>",
+        )
+    )
+    _base_layout(fig, max(70 + 40 * len(names), 220))
+    fig.update_xaxes(showgrid=False, showticklabels=False, linecolor="rgba(0,0,0,0)")
+    fig.update_yaxes(showgrid=False, tickfont={"color": palette.TEXT, "size": 13})
     return fig
 
 

@@ -7,7 +7,7 @@ from dataclasses import dataclass
 import pandas as pd
 import streamlit as st
 
-from agripulse import schema
+from agripulse import places, schema
 from agripulse.analytics import (
     Snapshot,
     build_snapshot,
@@ -17,7 +17,7 @@ from agripulse.analytics import (
     regional_ranking,
     seasonal_pattern,
 )
-from agripulse.filters import Selection, apply_place_and_period
+from agripulse.filters import ALL, Selection, apply_place_and_period
 from agripulse.ui import charts, components, copy, export, palette
 from agripulse.ui.units import Unit, percent, rupees, scale
 
@@ -64,38 +64,21 @@ def render_history(ctx: ViewContext) -> None:
     )
     summary = daily_summary(ctx.view)
     if len(summary) < 2:
+        days = len(summary)
+        have = "only one day of prices" if days == 1 else f"{days} days of prices"
         st.markdown(
             components.empty_state(
                 "Not enough days to draw a line yet.",
-                "Prices are added every day. Pick a longer period above, or check back tomorrow.",
+                f"We have {have} so far, and the line appears from the second day. "
+                "Pick a longer period above if you chose a short one. "
+                "The other tabs already show today's prices.",
             ),
             unsafe_allow_html=True,
         )
         return
 
-    by_reports = ctx.view[schema.MARKET].value_counts()
-    options = [str(m) for m in by_reports.index[by_reports > 0]]
-    chosen = st.multiselect(
-        "Add mandis to compare (up to 5)",
-        options,
-        max_selections=5,
-        key="history_mandis",
-        placeholder="Optional: pick one or more mandis",
-    )
-    slots = _slots("slots_mandi", chosen)
-    # Slot 0 is the national line; mandis use the next colours.
-    mandi_slots = {name: slot + 1 for name, slot in slots.items()}
-    lines = {
-        name: ctx.view[ctx.view[schema.MARKET] == name]
-        .groupby(schema.DATE, observed=True)[schema.MODAL_PRICE]
-        .median()
-        for name in chosen
-    }
-    st.plotly_chart(
-        charts.trend_chart(summary, ctx.unit, lines, mandi_slots),
-        width="stretch",
-        config={"displayModeBar": False},
-    )
+    st.plotly_chart(charts.trend_chart(summary, ctx.unit), width="stretch", config={"displayModeBar": False})
+    st.caption("To compare districts or mandis, open the Compare places tab.")
 
     st.markdown(
         components.section(
@@ -116,6 +99,144 @@ def render_history(ctx: ViewContext) -> None:
         return
     st.caption(copy.seasonal_sentence(list(pattern.itertuples(index=False, name=None)), ctx.selection.crop))
     st.plotly_chart(charts.seasonal_chart(pattern), width="stretch", config={"displayModeBar": False})
+
+
+# --------------------------------------------------------------- compare places
+def _level_note(sel: Selection, level: str) -> str:
+    if level == places.DISTRICT_LEVEL and sel.state != ALL:
+        return f"Showing districts in {sel.state}. Set State to All above to see the whole country."
+    if level == places.MANDI_LEVEL and sel.district != ALL:
+        return f"Showing mandis in {sel.district} district. Set District to All above to widen the list."
+    if level == places.MANDI_LEVEL and sel.state != ALL:
+        return f"Showing mandis in {sel.state}. Set State to All above to see the whole country."
+    return ""
+
+
+def _signed_percent(value: float | None) -> str:
+    """'+2.3%', '-1.0%', or a dash when the change cannot be worked out yet."""
+    return "–" if value is None or pd.isna(value) else f"{value:+.1f}%"
+
+
+def render_compare_places(ctx: ViewContext) -> None:
+    sel = ctx.selection
+    st.markdown(
+        components.section(
+            f"Compare {sel.crop} prices between places",
+            "Pick up to 5 states, districts or mandis. Grey shows the typical price across India.",
+        ),
+        unsafe_allow_html=True,
+    )
+    level = (
+        st.segmented_control("Compare", list(places.LEVELS), default=places.STATE_LEVEL, key="compare_level")
+        or places.STATE_LEVEL
+    )
+
+    crop_rows = ctx.all_data[ctx.all_data[schema.COMMODITY] == sel.crop]
+    if sel.variety != ALL:
+        crop_rows = crop_rows[crop_rows[schema.VARIETY] == sel.variety]
+    pool = places.narrow_pool(crop_rows, sel, level)
+    window = pool
+    if sel.start is not None:
+        window = window[window[schema.DATE] >= pd.Timestamp(sel.start)]
+    if sel.end is not None:
+        window = window[window[schema.DATE] <= pd.Timestamp(sel.end)]
+
+    choices = places.places_by_reports(window, level)
+    if note := _level_note(sel, level):
+        st.caption(note)
+    if not choices:
+        st.markdown(
+            components.empty_state(
+                f"No {level.lower()} has reported {sel.crop} in this period.",
+                "Pick a longer period above, or widen the place.",
+            ),
+            unsafe_allow_html=True,
+        )
+        return
+
+    key = f"compare_places_{level}"
+    stored = [p for p in st.session_state.get(key, []) if p in choices]
+    if key not in st.session_state or (st.session_state[key] and not stored):
+        own = places.own_place_label(sel, level)
+        stored = [own] if own in choices else []
+        stored += [p for p in choices if p not in stored][: 3 - len(stored)]
+    st.session_state[key] = stored
+    chosen = st.multiselect(
+        f"{level}s to compare (up to 5)",
+        choices,
+        max_selections=5,
+        key=key,
+        placeholder=f"Choose one or more {level.lower()}s",
+        help=f"Only places that reported {sel.crop} in the chosen period are listed.",
+    )
+    if not chosen:
+        st.markdown(
+            components.empty_state("Pick at least one place.", "Use the box above to add places."),
+            unsafe_allow_html=True,
+        )
+        return
+
+    daily_all = places.daily_by_place(pool, level, chosen)
+    national_all = places.national_daily(crop_rows)
+    reports = places.place_labels(window, level).value_counts()
+    table = places.comparison_table(daily_all, national_all, reports)
+    if table.empty:
+        return
+    slots = _slots("slots_places", list(table["Place"]))
+
+    first = pd.Timestamp(sel.start) if sel.start is not None else None
+    last = pd.Timestamp(sel.end) if sel.end is not None else None
+    daily = daily_all.loc[first:last]
+    baseline = national_all.loc[first:last]
+    if daily.index.nunique() >= 2:
+        st.plotly_chart(
+            charts.places_chart(daily, baseline, ctx.unit, slots),
+            width="stretch",
+            config={"displayModeBar": False},
+        )
+    else:
+        st.info(
+            "We have one day of prices so far, so here is that day's comparison. "
+            "Lines appear from the second day.",
+            icon=":material/info:",
+        )
+        latest_national = float(baseline.iloc[-1]) if not baseline.empty else None
+        st.plotly_chart(
+            charts.places_bars(table, latest_national, ctx.unit, slots),
+            width="stretch",
+            config={"displayModeBar": False},
+        )
+
+    price_label = f"Price (₹ {ctx.unit.suffix})"
+    shown = pd.DataFrame(
+        {
+            level: table["Place"],
+            price_label: table["price"].map(
+                lambda v: round(scale(v, ctx.unit)) if ctx.unit is Unit.QUINTAL else scale(v, ctx.unit)
+            ),
+            "Against all India": table["vs_india"].map(_signed_percent),
+            "This week": table["change_7d"].map(_signed_percent),
+            "This month": table["change_30d"].map(_signed_percent),
+            "Last report": table["last_report"].map(lambda d: f"{d:%d %b %Y}"),
+            "Reports": table["reports"],
+        }
+    )
+    price_format = "localized" if ctx.unit is Unit.QUINTAL else "%.2f"
+    st.dataframe(
+        shown,
+        hide_index=True,
+        width="stretch",
+        column_config={
+            price_label: st.column_config.NumberColumn(format=price_format),
+            "Against all India": st.column_config.TextColumn(
+                help="How far above (+) or below (-) the all-India price on the same day"
+            ),
+            "Reports": st.column_config.NumberColumn(help="Price reports in the chosen period"),
+        },
+    )
+    stale = table[table["last_report"].map(lambda d: (ctx.last_date.date() - d).days > 7)]
+    for row in stale.itertuples():
+        st.caption(f"{row.Place} last reported {sel.crop} on {row.last_report:%d %b %Y}.")
 
 
 # ----------------------------------------------------------------------- board
@@ -199,7 +320,9 @@ def render_places(ctx: ViewContext) -> None:
     )
     left, right = st.columns(2)
     level = (
-        left.segmented_control("Compare by", ["State", "Mandi"], default="State", key="places_level")
+        left.segmented_control(
+            "Compare by", ["State", "District", "Mandi"], default="State", key="places_level"
+        )
         or "State"
     )
     end = (
@@ -207,7 +330,7 @@ def render_places(ctx: ViewContext) -> None:
         or "Costliest"
     )
 
-    by = schema.STATE if level == "State" else schema.MARKET
+    by = {"State": schema.STATE, "District": schema.DISTRICT, "Mandi": schema.MARKET}[level]
     ranking = regional_ranking(ctx.view, by)
     if ranking.empty:
         st.markdown(
@@ -220,11 +343,7 @@ def render_places(ctx: ViewContext) -> None:
 
     cheapest, costliest = ranking.iloc[0], ranking.iloc[-1]
     gap = percent_change(costliest["price"], cheapest["price"])
-    name = (
-        (lambda row: row[by])
-        if by == schema.STATE
-        else (lambda row: f"{row[schema.MARKET]}, {row[schema.STATE]}")
-    )
+    name = (lambda row: row[by]) if by == schema.STATE else (lambda row: f"{row[by]}, {row[schema.STATE]}")
     st.info(
         f"{name(costliest)} is the costliest at {rupees(costliest['price'], ctx.unit)}. "
         f"{name(cheapest)} is the cheapest at {rupees(cheapest['price'], ctx.unit)}, "
@@ -326,6 +445,7 @@ def render_data(ctx: ViewContext) -> None:
     key = (
         sel.crop,
         sel.state,
+        sel.district,
         sel.market,
         sel.variety,
         str(sel.start),

@@ -6,6 +6,7 @@ import calendar
 
 from agripulse.analytics import Snapshot, Swing, Trend, classify_trend, percent_change
 from agripulse.filters import ALL, Selection
+from agripulse.places import Gap
 from agripulse.ui.units import Unit, long_date, percent, rupees
 
 GLOSSARY: tuple[tuple[str, str], ...] = (
@@ -33,6 +34,8 @@ def location_phrase(selection: Selection) -> str:
     """'across India', 'in Punjab' or 'at Khanna mandi'."""
     if selection.market != ALL:
         return f"at {selection.market} mandi"
+    if selection.district != ALL:
+        return f"in {selection.district} district"
     if selection.state != ALL:
         return f"in {selection.state}"
     return "across India"
@@ -109,3 +112,29 @@ def seasonal_sentence(pattern_rows: list[tuple[int, float]], crop: str) -> str:
     cheap = calendar.month_name[ranked[0][0]]
     dear = calendar.month_name[ranked[-1][0]]
     return f"{crop} is usually dearest in {dear} and cheapest in {cheap}."
+
+
+def join_names(names: list[str]) -> str:
+    """'a', 'a and b', 'a, b and c'."""
+    if len(names) <= 1:
+        return "".join(names)
+    return ", ".join(names[:-1]) + " and " + names[-1]
+
+
+def gap_message(gap: Gap) -> tuple[str, str]:
+    """Headline and advice for a place that has no prices for the chosen crop."""
+    headline = f"{gap.place} has not reported {gap.crop} in our data."
+    advice = []
+    if gap.reports_instead:
+        advice.append(f"It does report {join_names(gap.reports_instead)}.")
+    if gap.nearby:
+        advice.append(f"{gap.crop} is reported in {join_names(gap.nearby)}.")
+    if gap.days_of_data < 60:
+        days = "1 day" if gap.days_of_data == 1 else f"{gap.days_of_data} days"
+        advice.append(
+            f"We have only {days} of data so far. A mandi appears only on the days it trades a crop, "
+            "so this may change as more days are added."
+        )
+    else:
+        advice.append("A mandi appears only on the days it trades a crop.")
+    return headline, " ".join(advice)

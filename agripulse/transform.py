@@ -24,6 +24,7 @@ class CleanResult:
     dropped_bad_date: int = 0
     dropped_bad_price: int = 0
     dropped_duplicates: int = 0
+    conflicting_duplicates: int = 0  # duplicate keys whose copies disagree on price
 
     @property
     def kept(self) -> int:
@@ -71,6 +72,7 @@ def clean_frame(raw: pd.DataFrame) -> CleanResult:
     good_price = df[schema.MODAL_PRICE].notna()
     df = df.loc[good_date & good_price]
 
+    conflicting = _count_conflicting_duplicates(df)
     before = len(df)
     df = df.drop_duplicates(subset=list(schema.KEY_COLUMNS), keep="last")
     df = df.sort_values([schema.DATE, schema.STATE, schema.COMMODITY, schema.MARKET]).reset_index(drop=True)
@@ -81,7 +83,17 @@ def clean_frame(raw: pd.DataFrame) -> CleanResult:
         dropped_bad_date=int((~good_date).sum()),
         dropped_bad_price=int((good_date & ~good_price).sum()),
         dropped_duplicates=before - len(df),
+        conflicting_duplicates=conflicting,
     )
+
+
+def _count_conflicting_duplicates(df: pd.DataFrame) -> int:
+    """How many repeated keys carry different modal prices (information lost by keeping one)."""
+    repeated = df.duplicated(subset=list(schema.KEY_COLUMNS), keep=False)
+    if not repeated.any():
+        return 0
+    distinct = df.loc[repeated].groupby(list(schema.KEY_COLUMNS))[schema.MODAL_PRICE].nunique()
+    return int((distinct > 1).sum())
 
 
 def empty_frame() -> pd.DataFrame:

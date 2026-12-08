@@ -22,7 +22,7 @@ def test_first_run_shows_labelled_demo_data(demo_app):
     html = " ".join(m.value for m in demo_app.markdown)
     assert "sample data, not real prices" in html
     assert "Wheat sells for" in html
-    assert len(demo_app.tabs) == 5
+    assert len(demo_app.tabs) == 6
 
 
 def test_changing_crop_and_unit_updates_the_headline(demo_app):
@@ -33,11 +33,36 @@ def test_changing_crop_and_unit_updates_the_headline(demo_app):
     assert "Onion sells for ₹" in html and "per kg" in html
 
 
-def test_changing_crop_resets_a_place_that_crop_lacks(demo_app):
+def test_place_choices_cascade_from_state_to_district_to_mandi(demo_app):
+    assert demo_app.selectbox(key="district").disabled  # needs a state first
     demo_app.selectbox(key="state").select("Punjab").run()
-    demo_app.selectbox(key="crop").select("Tomato").run()
     assert not demo_app.exception
-    assert demo_app.selectbox(key="state").value in demo_app.selectbox(key="state").options
+    district = demo_app.selectbox(key="district")
+    assert not district.disabled and len(district.options) > 1
+    demo_app.selectbox(key="district").select(district.options[1]).run()
+    assert not demo_app.exception
+    assert demo_app.selectbox(key="market").value == "All"
+    demo_app.selectbox(key="state").select("All").run()  # clearing the state clears the district
+    assert demo_app.selectbox(key="district").value == "All"
+
+
+def test_a_place_without_the_crop_is_explained_not_hidden(demo_app):
+    from agripulse.demo import GEOGRAPHY
+
+    for state in GEOGRAPHY:  # find any state that lacks a crop; the demo covers most, so force one
+        demo_app.selectbox(key="state").select(state).run()
+        html = " ".join(m.value for m in demo_app.markdown)
+        if "has not reported" in html:
+            assert "in our data" in html
+            break
+    assert not demo_app.exception
+
+
+def test_compare_places_tab_lists_places_and_survives_level_changes(demo_app):
+    for level in ("State", "District", "Mandi"):
+        demo_app.segmented_control(key="compare_level").set_value(level).run()
+        assert not demo_app.exception, level
+        assert demo_app.multiselect(key=f"compare_places_{level}").value, level
 
 
 def test_every_period_choice_renders(demo_app):

@@ -148,7 +148,7 @@ def classify_swing(summary: pd.DataFrame, lookback: int = 30) -> tuple[Swing, fl
 
 # ------------------------------------------------------------------- regional
 def regional_ranking(df: pd.DataFrame, by: str, window_days: int = 7, min_reports: int = 2) -> pd.DataFrame:
-    """Typical recent price per State or Market, cheapest first.
+    """Typical recent price per State, District or Market, cheapest first.
 
     Uses the last `window_days` so a mandi that skipped today is still ranked.
     """
@@ -157,7 +157,7 @@ def regional_ranking(df: pd.DataFrame, by: str, window_days: int = 7, min_report
         return pd.DataFrame(columns=columns)
     end = df[schema.DATE].max()
     recent = df[df[schema.DATE] > end - pd.Timedelta(days=window_days)]
-    keys = [by] if by == schema.STATE else [schema.MARKET, schema.STATE]
+    keys = [by] if by == schema.STATE else [by, schema.STATE]
     grouped = recent.groupby(keys, observed=True)[schema.MODAL_PRICE]
     out = pd.DataFrame({"price": grouped.median(), "reports": grouped.count()}).reset_index()
     out = out[out["reports"] >= min_reports].sort_values("price").reset_index(drop=True)

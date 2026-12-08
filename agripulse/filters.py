@@ -18,6 +18,7 @@ class Selection:
 
     crop: str
     state: str = ALL
+    district: str = ALL
     market: str = ALL
     variety: str = ALL
     start: date | None = None
@@ -40,6 +41,8 @@ def apply_place_and_period(
     mask = pd.Series(True, index=df.index)
     if selection.state != ALL:
         mask &= df[schema.STATE] == selection.state
+    if selection.district != ALL:
+        mask &= df[schema.DISTRICT] == selection.district
     if selection.market != ALL:
         mask &= df[schema.MARKET] == selection.market
     if use_variety and selection.variety != ALL:

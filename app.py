@@ -11,7 +11,7 @@ from datetime import date, timedelta
 import pandas as pd
 import streamlit as st
 
-from agripulse import schema
+from agripulse import places, schema
 from agripulse.analytics import (
     build_snapshot,
     classify_swing,
@@ -22,6 +22,7 @@ from agripulse.config import Settings, load_dotenv
 from agripulse.filters import (
     ALL,
     Selection,
+    apply_place_and_period,
     apply_selection,
     crops_by_popularity,
     options,
@@ -57,6 +58,14 @@ def load_movers(fingerprint: tuple[int, int], force_demo: bool, _frame: pd.DataF
     return price_movers(_frame)
 
 
+@st.cache_data(ttl=3600, show_spinner=False)
+def load_directory(fingerprint: tuple[int, int], force_demo: bool, _frame: pd.DataFrame) -> pd.DataFrame:
+    """Every state, district and mandi in the archive, whatever the crop."""
+    del fingerprint, force_demo
+    cols = [schema.STATE, schema.DISTRICT, schema.MARKET]
+    return _frame[cols].drop_duplicates().astype(str).reset_index(drop=True)
+
+
 # --------------------------------------------------------------- controls
 def _keep_valid(key: str, valid: list[str], fallback: str) -> None:
     """Reset a stored choice that no longer exists (for example after changing crop)."""
@@ -64,29 +73,54 @@ def _keep_valid(key: str, valid: list[str], fallback: str) -> None:
         st.session_state[key] = fallback
 
 
-def read_controls(frame: pd.DataFrame, first: date, last: date) -> tuple[Selection, Unit]:
+def read_controls(
+    frame: pd.DataFrame, directory: pd.DataFrame, first: date, last: date
+) -> tuple[Selection, Unit]:
     crops = crops_by_popularity(frame)
     if (pending := st.session_state.pop("pending_crop", None)) in crops:
         st.session_state["crop"] = pending
     _keep_valid("crop", crops, "Wheat" if "Wheat" in crops else crops[0])
 
-    crop_col, state_col, market_col, variety_col = st.columns([2.2, 1.5, 1.5, 1.3])
+    crop_col, state_col, district_col, market_col, variety_col = st.columns([2.0, 1.4, 1.4, 1.5, 1.3])
     crop = crop_col.selectbox("1. Choose a crop", crops, key="crop", help="Type to search the list.")
 
+    # Every place is listed, even one with no prices for this crop, so it can be found
+    # and then explained (see `places.explain_gap`) instead of silently missing.
     crop_rows = frame[frame[schema.COMMODITY] == crop]
-    states = [ALL, *options(crop_rows, schema.STATE)]
+
+    states = [ALL, *options(directory, schema.STATE)]
     _keep_valid("state", states, ALL)
     state = state_col.selectbox(
-        "2. Choose a state", states, key="state", help="Leave on All for the whole country."
+        "2. Choose a state",
+        states,
+        key="state",
+        help="Leave on All for the whole country.",
     )
 
-    place_rows = crop_rows if state == ALL else crop_rows[crop_rows[schema.STATE] == state]
-    markets = [ALL, *options(place_rows, schema.MARKET)]
+    in_state = directory if state == ALL else directory[directory[schema.STATE] == state]
+    districts = [ALL, *options(in_state, schema.DISTRICT)] if state != ALL else [ALL]
+    _keep_valid("district", districts, ALL)
+    district = district_col.selectbox(
+        "3. Choose a district",
+        districts,
+        key="district",
+        disabled=state == ALL,
+        help="Choose a state first. Optional.",
+    )
+
+    in_district = in_state if district == ALL else in_state[in_state[schema.DISTRICT] == district]
+    markets = [ALL, *options(in_district, schema.MARKET)]
     _keep_valid("market", markets, ALL)
     market = market_col.selectbox(
-        "3. Choose a mandi", markets, key="market", help="A mandi is a wholesale market."
+        "4. Choose a mandi",
+        markets,
+        key="market",
+        help="A mandi is a wholesale market. Optional.",
     )
 
+    place_rows = apply_place_and_period(
+        crop_rows, Selection(crop=crop, state=state, district=district, market=market)
+    )
     varieties = [ALL, *options(place_rows, schema.VARIETY)]
     _keep_valid("variety", varieties, ALL)
     variety = variety_col.selectbox(
@@ -97,7 +131,7 @@ def read_controls(frame: pd.DataFrame, first: date, last: date) -> tuple[Selecti
     span = (last - first).days + 1
     period = (
         period_col.segmented_control(
-            "4. Choose a period",
+            "5. Choose a period",
             [*PERIODS, CUSTOM],
             default="3 months" if span > 90 else "All data",
             key="period",
@@ -128,7 +162,10 @@ def read_controls(frame: pd.DataFrame, first: date, last: date) -> tuple[Selecti
     else:
         start = (pd.Timestamp(last) - pd.Timedelta(days=PERIODS[period] - 1)).date()
 
-    return Selection(crop=crop, state=state, market=market, variety=variety, start=start, end=end), unit
+    selection = Selection(
+        crop=crop, state=state, district=district, market=market, variety=variety, start=start, end=end
+    )
+    return selection, unit
 
 
 # ------------------------------------------------------------------- page
@@ -159,25 +196,36 @@ def main() -> None:
     with st.expander("New here? How to use this page"):
         st.markdown(
             "1. **Choose a crop** from the first box. You can type to search.\n"
-            "2. **Narrow it down** to a state or a mandi, and pick how far back to look.\n"
+            "2. **Narrow it down** to a state, a district or a mandi, and pick how far back to look.\n"
             "3. **Read the summary** under the boxes, then open the tabs for charts, "
             "other crops and downloads."
         )
 
-    selection, unit = read_controls(frame, first, last)
+    directory = load_directory(fingerprint, settings.force_demo, frame)
+    selection, unit = read_controls(frame, directory, first, last)
 
     scope = apply_selection(
-        frame, Selection(selection.crop, selection.state, selection.market, selection.variety)
+        frame,
+        Selection(
+            crop=selection.crop,
+            state=selection.state,
+            district=selection.district,
+            market=selection.market,
+            variety=selection.variety,
+        ),
     )
     snapshot = build_snapshot(scope)
     if snapshot is None:
-        st.markdown(
-            components.empty_state(
+        gap = places.explain_gap(frame, selection)
+        headline, advice = (
+            copy.gap_message(gap)
+            if gap
+            else (
                 f"No prices for {selection.crop} {copy.location_phrase(selection)}.",
-                "Set the state and mandi back to All, or choose another crop.",
-            ),
-            unsafe_allow_html=True,
+                "Set the variety back to All, or choose another crop.",
+            )
         )
+        st.markdown(components.empty_state(headline, advice), unsafe_allow_html=True)
         st.stop()
 
     swing = classify_swing(daily_summary(scope))
@@ -201,18 +249,21 @@ def main() -> None:
         is_demo=data.is_demo,
     )
     if view.empty:
+        seen = places.last_report(scope)
+        when = f" It last had prices on {long_date(seen)}." if seen else ""
         st.markdown(
             components.empty_state(
                 "No prices in this period.",
-                "Pick a longer period above. The summary at the top uses all the history we have.",
+                f"Pick a longer period above.{when} The summary at the top uses all the history we have.",
             ),
             unsafe_allow_html=True,
         )
         st.stop()
 
-    t_history, t_board, t_places, t_compare, t_data = st.tabs(
+    t_history, t_where, t_board, t_places, t_compare, t_data = st.tabs(
         [
             ":material/show_chart: Price history",
+            ":material/pin_drop: Compare places",
             ":material/grid_view: All crops today",
             ":material/storefront: Cheapest and costliest places",
             ":material/compare_arrows: Compare crops",
@@ -221,6 +272,8 @@ def main() -> None:
     )
     with t_history:
         tabs.render_history(ctx)
+    with t_where:
+        tabs.render_compare_places(ctx)
     with t_board:
         tapped = tabs.render_board(ctx, load_movers(fingerprint, settings.force_demo, frame))
     with t_places:

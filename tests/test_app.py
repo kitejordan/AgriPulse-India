@@ -22,7 +22,7 @@ def test_first_run_shows_labelled_demo_data(demo_app):
     html = " ".join(m.value for m in demo_app.markdown)
     assert "sample data, not real prices" in html
     assert "Wheat sells for" in html
-    assert len(demo_app.tabs) == 6
+    assert len(demo_app.tabs) == 7
 
 
 def test_changing_crop_and_unit_updates_the_headline(demo_app):
@@ -81,3 +81,29 @@ def test_real_archive_is_used_when_present_and_not_labelled_demo(monkeypatch, tm
     assert "sample data, not real prices" not in " ".join(m.value for m in at.markdown)
     # fewer than 90 days of history -> the period defaults to everything we have
     assert at.segmented_control(key="period").value == "All data"
+
+
+def test_where_it_grows_tab_names_the_leading_state_and_the_chosen_one(demo_app):
+    html = " ".join(m.value for m in demo_app.markdown)
+    assert "Where Wheat is grown" in html
+    assert "India grew" in html and "Uttar Pradesh leads" in html
+    demo_app.selectbox(key="state").select("Punjab").run()
+    assert not demo_app.exception
+    assert any("Punjab ranks" in m.value for m in demo_app.markdown)
+
+
+def test_where_it_grows_explains_produce_the_official_figures_leave_out(demo_app):
+    demo_app.selectbox(key="crop").select("Onion").run()
+    assert not demo_app.exception
+    html = " ".join(m.value for m in demo_app.markdown)
+    assert "Area and production figures for Onion are not in this dataset" in html
+
+
+def test_where_it_grows_measure_and_season_controls_work(demo_app):
+    demo_app.selectbox(key="crop").select("Rice").run()
+    assert "Kharif" in demo_app.segmented_control(key="supply_season").options
+    demo_app.segmented_control(key="supply_season").set_value("Rabi").run()
+    demo_app.segmented_control(key="supply_measure").set_value("Yield per hectare").run()
+    assert not demo_app.exception
+    html = " ".join(m.value for m in demo_app.markdown)
+    assert "highest yield" in html and "Rabi season" in html

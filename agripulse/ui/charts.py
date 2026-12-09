@@ -361,3 +361,99 @@ def seasonal_chart(pattern: pd.DataFrame) -> go.Figure:
     fig.update_yaxes(ticksuffix="%", tickformat="+.0f", zeroline=True, zerolinecolor=palette.LINE)
     fig.update_xaxes(tickfont={"color": palette.TEXT})
     return fig
+
+
+# ------------------------------------------------------------ area and production
+def ranked_bars(
+    names: list[str],
+    values: list[float],
+    labels: list[str],
+    highlight: str | None = None,
+) -> go.Figure:
+    """Horizontal bars, biggest first, with a printed label on each. The chosen place is orange."""
+    colors = [palette.SERIES[1] if name == highlight else palette.SERIES[0] for name in names]
+    fig = go.Figure(
+        go.Bar(
+            x=values,
+            y=names,
+            orientation="h",
+            marker={"color": colors, "cornerradius": 4},
+            width=0.62,
+            text=labels,
+            textposition="outside",
+            textfont={"color": palette.TEXT, "size": 12},
+            cliponaxis=False,
+            hovertemplate="<b>%{y}</b><br>%{text}<extra></extra>",
+        )
+    )
+    _base_layout(fig, max(70 + 40 * len(names), 150))
+    fig.update_layout(margin={"r": 130})  # room for the printed value beyond the longest bar
+    fig.update_xaxes(showgrid=False, showticklabels=False, linecolor="rgba(0,0,0,0)")
+    fig.update_yaxes(showgrid=False, tickfont={"color": palette.TEXT, "size": 13}, autorange="reversed")
+    return fig
+
+
+def _year_label(start: int) -> str:
+    return f"{start}-{(start + 1) % 100:02d}"
+
+
+def years_chart(
+    wide: pd.DataFrame,
+    unit_text: str,
+    slots: dict[str, int],
+    baseline: pd.Series | None = None,
+    baseline_name: str = "All India",
+) -> go.Figure:
+    """One line per state across crop years. `wide` is indexed by first calendar year.
+
+    `baseline` is drawn as a grey dotted reference; use it only when it is on the same scale
+    as the states (yield, not production).
+    """
+    fig = go.Figure()
+    if baseline is not None and not baseline.dropna().empty:
+        base = baseline.dropna()
+        fig.add_trace(
+            go.Scatter(
+                x=base.index,
+                y=base.values,
+                mode="lines",
+                name=baseline_name,
+                line={"width": 1.75, "color": palette.MUTED, "dash": "dot"},
+                customdata=[_year_label(int(y)) for y in base.index],
+                hovertemplate="%{customdata}<br>" + baseline_name + ": <b>%{y:,.0f}</b><extra></extra>",
+            )
+        )
+    for name in wide.columns:
+        values = wide[name].dropna()
+        if values.empty:
+            continue
+        color = palette.SERIES[slots[name]]
+        fig.add_trace(
+            go.Scatter(
+                x=values.index,
+                y=values.values,
+                mode="lines",
+                name=name,
+                line={"width": 2.25, "color": color},
+                customdata=[_year_label(int(y)) for y in values.index],
+                hovertemplate="%{customdata}<br>"
+                + name
+                + ": <b>%{y:,.1f}</b> "
+                + unit_text
+                + "<extra></extra>",
+            )
+        )
+    _base_layout(fig, 400)
+    fig.update_layout(hovermode="x unified", margin={"b": 30})
+    first, last = int(wide.index.min()), int(wide.index.max())
+    ticks = list(range(-(-first // 10) * 10, last + 1, 10))
+    fig.update_xaxes(
+        tickvals=ticks,
+        ticktext=[_year_label(t) for t in ticks],
+        range=[first - 1, last + 1],
+        tickangle=0,
+    )
+    fig.update_yaxes(
+        tickformat=",.0f", title={"text": unit_text, "font": {"color": palette.MUTED, "size": 12}}
+    )
+    return fig

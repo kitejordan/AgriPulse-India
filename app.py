@@ -11,7 +11,7 @@ from datetime import date, timedelta
 import pandas as pd
 import streamlit as st
 
-from agripulse import places, schema
+from agripulse import places, schema, supply
 from agripulse.analytics import (
     build_snapshot,
     classify_swing,
@@ -50,6 +50,13 @@ def load_prices(fingerprint: tuple[int, int], force_demo: bool) -> PriceData:
     load_dotenv()
     settings = Settings.from_env()
     return PriceRepository(settings).load()
+
+
+@st.cache_resource(show_spinner=False)
+def load_supply_data(fingerprint: tuple[int, int]) -> pd.DataFrame:
+    """Area and production by state and year. Changes only when the reference file does."""
+    del fingerprint
+    return supply.load_supply()
 
 
 @st.cache_data(ttl=3600, show_spinner=False)
@@ -262,13 +269,14 @@ def main() -> None:
         )
         st.stop()
 
-    t_history, t_where, t_board, t_places, t_compare, t_data = st.tabs(
+    t_history, t_where, t_board, t_places, t_compare, t_grows, t_data = st.tabs(
         [
             ":material/show_chart: Price history",
             ":material/pin_drop: Compare places",
             ":material/grid_view: All crops today",
             ":material/storefront: Cheapest and costliest places",
             ":material/compare_arrows: Compare crops",
+            ":material/agriculture: Where it grows",
             ":material/download: Table and download",
         ]
     )
@@ -282,6 +290,8 @@ def main() -> None:
         tabs.render_places(ctx)
     with t_compare:
         tabs.render_compare(ctx)
+    with t_grows:
+        tabs.render_supply(ctx, load_supply_data(supply.fingerprint()))
     with t_data:
         tabs.render_data(ctx)
 

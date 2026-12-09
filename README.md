@@ -3,7 +3,7 @@
 Daily wholesale crop prices from Indian mandis, saved as plain CSV files (no database) and shown in a dashboard that anyone can use.
 
 - **Collect:** a scheduled task on your Windows PC fetches the day's prices every night and pushes them to this repo. History builds up forever, free.
-- **Explore:** a Streamlit dashboard with a plain-language summary, price history, cheapest and costliest places, crop comparison, and Excel/CSV download.
+- **Explore:** a Streamlit dashboard with a plain-language summary, price history, cheapest and costliest places, crop comparison, a **Where it grows** tab (official area, production and yield by state since the 1960s), and Excel/CSV download.
 - **Own your data:** every price is a readable CSV in `data/prices/`.
 
 Until the first real update runs, the dashboard shows clearly labelled **sample data** so it is never empty.
@@ -93,9 +93,11 @@ agripulse/
   pipeline.py               daily sync and bulk CSV import
   repository.py             what the dashboard loads (real archive, else labelled sample data)
   analytics.py              pure maths: snapshot, changes, rankings, seasons, comparisons
+  supply.py                 area, production and yield by state and year (the Where it grows tab)
   filters.py                crop / place / period selection
   demo.py                   synthetic sample data
   cli.py                    python -m agripulse check | fetch | import | stats | demo
+data/reference/             upag_apy.csv.gz: official area and production figures, refreshed once or twice a year
 scripts/                    daily_sync.ps1 (fetch + commit + push) and install_task.ps1 (Windows scheduler)
   ui/                       wording, units, charts, styling, tabs, exports
 tests/                      unit tests plus end-to-end runs of the real app
@@ -106,6 +108,7 @@ Design choices worth knowing:
 
 - **One CSV per day, not one big CSV.** `data/prices/2026/2026-12-08.csv`. The feed adds on the order of a megabyte or more each day, so a single file would pass GitHub's 100 MB limit within months. Daily files never conflict, keep git history small, and let the dashboard read only what it needs. They are still plain CSV: open any of them in Excel.
 - **Places.** Pick a state, then a district, then a mandi. Every place in the archive is listed, even one with no prices for the chosen crop; the page then says what that place does report and where the crop is reported. The Compare places tab draws up to 5 states, districts or mandis against the all-India price. Lines appear from the second day of data.
+- **Where it grows.** Official yearly figures (Department of Agriculture and Farmers Welfare, via UPAg) for 31 crops in every state and union territory, split by Kharif, Rabi and Summer, from 1966-67 to the latest final year, plus the first advance estimate for the running season. They live in one small file, `data/reference/upag_apy.csv.gz`, and are **not** a live feed: the numbers only change when the government publishes new estimates, so a refresh at the end of a season or year is enough. Fruit, vegetables and spices are not in this dataset, and the tab says so instead of showing nothing. See `data/reference/README.md` for the file format and how to refresh it.
 - **Safe to re-run.** Merging the same data twice changes nothing. A rerun on the same day updates that day's file, keyed on state, district, market, crop, variety, grade and date.
 - **The "price" is the middle value.** National figures use the median across mandis, so one mistyped price cannot swing the number.
 - **Plain language first.** The top of the page says what the price is, whether it is rising, how jumpy it is, and where it is cheapest, before any chart.

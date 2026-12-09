@@ -165,7 +165,8 @@ def footer(last_updated: str, is_demo: bool) -> str:
         f"""
         <div class="sitefoot">
           <div>{escape(source)} Mandis report their own prices and these can change during the day,
-            so check locally before you buy or sell.</div>
+            so check locally before you buy or sell. Area and production figures come from the
+            Department of Agriculture and Farmers Welfare (UPAg).</div>
           <div>Latest prices: <b>{escape(last_updated)}</b></div>
         </div>
         """
@@ -194,6 +195,37 @@ def ledger(snapshot: Snapshot, unit: Unit) -> str:
         for label, value, note in cells
     )
     return f'<div class="ledger">{body}</div>'
+
+
+def fact_strip(cells: list[tuple[str, str, str]]) -> str:
+    """A ruled strip of (label, value, note) cells; three cells share the width evenly."""
+    body = "".join(
+        f'<div class="cell"><div class="label">{escape(label)}</div>'
+        f'<div class="value">{escape(value)}</div><div class="note">{escape(note)}</div></div>'
+        for label, value, note in cells
+    )
+    extra = " cols-3" if len(cells) == 3 else ""
+    return f'<div class="ledger{extra}">{body}</div>'
+
+
+def lede(text: str) -> str:
+    """A bold sentence that states the answer before the detail."""
+    return f'<div class="lede">{escape(text)}</div>'
+
+
+def bullets(lines: list[str]) -> str:
+    """The same turmeric-dot list the price summary uses."""
+    items = "".join(f"<li>{escape(line)}</li>" for line in lines)
+    return f'<ul class="takeaways">{items}</ul>' if items else ""
+
+
+def signal(text: str) -> str:
+    """A highlighted one-line observation, for example an early estimate."""
+    return f'<div class="signal">{text}</div>'
+
+
+def source_note(text: str) -> str:
+    return f'<p class="source-note">{escape(text)}</p>'
 
 
 def section(title: str, note: str = "") -> str:

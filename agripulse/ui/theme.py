@@ -91,6 +91,19 @@ header[data-testid="stHeader"] {{ background: transparent; }}
   .ledger .cell:nth-child(-n+2) {{ border-bottom: 1px solid var(--line); }}
 }}
 
+.ledger.cols-3 {{ grid-template-columns: repeat(3, minmax(0, 1fr)); }}
+@media (max-width: 800px) {{
+  .ledger.cols-3 {{ grid-template-columns: minmax(0, 1fr); }}
+  .ledger.cols-3 .cell {{ border-right: 0; border-bottom: 1px solid var(--line); }}
+  .ledger.cols-3 .cell:last-child {{ border-bottom: 0; }}
+}}
+.lede {{ font-family: 'Bricolage Grotesque', 'Public Sans', sans-serif; font-weight: 700; color: var(--ink); font-size: 1.45rem;
+  line-height: 1.3; margin: 1.1rem 0 0; letter-spacing: -.01em; }}
+.signal {{ background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--turmeric); border-radius: 10px;
+  padding: .8rem 1rem; margin: .2rem 0 1.1rem; line-height: 1.5; color: var(--text); }}
+.signal b {{ color: var(--ink); }}
+.source-note {{ color: var(--muted); font-size: .85rem; line-height: 1.5; margin: .2rem 0 .8rem; max-width: 80ch; }}
+
 /* ---------- controls ---------- */
 div[data-testid="stSelectbox"] label p, div[data-testid="stMultiSelect"] label p, div[data-testid="stDateInput"] label p,
 div[data-testid="stSegmentedControl"] label p {{ font-weight: 600; color: var(--ink); font-size: .92rem; }}
@@ -131,6 +144,7 @@ button[data-baseweb="tab"][aria-selected="true"] p {{ color: var(--ink); }}
   .hero-line {{ font-size: 1.5rem; }}
   .takeaways li {{ font-size: .98rem; }}
   .section-title {{ font-size: 1.15rem; }}
+  .lede {{ font-size: 1.2rem; }}
   div[data-testid="stButtonGroup"] [role="radiogroup"] {{ flex-wrap: wrap; gap: 6px; }}
   div[data-testid="stButtonGroup"] button {{ border-radius: 8px !important; margin: 0 !important; }}
   div[data-testid="stButtonGroup"] button[aria-checked="false"] {{ border: 1px solid var(--line) !important; }}

@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import calendar
 
+from agripulse import supply
 from agripulse.analytics import Snapshot, Swing, Trend, classify_trend, percent_change
 from agripulse.filters import ALL, Selection
 from agripulse.places import Gap
-from agripulse.ui.units import Unit, long_date, percent, rupees
+from agripulse.ui.units import Unit, group_indian, long_date, percent, rupees
 
 GLOSSARY: tuple[tuple[str, str], ...] = (
     ("Mandi", "A wholesale market where farmers sell their produce to traders."),
@@ -138,3 +139,82 @@ def gap_message(gap: Gap) -> tuple[str, str]:
     else:
         advice.append("A mandi appears only on the days it trades a crop.")
     return headline, " ".join(advice)
+
+
+# ------------------------------------------------------------ area and production
+def amount(value: float, measure: supply.Measure, crop: str, *, with_unit: bool = True) -> str:
+    """'1,501.8 lakh tonnes' or '2,929 kg per hectare', with Indian digit grouping."""
+    decimals = 0 if measure is supply.Measure.YIELD else (2 if abs(value) < 10 else 1)
+    text = group_indian(value, decimals)
+    return f"{text} {supply.unit_label(measure, crop)}" if with_unit else text
+
+
+def million_tonnes(lakh_tonnes: float) -> str:
+    """1,501.8 lakh tonnes -> '150.2 million tonnes', for readers used to that unit."""
+    return f"{lakh_tonnes / 10:,.1f} million tonnes"
+
+
+def season_phrase(season: str, year: str) -> str:
+    """'in 2024-25' or 'in the Rabi season of 2024-25'."""
+    if season == supply.ALL_SEASONS:
+        return f"in {year}"
+    return f"in the {season} season of {year}"
+
+
+def supply_headline(h: supply.Headline) -> str:
+    """The one sentence the Where it grows tab opens with."""
+    when = season_phrase(h.season, h.year)
+    if h.india is None:
+        return f"No official figures for {h.crop} {when}."
+    amt = amount(h.india, h.measure, h.crop)
+    if h.measure is supply.Measure.PRODUCTION:
+        return f"India grew {amt} of {h.crop} {when}."
+    if h.measure is supply.Measure.AREA:
+        return f"{h.crop} was grown on {amt} {when}."
+    return f"Fields in India gave {amt} of {h.crop} on average {when}."
+
+
+def supply_insights(
+    h: supply.Headline, change: float | None = None, asked_state: str | None = None
+) -> list[str]:
+    """Short facts under the headline: who leads, how concentrated it is, how the chosen state does."""
+    lines: list[str] = []
+    if h.top_state is None or h.top_value is None:
+        return lines
+    top_amt = amount(h.top_value, h.measure, h.crop)
+    if h.measure.is_share and h.top_share is not None:
+        lines.append(f"{h.top_state} leads with {top_amt}, {h.top_share:.0f}% of India's total.")
+        if h.top_three_share is not None and h.growers >= 5:
+            lines.append(f"The top three states together grow {h.top_three_share:.0f}% of it.")
+    else:
+        lines.append(f"{h.top_state} has the highest yield, {top_amt}.")
+    if asked_state and not h.state:
+        lines.append(f"{asked_state} has no recorded {h.crop} {season_phrase(h.season, h.year)}.")
+    if h.state:
+        assert h.state_rank is not None and h.state_value is not None
+        place = f"{h.state} ranks {h.state_rank} of {h.growers} states"
+        if h.measure.is_share and h.state_share is not None:
+            lines.append(f"{place}, with {h.state_share:.1f}% of India's {h.crop}.")
+        else:
+            lines.append(f"{place}, at {amount(h.state_value, h.measure, h.crop)}.")
+    if change is not None and abs(change) >= 0.5:
+        word = "up" if change > 0 else "down"
+        lines.append(f"Compared with five years earlier, the all-India figure is {word} {abs(change):.0f}%.")
+    return lines
+
+
+def not_covered_message(commodity: str) -> tuple[str, str]:
+    """For fruit, vegetables and other produce that the official crop statistics leave out."""
+    return (
+        f"Area and production figures for {commodity} are not in this dataset.",
+        "The official crop statistics used here cover grains, pulses, oilseeds and the main cash crops. "
+        "Fruit, vegetables and spices are counted separately, so choose a crop such as Wheat, Rice or "
+        "Cotton to explore this tab.",
+    )
+
+
+def crop_link_note(commodity: str, crop: str) -> str | None:
+    """Explain when the mandi item and the official crop have different names."""
+    if commodity == crop:
+        return None
+    return f"{commodity} is traded at mandis. The figures below are for the crop behind it: {crop}."

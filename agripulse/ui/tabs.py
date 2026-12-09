@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from html import escape
 
 import pandas as pd
 import streamlit as st
 
-from agripulse import places, schema
+from agripulse import places, schema, supply
 from agripulse.analytics import (
     Snapshot,
     build_snapshot,
@@ -449,6 +450,256 @@ def render_compare(ctx: ViewContext) -> None:
                 "This month": st.column_config.NumberColumn(format="%+.1f%%"),
             },
         )
+
+
+# ------------------------------------------------------------ where it grows
+SUPPLY_SOURCE = (
+    "Source: Department of Agriculture and Farmers Welfare, published on UPAg (upag.gov.in). "
+    "A crop year runs from June to May, so 2024-25 means June 2024 to May 2025. "
+    "One lakh is 1,00,000. Recent years can be revised later."
+)
+ALL_SEASONS_LABEL = "All seasons"
+
+
+def _supply_slots(names: list[str], chosen: str | None) -> dict[str, int]:
+    """Palette slots for the lines: the chosen state is orange (as on the bars), the rest follow in order."""
+    free = [i for i in range(len(palette.SERIES)) if i != 1]
+    slots: dict[str, int] = {}
+    for name in names:
+        if name == chosen:
+            slots[name] = 1
+        else:
+            slots[name] = free.pop(0) if free else 1
+    return slots
+
+
+def _supply_controls(data: pd.DataFrame, crop: str) -> tuple[str, str, supply.Measure]:
+    """Year, season and measure pickers. Returns (year, season key, measure)."""
+    years = list(reversed(supply.final_years(data, crop)))
+    if st.session_state.get("supply_year") not in years:
+        st.session_state["supply_year"] = years[0]
+    year_col, measure_col = st.columns([1, 3])
+    year = year_col.selectbox(
+        "Crop year",
+        years,
+        key="supply_year",
+        help="A crop year runs from June to May. 2024-25 means June 2024 to May 2025.",
+    )
+    measure_name = measure_col.segmented_control(
+        "Show",
+        [m.value for m in supply.Measure],
+        default=supply.Measure.PRODUCTION.value,
+        key="supply_measure",
+    )
+    measure = supply.Measure(measure_name or supply.Measure.PRODUCTION.value)
+
+    seasons = supply.seasons_for(data, crop, year)
+    season = supply.ALL_SEASONS
+    if len(seasons) > 1:
+        labels = [ALL_SEASONS_LABEL, *seasons]
+        if st.session_state.get("supply_season") not in labels:
+            st.session_state["supply_season"] = ALL_SEASONS_LABEL
+        picked = st.segmented_control(
+            "Season",
+            labels,
+            key="supply_season",
+            help="Kharif crops are sown with the monsoon; Rabi crops are sown in winter; "
+            "Summer crops are grown in the hot, dry months.",
+        )
+        season = supply.ALL_SEASONS if picked in (None, ALL_SEASONS_LABEL) else picked
+    elif seasons:
+        st.caption(f"{crop} is grown in the {seasons[0]} season.")
+    return year, season, measure
+
+
+def _early_signal(data: pd.DataFrame, crop: str) -> str | None:
+    early = supply.early_estimate(data, crop)
+    if early is None:
+        return None
+    word = "above" if early.change >= 0 else "below"
+    amt = copy.amount(early.value, supply.Measure.PRODUCTION, crop)
+    last = copy.amount(early.previous_value, supply.Measure.PRODUCTION, crop)
+    return (
+        f"<b>Early estimate:</b> the first advance estimate for the {escape(early.season)} season of "
+        f"{escape(early.year)} puts {escape(crop)} at {escape(amt)}, "
+        f"{abs(early.change):.1f}% {word} the {escape(last)} counted for {escape(early.previous_year)}. "
+        "Advance estimates cover only the major states and are revised later."
+    )
+
+
+def _supply_figures(data: pd.DataFrame, crop: str, year: str, season: str) -> str:
+    cells = []
+    for measure, label in (
+        (supply.Measure.PRODUCTION, "Grown in India"),
+        (supply.Measure.AREA, "Land used"),
+        (supply.Measure.YIELD, "Yield per hectare"),
+    ):
+        value = supply.value_for(data, crop, supply.INDIA, year, season, measure)
+        if value is None:
+            cells.append((label, "No data", ""))
+            continue
+        note = ""
+        if measure is supply.Measure.PRODUCTION and crop not in supply.BALE_CROPS:
+            note = copy.million_tonnes(value)
+        change = supply.change_since(data, crop, supply.INDIA, season, measure, year)
+        if change is not None and abs(change) >= 0.05:
+            trend = f"{'up' if change > 0 else 'down'} {abs(change):.0f}% in 5 years"
+            note = f"{note}, {trend}" if note else trend.capitalize()
+        cells.append((label, copy.amount(value, measure, crop), note))
+    return components.fact_strip(cells)
+
+
+def render_supply(ctx: ViewContext, data: pd.DataFrame) -> None:
+    sel = ctx.selection
+    st.markdown(
+        components.section(
+            f"Where {supply.crop_for(sel.crop) or sel.crop} is grown",
+            "Official yearly figures from the Government of India: how much of this crop is grown, "
+            "on how much land, and in which states. They change once a year, not daily.",
+        ),
+        unsafe_allow_html=True,
+    )
+    crop = supply.crop_for(sel.crop)
+    if data.empty:
+        st.markdown(
+            components.empty_state(
+                "Area and production figures are not available right now.",
+                "The reference file is missing from this copy of the project. See the README.",
+            ),
+            unsafe_allow_html=True,
+        )
+        return
+    if crop is None or crop not in set(supply.covered_crops(data)):
+        headline, advice = copy.not_covered_message(sel.crop)
+        st.markdown(components.empty_state(headline, advice), unsafe_allow_html=True)
+        return
+    if note := copy.crop_link_note(sel.crop, crop):
+        st.caption(note)
+
+    year, season, measure = _supply_controls(data, crop)
+    asked = supply.state_for(sel.state) if sel.state != ALL else None
+    table = supply.ranking(data, crop, year, season, measure)
+    if table.empty:
+        st.markdown(
+            components.empty_state(
+                f"No {crop} figures for {copy.season_phrase(season, year)}.",
+                "Try another crop year or season above.",
+            ),
+            unsafe_allow_html=True,
+        )
+        return
+
+    head = supply.headline(data, crop, year, season, measure, asked)
+    change = supply.change_since(data, crop, supply.INDIA, season, measure, year)
+    facts = copy.supply_insights(head, change, asked)
+    intro = components.lede(copy.supply_headline(head)) + components.bullets(facts)
+    st.markdown(intro, unsafe_allow_html=True)
+    st.markdown(_supply_figures(data, crop, year, season), unsafe_allow_html=True)
+    if signal := _early_signal(data, crop):
+        st.markdown(components.signal(signal), unsafe_allow_html=True)
+
+    _render_supply_ranking(table, crop, measure, asked, season, year)
+    _render_supply_trend(data, table, crop, season, measure, year, asked)
+    _render_supply_seasons(data, crop, year, head.state or supply.INDIA)
+    st.markdown(components.source_note(SUPPLY_SOURCE), unsafe_allow_html=True)
+
+
+def _bar_label(row: pd.Series, measure: supply.Measure, crop: str) -> str:
+    text = copy.amount(float(row["value"]), measure, crop, with_unit=False)
+    if measure.is_share and pd.notna(row["share"]):
+        return f"{text}  ·  {row['share']:.1f}%"
+    return text
+
+
+def _render_supply_ranking(
+    table: pd.DataFrame, crop: str, measure: supply.Measure, asked: str | None, season: str, year: str
+) -> None:
+    top = 10
+    shown = table.head(top)
+    if asked and asked in set(table[supply.STATE]) and asked not in set(shown[supply.STATE]):
+        shown = pd.concat([shown, table[table[supply.STATE] == asked]])
+    unit = supply.unit_label(measure, crop)
+    verb = "grow the most" if measure is supply.Measure.PRODUCTION else "use the most land"
+    title = (
+        f"Which states {verb} {crop}?" if measure.is_share else f"Where does {crop} give the highest yield?"
+    )
+    share_note = " The percentage is each state's share of India's total." if measure.is_share else ""
+    st.markdown(
+        components.section(title, f"{copy.season_phrase(season, year).capitalize()}, in {unit}.{share_note}"),
+        unsafe_allow_html=True,
+    )
+    labels = [_bar_label(row, measure, crop) for _, row in shown.iterrows()]
+    fig = charts.ranked_bars(
+        list(shown[supply.STATE]), [float(v) for v in shown["value"]], labels, highlight=asked
+    )
+    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
+    if len(table) > top:
+        st.caption(
+            f"Top {top} of {len(table)} states shown." + (" Your state is in orange." if asked else "")
+        )
+
+
+def _render_supply_trend(
+    data: pd.DataFrame,
+    table: pd.DataFrame,
+    crop: str,
+    season: str,
+    measure: supply.Measure,
+    year: str,
+    asked: str | None,
+) -> None:
+    names = list(table[supply.STATE].head(5))
+    if asked and asked in set(table[supply.STATE]) and asked not in names:
+        names.append(asked)
+    wide = supply.trend(data, crop, season, measure, names, last_year=year)
+    first = int(wide.index.min()) if not wide.empty else None
+    when = f"since {first}" if first else "over the years"
+    st.markdown(
+        components.section(
+            f"How has it changed {when}?",
+            "The five biggest growers"
+            + (" and your state" if asked and asked in names[5:] else "")
+            + ", one line each. Hover to read a year.",
+        ),
+        unsafe_allow_html=True,
+    )
+    if wide.empty or len(wide) < 2:
+        st.markdown(
+            components.empty_state("Not enough years to draw a line.", "Pick a later crop year above."),
+            unsafe_allow_html=True,
+        )
+        return
+    baseline = None
+    if measure is supply.Measure.YIELD:  # same scale as the states, so an all-India reference is fair
+        india = supply.trend(data, crop, season, measure, [supply.INDIA], last_year=year)
+        baseline = india[supply.INDIA] if supply.INDIA in india.columns else None
+    fig = charts.years_chart(
+        wide, supply.unit_label(measure, crop), _supply_slots(list(wide.columns), asked), baseline
+    )
+    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
+
+
+def _render_supply_seasons(data: pd.DataFrame, crop: str, year: str, where: str) -> None:
+    split = supply.season_split(data, crop, where, year)
+    if len(split) < 2:
+        return
+    place = "India" if where == supply.INDIA else where
+    st.markdown(
+        components.section(
+            f"When is {crop} grown in {place}?",
+            "Share of the crop harvested in each season, so you can tell when new supply reaches the mandis.",
+        ),
+        unsafe_allow_html=True,
+    )
+    unit = supply.unit_label(supply.Measure.PRODUCTION, crop)
+    production = supply.Measure.PRODUCTION
+    labels = [
+        f"{copy.amount(float(r.production), production, crop, with_unit=False)}  ·  {r.share:.0f}%"
+        for r in split.itertuples()
+    ]
+    fig = charts.ranked_bars(list(split[supply.SEASON]), [float(v) for v in split[supply.PRODUCTION]], labels)
+    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
+    st.caption(f"Production in {unit}, crop year {year}.")
 
 
 # ------------------------------------------------------------------------ data
